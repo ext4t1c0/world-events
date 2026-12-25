@@ -1,0 +1,381 @@
+{
+ "version": 1,
+ "updated": "2026-12-25T20:33Z",
+ "sources": {
+  "Wikidata": "2026-12-25T20:33Z",
+  "Eurostat, OECD": "2026-12-25T20:33Z",
+  "UCDP": "2026-12-25T20:33Z"
+ },
+ "countries": {
+  "PRT": {
+   "last_election": "2025-05-18",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     3.4,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     5.7,
+     "2026-10",
+     "Eurostat"
+    ],
+    "growth": [
+     2.4,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     92.5,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "ESP": {
+   "last_election": "2026-11-29",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     4.1,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     10.3,
+     "2026-10",
+     "Eurostat"
+    ],
+    "growth": [
+     2.7,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     101.4,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "DEU": {
+   "last_election": "2025-02-23",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     2.7,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     4.1,
+     "2026-10",
+     "Eurostat"
+    ],
+    "growth": [
+     1.1,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     63.4,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "NLD": {
+   "last_election": "2025-10-29",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     2.9,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     4.2,
+     "2026-11",
+     "Eurostat"
+    ],
+    "growth": [
+     2.1,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     43.7,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "FRA": {
+   "last_election": "2024-07-07",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     3.1,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     8.3,
+     "2026-10",
+     "Eurostat"
+    ],
+    "growth": [
+     -0.2,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     119.1,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "GBR": {
+   "last_election": "2024-07-04",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     3.6,
+     "2026-11",
+     "OECD"
+    ],
+    "unemployment": [
+     4.7,
+     "2026-09",
+     "OECD"
+    ],
+    "growth": [
+     1.8,
+     "2026-Q3",
+     "OECD"
+    ]
+   }
+  },
+  "USA": {
+   "last_election": "2026-11-03",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     3.7,
+     "2026-11",
+     "OECD"
+    ],
+    "unemployment": [
+     4.0,
+     "2026-11",
+     "OECD"
+    ],
+    "growth": [
+     2.3,
+     "2026-Q3",
+     "OECD"
+    ]
+   },
+   "manual": {
+    "checked": "2026-12-25",
+    "source": "https://en.wikipedia.org/wiki/119th_United_States_Congress",
+    "before": {
+     "until": "2027-01-03",
+     "elected": "2024",
+     "seats": {
+      "DEM": 215,
+      "REP": 220,
+      "LIB": 0,
+      "GRE": 0
+     },
+     "senate": {
+      "ALASKA": {
+       "2": "REP"
+      },
+      "IOWA": {
+       "2": "REP"
+      },
+      "KANSAS": {
+       "2": "REP"
+      },
+      "MAINE": {
+       "2": "REP"
+      },
+      "MISSISSIPPI": {
+       "2": "REP"
+      },
+      "NORTHCAROLINA": {
+       "2": "REP"
+      },
+      "OHIO": {
+       "3": "REP"
+      },
+      "SOUTHCAROLINA": {
+       "2": "REP"
+      },
+      "TEXAS": {
+       "2": "REP"
+      }
+     }
+    }
+   }
+  }
+ },
+ "wars": [
+  {
+   "iso": "RUS",
+   "other": "UKR",
+   "deaths": 17216,
+   "level": 3,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "YEM",
+   "other": "",
+   "deaths": 6257,
+   "level": 3,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "PAK",
+   "other": "",
+   "deaths": 1789,
+   "level": 3,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "ETH",
+   "other": "",
+   "deaths": 1239,
+   "level": 3,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "SDN",
+   "other": "",
+   "deaths": 1137,
+   "level": 3,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "NGA",
+   "other": "",
+   "deaths": 1012,
+   "level": 3,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "SOM",
+   "other": "",
+   "deaths": 713,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "MMR",
+   "other": "",
+   "deaths": 467,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "ISR",
+   "other": "",
+   "deaths": 433,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "COD",
+   "other": "",
+   "deaths": 366,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "MLI",
+   "other": "",
+   "deaths": 357,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "HTI",
+   "other": "",
+   "deaths": 205,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "BFA",
+   "other": "",
+   "deaths": 178,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "AFG",
+   "other": "",
+   "deaths": 133,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "SAU",
+   "other": "",
+   "deaths": 121,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "NER",
+   "other": "",
+   "deaths": 106,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "SYR",
+   "other": "",
+   "deaths": 94,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "IRN",
+   "other": "",
+   "deaths": 84,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  },
+  {
+   "iso": "MOZ",
+   "other": "",
+   "deaths": 78,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11"
+  }
+ ],
+ "watch": {}
+}

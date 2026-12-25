@@ -40,3 +40,20 @@ Nothing here is in real time. Each series has its own date, frequency, unit, sou
 | [Eurostat](https://ec.europa.eu/eurostat) | inflation | reuse allowed with credit |
 
 Run: `python markets.py markets.json`. If a source does not answer, its last series are kept with their old dates.
+
+## Present situation of countries
+
+[`situation.json`](situation.json) is updated twice a day: who leads the government of some countries, elections held or called, the latest official figures of their economy, and ongoing wars.
+
+Address: `https://raw.githubusercontent.com/ext4t1c0/world-events/main/situation.json`
+
+A change of government or an election only counts after it has been in Wikidata for three days. Seats and coalitions have no open source that is always right: they are typed in `situation_manual.json`, with the source and the day.
+
+| Source | Used for | Terms |
+|---|---|---|
+| [Wikidata](https://www.wikidata.org/) | heads of government, election days | CC0 |
+| [Eurostat](https://ec.europa.eu/eurostat) | inflation, unemployment, growth, debt | reuse allowed with credit |
+| [OECD](https://data-explorer.oecd.org/) | the same, except debt, for the United Kingdom and the United States | see its site |
+| [Uppsala Conflict Data Program](https://ucdp.uu.se/), candidate events | wars with at least 75 deaths in three months | CC BY 4.0 |
+
+Run: `python situation.py situation.json`. If a source does not answer, its last values are kept.

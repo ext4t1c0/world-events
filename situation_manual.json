@@ -1,0 +1,46 @@
+{
+ "_about": "Facts typed by hand, with the source and the day they were checked, for what no open source gives in a reliable way: seats, coalitions, a government formed after an election. `set` replaces keys of the country file; `before` holds a parliament that has not left yet.",
+ "USA": {
+  "checked": "2026-12-25",
+  "source": "https://en.wikipedia.org/wiki/119th_United_States_Congress",
+  "before": {
+   "until": "2027-01-03",
+   "elected": "2024",
+   "seats": {
+    "DEM": 215,
+    "REP": 220,
+    "LIB": 0,
+    "GRE": 0
+   },
+   "senate": {
+    "ALASKA": {
+     "2": "REP"
+    },
+    "IOWA": {
+     "2": "REP"
+    },
+    "KANSAS": {
+     "2": "REP"
+    },
+    "MAINE": {
+     "2": "REP"
+    },
+    "MISSISSIPPI": {
+     "2": "REP"
+    },
+    "NORTHCAROLINA": {
+     "2": "REP"
+    },
+    "OHIO": {
+     "3": "REP"
+    },
+    "SOUTHCAROLINA": {
+     "2": "REP"
+    },
+    "TEXAS": {
+     "2": "REP"
+    }
+   }
+  }
+ }
+}

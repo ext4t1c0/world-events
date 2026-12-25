@@ -1,0 +1,117 @@
+{
+ "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file.",
+ "countries": {
+  "PRT": {
+   "last_election": "2025-05-18",
+   "next_election": "2029-09-30",
+   "election_type": "Q7232773",
+   "head": "Q11764394",
+   "pm": "AD",
+   "economy": "eurostat:PT",
+   "parties": {
+    "Q595575": "AD",
+    "Q847263": "PS",
+    "Q63645885": "CH"
+   }
+  },
+  "ESP": {
+   "last_election": "2026-11-29",
+   "next_election": "2030-12-29",
+   "election_type": "Q15974864",
+   "head": "Q6070218",
+   "pm": "PSOE",
+   "economy": "eurostat:ES",
+   "parties": {
+    "Q138198": "PSOE",
+    "Q185088": "PP",
+    "Q15630787": "VOX",
+    "Q150068": "ERC",
+    "Q43093": "PNV"
+   }
+  },
+  "DEU": {
+   "last_election": "2025-02-23",
+   "next_election": "2029-02-25",
+   "election_type": "Q1007356",
+   "head": "Q566257",
+   "pm": "UNION",
+   "economy": "eurostat:DE",
+   "parties": {
+    "Q49762": "UNION",
+    "Q49763": "UNION",
+    "Q49768": "SPD",
+    "Q6721203": "AFD",
+    "Q49766": "GRUNE",
+    "Q49764": "LINKE",
+    "Q13124": "FDP"
+   }
+  },
+  "NLD": {
+   "last_election": "2025-10-29",
+   "next_election": "2030-03-20",
+   "election_type": "Q14509381",
+   "head": "Q28860866",
+   "pm": "D66",
+   "economy": "eurostat:NL",
+   "parties": {
+    "Q747910": "D66",
+    "Q332739": "PVV",
+    "Q239333": "VVD",
+    "Q273749": "CDA",
+    "Q239539": "CU",
+    "Q28163962": "FVD",
+    "Q849580": "SP",
+    "Q663535": "PVDD",
+    "Q60172": "SGP"
+   }
+  },
+  "FRA": {
+   "last_election": "2024-07-07",
+   "next_election": "2029-06-24",
+   "election_type": "Q3587148",
+   "head": "Q20089181",
+   "pm": "ENS",
+   "economy": "eurostat:FR",
+   "parties": {
+    "Q23731823": "ENS",
+    "Q587370": "ENS",
+    "Q205150": "RN",
+    "Q27978402": "LFI",
+    "Q170972": "PS",
+    "Q613786": "ECO",
+    "Q192821": "PCF",
+    "Q20012759": "LR"
+   }
+  },
+  "GBR": {
+   "last_election": "2024-07-04",
+   "next_election": "2029-07-05",
+   "election_type": "Q15283424",
+   "head": "Q269909",
+   "pm": "LAB",
+   "economy": "oecd:GBR",
+   "parties": {
+    "Q9630": "LAB",
+    "Q9626": "CON",
+    "Q104721252": "REF",
+    "Q9624": "LD",
+    "Q9669": "GRN",
+    "Q10658": "SNP",
+    "Q10691": "PC"
+   }
+  },
+  "USA": {
+   "last_election": "2026-11-03",
+   "next_election": "2028-11-07",
+   "election_type": "",
+   "head": "Q22686",
+   "pm": "REP",
+   "economy": "oecd:USA",
+   "parties": {
+    "Q29552": "DEM",
+    "Q29468": "REP",
+    "Q558334": "LIB"
+   }
+  }
+ }
+}

@@ -1,0 +1,214 @@
+"""Collects the present situation of the playable countries, for games that start today.
+
+    python situation.py situation.json
+
+Sources:
+  Wikidata  who leads each government, elections held or called (CC0)
+  Eurostat  prices, jobs, growth and debt of EU countries (reuse allowed with credit)
+  OECD      the same for the United Kingdom and the United States (CC BY 4.0, except debt)
+  UCDP      wars between or against governments, deaths of the last three months (CC BY 4.0)
+
+Seats and coalitions have no open source that is always right, so they are typed in situation_manual.json. When an
+election or a change of government is found and those are missing, the file says so and the game shows it.
+Anyone can edit Wikidata: a change only counts after it has been there for WAIT days.
+"""
+import csv, datetime as dt, functools, io, json, os, re, sys, urllib.parse
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from collect import HERE, NAMES, NOW, WORLD, get
+
+WAIT = 3
+TODAY = NOW.strftime("%Y-%m-%d")
+MIN_DEATHS = 75   # in three months; fewer deaths are left to the daily news
+MAP = json.load(open(os.path.join(HERE, "situation_map.json"), encoding="utf-8"))["countries"]
+MANUAL = json.load(open(os.path.join(HERE, "situation_manual.json"), encoding="utf-8"))
+
+
+def sparql(query):
+    url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(query)
+    rows = json.loads(get(url))["results"]["bindings"]
+    return [{k: v["value"].replace("http://www.wikidata.org/entity/", "") for k, v in r.items()} for r in rows]
+
+
+def heads():
+    """Country: {person: {"since": day, "parties": {...}}} for the heads of government in office."""
+    out = defaultdict(dict)
+    for r in sparql("""SELECT ?iso ?h ?start ?party WHERE { VALUES ?iso { %s } ?c wdt:P298 ?iso; p:P6 ?s.
+        ?s ps:P6 ?h; pq:P580 ?start. FILTER NOT EXISTS { ?s pq:P582 ?e }
+        OPTIONAL { ?h p:P102 ?m. ?m ps:P102 ?party. FILTER NOT EXISTS { ?m pq:P582 ?x } } }""" % " ".join('"%s"' % i for i in MAP)):
+        p = out[r["iso"]].setdefault(r["h"], {"since": r["start"][:10], "parties": set()})
+        p["parties"].add(r.get("party", ""))
+    return out
+
+
+def elections():
+    """Country: days of parliamentary elections, only when Wikidata knows the exact day."""
+    kinds = {c["election_type"]: iso for iso, c in MAP.items() if c["election_type"]}
+    out = defaultdict(set)
+    for r in sparql("""SELECT ?t ?d WHERE { VALUES ?t { %s } ?e wdt:P31 ?t; p:P585/psv:P585 ?v.
+        ?v wikibase:timeValue ?d; wikibase:timePrecision 11. FILTER(?d > "2024-06-01T00:00:00Z"^^xsd:dateTime) }""" % " ".join("wd:" + k for k in kinds)):
+        out[kinds[r["t"]]].add(r["d"][:10])
+    return out
+
+
+def politics(old):
+    lead, votes = heads(), elections()
+    seen, out = {}, {}
+
+    def steady(iso, what):  # True once the same change has been there for WAIT days
+        key = iso + " " + what
+        seen[key] = old.get("watch", {}).get(key, TODAY)
+        return (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(seen[key])).days >= WAIT
+
+    for iso, c in MAP.items():
+        r = {"last_election": c["last_election"]}
+        now = lead.get(iso, {})
+        if len(now) == 1:
+            r["checked"] = TODAY
+            (who, h), = now.items()
+            if who != c["head"] and steady(iso, "head " + who):
+                ids = {c["parties"][p] for p in h["parties"] if p in c["parties"]}
+                r["government"] = {"pm": ids.pop() if len(ids) == 1 else "", "day": h["since"]}
+        else:  # nobody, or two people: not safe to say
+            r["checked"] = old.get("countries", {}).get(iso, {}).get("checked", "")
+        for d in sorted(votes.get(iso, [])):
+            if c["last_election"] < d <= TODAY and steady(iso, "vote " + d):
+                r["held"] = d
+            elif TODAY < d < c["next_election"] and steady(iso, "vote " + d):
+                r.setdefault("called", d)
+        out[iso] = r
+    return out, seen
+
+
+EUROSTAT = {"inflation": "prc_hicp_minr?coicop18=TOTAL&unit=RCH_A", "unemployment": "une_rt_m?s_adj=SA&age=TOTAL&unit=PC_ACT&sex=T",
+    "growth": "namq_10_gdp?unit=CLV_PCH_SM&s_adj=SCA&na_item=B1GQ", "debt": "gov_10q_ggdebt?sector=S13&unit=PC_GDP&na_item=GD"}
+LIMITS = {"inflation": (-5, 60), "unemployment": (0, 40), "growth": (-25, 25), "debt": (0, 300)}
+
+
+def eurostat(what):
+    geo = {c["economy"][9:]: iso for iso, c in MAP.items() if c["economy"].startswith("eurostat:")}
+    d = json.loads(get("https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/%s&lastTimePeriod=5&%s" % (EUROSTAT[what], "&".join("geo=" + g for g in geo))))
+    if [n for n in d["size"][:-2] if n != 1] or d["id"][-2:] != ["geo", "time"]:
+        raise ValueError("unexpected Eurostat table for " + what)
+    times = d["dimension"]["time"]["category"]["index"]
+    out = {}
+    for g, i in d["dimension"]["geo"]["category"]["index"].items():
+        for t, j in sorted(times.items()):
+            v = d["value"].get(str(i * len(times) + j))
+            if v is not None:
+                out[geo[g]] = [v, t, "Eurostat"]
+    return {what: out}
+
+
+def oecd(what):
+    places = "+".join(c["economy"][5:] for c in MAP.values() if c["economy"].startswith("oecd:"))
+    if what == "growth":
+        path, want = "OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD,/Q..%s...B1GQ......GY.", {}
+    else:
+        path, want = "OECD.SDD.STES,DSD_KEI@DF_KEI,4.0/%s.M." + ("CP.GR..." if what == "inflation" else "UNEMP...."), {"inflation": {"TRANSFORMATION": "GY"}, "unemployment": {"UNIT_MEASURE": "PT_LF"}}[what]
+    text = get("https://sdmx.oecd.org/public/rest/data/" + path % places + "?lastNObservations=2&format=csvfile").decode("utf-8-sig")
+    out = {}
+    for r in csv.DictReader(io.StringIO(text)):
+        if all(r[k] == v for k, v in want.items()) and r["OBS_VALUE"]:
+            if r["TIME_PERIOD"] > out.get(r["REF_AREA"], [0, ""])[1]:
+                out[r["REF_AREA"]] = [round(float(r["OBS_VALUE"]), 1), r["TIME_PERIOD"], "OECD"]
+    return {what: out}
+
+
+def economy():
+    jobs = [(eurostat, k) for k in EUROSTAT] + [(oecd, k) for k in ("inflation", "unemployment", "growth")]
+
+    def run(job):
+        try:
+            return job[0](job[1])
+        except Exception as err:
+            print("%s %s failed: %s" % (job[0].__name__, job[1], err), file=sys.stderr)
+            return {}
+    out = defaultdict(dict)
+    with ThreadPoolExecutor(3) as ex:
+        for part in ex.map(run, jobs):
+            for what, rows in part.items():
+                for iso, v in rows.items():
+                    if LIMITS[what][0] <= v[0] <= LIMITS[what][1]:
+                        out[iso][what] = v
+    if not out:
+        raise RuntimeError("no figures")
+    return out
+
+
+COUNTRY = {"Russia (Soviet Union)": "RUS", "Myanmar (Burma)": "MMR", "DR Congo (Zaire)": "COD", "Yemen (North Yemen)": "YEM", "Bosnia-Herzegovina": "BIH",
+    "Cambodia (Kampuchea)": "KHM", "Ivory Coast": "CIV", "Kingdom of eSwatini (Swaziland)": "SWZ", "Macedonia, FYR": "MKD", "Madagascar (Malagasy)": "MDG",
+    "Serbia (Yugoslavia)": "SRB", "Vietnam (North Vietnam)": "VNM", "Zimbabwe (Rhodesia)": "ZWE", "United States of America": "USA", "Turkey": "TUR"}
+
+
+def iso_of(name):
+    name = name.removeprefix("Government of ").strip()
+    return COUNTRY.get(name) or NAMES.get(name.lower()) or NAMES.get(re.sub(r"\s*\(.*\)", "", name).lower(), "")
+
+
+@functools.cache
+def load(name):
+    return get("https://ucdp.uu.se/downloads/candidateged/" + name, 80_000_000).decode("utf-8", "replace")
+
+
+def wars():
+    page = get("https://ucdp.uu.se/downloads/index.html").decode("utf-8", "replace")
+    # Single months are called v26_0_11; January to September of 2026 together is v26_01_26_09.
+    files = [(int(y) * 12 + int(m), int(y) * 12 + int(m), n) for n, y, m in re.findall(r"(GEDEvent_v(\d+)_0_(\d+)\.csv)", page)]
+    files += [(int(y) * 12 + 1, int(z) * 12 + int(m), n) for n, y, z, m in re.findall(r"(GEDEvent_v(\d+)_01_(\d+)_(\d+)\.csv)", page)]
+    if not files:
+        raise RuntimeError("UCDP files not found")
+    last = max(f[1] for f in files)
+    month = lambda n: "20%02d-%02d" % ((n - 1) // 12, (n - 1) % 12 + 1)
+    dead, lost = defaultdict(int), set()
+    for n in range(last - 2, last + 1):
+        use = min((f for f in files if f[0] <= n <= f[1]), key=lambda f: f[1] - f[0])[2]
+        for r in csv.DictReader(io.StringIO(load(use))):
+            if r["type_of_violence"] != "1" or r["date_end"][:7] != month(n):  # 1: at least one side is a government
+                continue
+            iso = iso_of(r["country"])
+            if not iso:
+                lost.add(r["country"]); continue
+            sides = [iso_of(s) for s in (r["side_a"], r["side_b"]) if s.startswith("Government of ")]
+            other = next((s for s in sides if s and s != iso), "") if len(sides) == 2 else ""
+            if other and (other, iso) in dead:
+                iso, other = other, iso
+            dead[iso, other] += int(float(r["best"] or 0))
+    if lost:
+        print("UCDP countries without a code: %s" % ", ".join(sorted(lost)), file=sys.stderr)
+    out = [{"iso": i, "other": o, "deaths": n, "level": 3 if n >= 1000 else 2, "from": month(last - 2), "to": month(last)} for (i, o), n in dead.items() if n >= MIN_DEATHS]
+    return sorted(out, key=lambda w: -w["deaths"])
+
+
+def main(path):
+    old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+    state = dict(old.get("sources", {}))
+    stamp = NOW.strftime("%Y-%m-%dT%H:%MZ")
+
+    def attempt(name, fn, before):
+        try:
+            got = fn()
+            state[name] = stamp
+            return got
+        except Exception as err:   # keep what we knew, with its old date
+            print("%s failed: %s" % (name, err), file=sys.stderr)
+            return before
+    before = old.get("countries", {})
+    known, watch = attempt("Wikidata", lambda: politics(old), ({i: {k: v for k, v in before.get(i, {"last_election": c["last_election"], "checked": ""}).items() if k not in ("economy", "manual")} for i, c in MAP.items()}, old.get("watch", {})))
+    figures = attempt("Eurostat, OECD", economy, {})
+    fights = attempt("UCDP", wars, old.get("wars", []))
+    if stamp not in state.values():
+        sys.exit("no source answered; the file was left as it was")
+    for iso, c in known.items():
+        c["economy"] = before.get(iso, {}).get("economy", {}) | figures.get(iso, {})
+    for iso, m in MANUAL.items():
+        if not iso.startswith("_"):
+            known.setdefault(iso, {})["manual"] = m
+    with open(path + ".new", "w", encoding="utf-8", newline="\n") as f:
+        json.dump({"version": 1, "updated": stamp, "sources": state, "countries": known, "wars": fights, "watch": watch}, f, ensure_ascii=False, indent=1)
+    os.replace(path + ".new", path)
+    print("%d countries, %d wars" % (len(known), len(fights)))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
