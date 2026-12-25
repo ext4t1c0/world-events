@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-25T18:18Z",
+ "updated": "2026-12-25T18:19Z",
  "sources": {
-  "USGS": "2026-12-25T18:18Z",
-  "GDACS": "2026-12-25T18:18Z",
-  "WHO": "2026-12-25T18:18Z",
-  "GDELT": "2026-12-25T18:18Z"
+  "USGS": "2026-12-25T18:19Z",
+  "GDACS": "2026-12-25T18:19Z",
+  "WHO": "2026-12-25T18:19Z",
+  "GDELT": "2026-12-25T18:19Z"
  },
  "events": [
   {
@@ -17,34 +17,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 37,
+   "value": 34,
    "status": "reported",
    "sources": [
     {
-     "name": "horseedmedia.net",
-     "url": "https://horseedmedia.net/en/finland-russia-ambassador-likely-missile-explanation/429320/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-FIN-20261225",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-25",
-   "iso": "FIN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 33,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "freemalaysiatoday.com",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/finland-says-object-it-shot-down-was-likely-a-russian-cruise-missile"
+     "name": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
     },
     {
      "name": "GDELT",
@@ -61,12 +39,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 32,
+   "value": 30,
    "status": "reported",
    "sources": [
     {
      "name": "euronews.com",
      "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-FIN-20261225",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-25",
+   "iso": "FIN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 29,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/finland-says-object-it-shot-down-was-likely-a-russian-cruise-missile"
     },
     {
      "name": "GDELT",
@@ -207,6 +207,28 @@
    ]
   },
   {
+   "id": "gdelt-conflict-NGA-20261225",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "NGA",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 7,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "punchng.com",
+     "url": "https://punchng.com/army-kills-four-terrorists-rescues-25-abductees-in-niger/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
    "id": "gdelt-conflict-PAK-20261225",
    "kind": "conflict",
    "level": 1,
@@ -215,7 +237,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 8,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
