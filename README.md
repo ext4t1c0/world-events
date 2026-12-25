@@ -21,3 +21,22 @@ It holds facts only (what, where, when, how strong) and a link to each source. N
 ## Run
 
 `python collect.py world.json` (Python 3.12, no packages needed). If a source does not answer, its last known events are kept with their old date.
+
+## Market quotations
+
+[`markets.json`](markets.json) is updated four times a day: oil, gas, coal, metals, food, pump prices, wholesale electricity, exchange rates, the ECB deposit rate and inflation.
+
+Address: `https://raw.githubusercontent.com/ext4t1c0/world-events/main/markets.json`
+
+Nothing here is in real time. Each series has its own date, frequency, unit, source and link. Values are rounded, the ECB rate is the one at the end of each month, and only recent points are kept.
+
+| Source | Used for | Terms |
+|---|---|---|
+| U.S. Energy Information Administration, copies from [github.com/datasets](https://github.com/datasets) | Brent, WTI, US gas | public domain |
+| [World Bank, Commodity Price Data](https://www.worldbank.org/en/research/commodity-markets) | European gas, coal, metals, food | CC BY 4.0 in its data catalogue; some series come from other price services |
+| [European Commission, Weekly Oil Bulletin](https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en) | petrol and diesel | reuse allowed with credit |
+| [Ember](https://ember-energy.org/data/european-wholesale-electricity-price-data/) | wholesale electricity | CC BY 4.0; original data from ENTSO-E, EMR and SEMOpx |
+| [European Central Bank](https://www.ecb.europa.eu/stats/) | exchange rates, deposit rate | free with credit; see its site |
+| [Eurostat](https://ec.europa.eu/eurostat) | inflation | reuse allowed with credit |
+
+Run: `python markets.py markets.json`. If a source does not answer, its last series are kept with their old dates.
