@@ -112,6 +112,57 @@
     "Q29468": "REP",
     "Q558334": "LIB"
    }
+  },
+  "AUT": {
+   "last_election": "2024-09-29",
+   "next_election": "2029-09-30",
+   "election_type": "Q22268901",
+   "head": "Q64576653",
+   "pm": "OVP",
+   "economy": "eurostat:AT",
+   "parties": {
+    "Q186867": "OVP",
+    "Q131692": "FPO",
+    "Q179111": "SPO",
+    "Q13564543": "NEOS",
+    "Q193178": "GRUNE",
+    "Q161118": "KPO"
+   }
+  },
+  "SWE": {
+   "last_election": "2026-09-13",
+   "next_election": "2030-09-08",
+   "election_type": "Q22266709",
+   "head": "Q1780398",
+   "pm": "M",
+   "economy": "eurostat:SE",
+   "parties": {
+    "Q110843": "M",
+    "Q105112": "S",
+    "Q504069": "SD",
+    "Q110837": "V",
+    "Q110832": "C",
+    "Q213654": "KD",
+    "Q213451": "MP",
+    "Q110857": "L"
+   }
+  },
+  "POL": {
+   "last_election": "2023-10-15",
+   "next_election": "2027-10-17",
+   "election_type": "Q22269206",
+   "head": "Q946",
+   "pm": "KO",
+   "economy": "eurostat:PL",
+   "parties": {
+    "Q1021144": "KO",
+    "Q156868": "KO",
+    "Q156874": "PIS",
+    "Q218477": "PSL",
+    "Q107418166": "NL",
+    "Q61568052": "KONF",
+    "Q21006495": "RAZEM"
+   }
   }
  }
 }

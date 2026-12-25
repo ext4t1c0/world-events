@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-25T20:36Z",
+ "updated": "2026-12-25T20:39Z",
  "sources": {
-  "Wikidata": "2026-12-25T20:36Z",
-  "Eurostat, OECD": "2026-12-25T20:36Z",
-  "UCDP": "2026-12-25T20:36Z"
+  "Wikidata": "2026-12-25T20:39Z",
+  "Eurostat, OECD": "2026-12-25T20:39Z",
+  "UCDP": "2026-12-25T20:39Z"
  },
  "countries": {
   "PRT": {
@@ -220,6 +220,84 @@
       }
      }
     }
+   }
+  },
+  "AUT": {
+   "last_election": "2024-09-29",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     3.0,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     6.6,
+     "2026-10",
+     "Eurostat"
+    ],
+    "growth": [
+     0.4,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     83.6,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "SWE": {
+   "last_election": "2026-09-13",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     1.6,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     8.6,
+     "2026-11",
+     "Eurostat"
+    ],
+    "growth": [
+     2.8,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     35.3,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "POL": {
+   "last_election": "2023-10-15",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     3.7,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     3.6,
+     "2026-10",
+     "Eurostat"
+    ],
+    "growth": [
+     3.6,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     64.5,
+     "2026-Q2",
+     "Eurostat"
+    ]
    }
   }
  },
