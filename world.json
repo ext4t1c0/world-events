@@ -1,13 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-25T18:19Z",
+ "updated": "2026-12-25T20:48Z",
  "sources": {
-  "USGS": "2026-12-25T18:19Z",
-  "GDACS": "2026-12-25T18:19Z",
-  "WHO": "2026-12-25T18:19Z",
-  "GDELT": "2026-12-25T18:19Z"
+  "USGS": "2026-12-25T20:48Z",
+  "GDACS": "2026-12-25T20:48Z",
+  "WHO": "2026-12-25T20:48Z",
+  "GDELT": "2026-12-25T20:48Z"
  },
  "events": [
+  {
+   "id": "gdelt-conflict-FIN-20261225",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-25",
+   "iso": "FIN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 40,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/finland-says-object-it-shot-down-was-likely-a-russian-cruise-missile"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
   {
    "id": "gdelt-conflict-RUS-20261225",
    "kind": "conflict",
@@ -17,12 +39,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 34,
+   "value": 36,
    "status": "reported",
    "sources": [
     {
-     "name": "euronews.com",
-     "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+     "name": "bgnes.com",
+     "url": "http://www.bgnes.com/conflicts/finland-summons-russian-ambassador-over-airspace-violation-involving-russian-missile"
     },
     {
      "name": "GDELT",
@@ -39,34 +61,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 30,
+   "value": 31,
    "status": "reported",
    "sources": [
     {
      "name": "euronews.com",
      "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-FIN-20261225",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-25",
-   "iso": "FIN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 29,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "freemalaysiatoday.com",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/finland-says-object-it-shot-down-was-likely-a-russian-cruise-missile"
     },
     {
      "name": "GDELT",
@@ -83,12 +83,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 15,
+   "value": 17,
    "status": "reported",
    "sources": [
     {
-     "name": "english.aawsat.com",
-     "url": "https://english.aawsat.com/arab-world/5356723-sudan%E2%80%99s-military-says-rsf-crossed-border-ethiopia-and-fighting-continues"
+     "name": "dabangasudan.org",
+     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref"
     },
     {
      "name": "GDELT",
@@ -119,28 +119,6 @@
    ]
   },
   {
-   "id": "gdelt-conflict-IRN-20261225",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-25",
-   "iso": "IRN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 11,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "tribune.com.pk",
-     "url": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
    "id": "gdelt-conflict-ETH-20261225",
    "kind": "conflict",
    "level": 1,
@@ -149,12 +127,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 9,
+   "value": 11,
    "status": "reported",
    "sources": [
     {
      "name": "aljazeera.com",
      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-IRN-20261225",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 10,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "tribune.com.pk",
+     "url": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz"
     },
     {
      "name": "GDELT",
@@ -175,8 +175,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "aol.co.uk",
-     "url": "https://www.aol.co.uk/articles/horror-iran-launches-strikes-tanker-155900000.html"
+     "name": "middleeasteye.net",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says"
     },
     {
      "name": "GDELT",
@@ -185,33 +185,11 @@
    ]
   },
   {
-   "id": "gdelt-conflict-AFG-20261225",
+   "id": "gdelt-conflict-YEM-20261225",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-25",
-   "iso": "AFG",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 9,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "pajhwok.com",
-     "url": "https://pajhwok.com/2026/12/25/2-armed-men-killed-1-arrested-in-clash-with-security-forces-in-parwan/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-NGA-20261225",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-25",
-   "iso": "NGA",
+   "iso": "YEM",
    "other": "",
    "lat": null,
    "lon": null,
@@ -219,8 +197,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "punchng.com",
-     "url": "https://punchng.com/army-kills-four-terrorists-rescues-25-abductees-in-niger/"
+     "name": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/yemeni-army-repels-houthi-attacks-in-taiz/4170527"
     },
     {
      "name": "GDELT",
@@ -229,33 +207,11 @@
    ]
   },
   {
-   "id": "gdelt-conflict-PAK-20261225",
+   "id": "gdelt-conflict-SAU-20261225",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-25",
-   "iso": "PAK",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 7,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "avenuemail.in",
-     "url": "https://avenuemail.in/afghan-forces-hit-pakistani-intelligence-site-in-retaliatory-airstrike/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-protest-ISR-20261225",
-   "kind": "protest",
-   "level": 1,
-   "day": "2026-12-25",
-   "iso": "ISR",
+   "iso": "SAU",
    "other": "",
    "lat": null,
    "lon": null,
@@ -264,7 +220,7 @@
    "sources": [
     {
      "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/right-wing-israeli-protesters-stage-rallies-against-eisenkot-government/4170514"
+     "url": "https://aa.com.tr/en/middle-east/yemeni-army-repels-houthi-attacks-in-taiz/4170527"
     },
     {
      "name": "GDELT",
