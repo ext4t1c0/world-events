@@ -342,6 +342,41 @@
     "Q118559247": "NIKI",
     "Q119458066": "SPARTANS"
    }
+  },
+  "CAN": {
+   "last_election": "2025-04-28",
+   "next_election": "2029-10-15",
+   "election_type": "Q849095",
+   "head": "Q192533",
+   "pm": "LPC",
+   "economy": "oecd:CAN",
+   "parties": {
+    "Q138345": "LPC",
+    "Q488523": "CPC",
+    "Q130765": "NDP",
+    "Q735105": "BQ",
+    "Q56612740": "PPC",
+    "Q691730": "GPC"
+   }
+  },
+  "AUS": {
+   "last_election": "2025-05-03",
+   "next_election": "2028-05-20",
+   "estimate": true,
+   "election_type": "Q22284407",
+   "head": "Q335697",
+   "pm": "ALP",
+   "economy": "oecd:AUS",
+   "parties": {
+    "Q216082": "ALP",
+    "Q241149": "LIB",
+    "Q946040": "NAT",
+    "Q1585274": "ONP",
+    "Q6378340": "KAP",
+    "Q19876280": "CA",
+    "Q781486": "GRN",
+    "Q88967437": "TOP"
+   }
   }
  }
 }
