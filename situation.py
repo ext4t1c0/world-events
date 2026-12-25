@@ -71,11 +71,18 @@ def politics(old):
                 r["government"] = {"pm": ids.pop() if len(ids) == 1 else "", "day": h["since"]}
         else:  # nobody, or two people: not safe to say
             r["checked"] = old.get("countries", {}).get(iso, {}).get("checked", "")
+        guess = c.get("estimate", False)   # the country file only has a likely date for the next election
+        weekday = dt.date.fromisoformat(c["next_election"]).weekday()
         for d in sorted(votes.get(iso, [])):
             if c["last_election"] < d <= TODAY and steady(iso, "vote " + d):
                 r["held"] = d
+            elif guess and d > TODAY:   # another weekday means that Wikidata is guessing too
+                if dt.date.fromisoformat(d).weekday() == weekday and steady(iso, "date " + d):
+                    r.setdefault("scheduled", d)
             elif TODAY < d < c["next_election"] and steady(iso, "vote " + d):
                 r.setdefault("called", d)
+        if guess and "scheduled" not in r:
+            r["estimate"] = True
         out[iso] = r
     return out, seen
 

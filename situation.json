@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-25T21:25Z",
+ "updated": "2026-12-25T21:51Z",
  "sources": {
-  "Wikidata": "2026-12-25T21:25Z",
-  "Eurostat, OECD": "2026-12-25T21:25Z",
-  "UCDP": "2026-12-25T21:25Z"
+  "Wikidata": "2026-12-25T21:51Z",
+  "Eurostat, OECD": "2026-12-25T21:51Z",
+  "UCDP": "2026-12-25T21:51Z"
  },
  "countries": {
   "PRT": {
@@ -394,6 +394,33 @@
     ],
     "debt": [
      90.2,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "ITA": {
+   "last_election": "2022-09-25",
+   "checked": "2026-12-25",
+   "estimate": true,
+   "economy": {
+    "inflation": [
+     5.6,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     6.5,
+     "2026-10",
+     "Eurostat"
+    ],
+    "growth": [
+     0.9,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     139.9,
      "2026-Q2",
      "Eurostat"
     ]
