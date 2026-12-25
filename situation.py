@@ -73,7 +73,9 @@ def politics(old):
             r["checked"] = old.get("countries", {}).get(iso, {}).get("checked", "")
         guess = c.get("estimate", False)   # the country file only has a likely date for the next election
         weekday = dt.date.fromisoformat(c["next_election"]).weekday()
-        for d in sorted(votes.get(iso, [])):
+        days = votes.get(iso, set())
+        after = lambda d: (dt.date.fromisoformat(d) + dt.timedelta(days=1)).isoformat()
+        for d in sorted(d for d in days if after(d) not in days):   # Czechia votes on two days: the last one counts
             if c["last_election"] < d <= TODAY and steady(iso, "vote " + d):
                 r["held"] = d
             elif guess and d > TODAY:   # another weekday means that Wikidata is guessing too

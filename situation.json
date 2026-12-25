@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-25T21:51Z",
+ "updated": "2026-12-25T22:35Z",
  "sources": {
-  "Wikidata": "2026-12-25T21:51Z",
-  "Eurostat, OECD": "2026-12-25T21:51Z",
-  "UCDP": "2026-12-25T21:51Z"
+  "Wikidata": "2026-12-25T22:35Z",
+  "Eurostat, OECD": "2026-12-25T22:35Z",
+  "UCDP": "2026-12-25T22:35Z"
  },
  "countries": {
   "PRT": {
@@ -421,6 +421,111 @@
     ],
     "debt": [
      139.9,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "IRL": {
+   "last_election": "2024-11-29",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     4.1,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     4.7,
+     "2026-11",
+     "Eurostat"
+    ],
+    "growth": [
+     4.9,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     35.3,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "CZE": {
+   "last_election": "2025-10-04",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     2.0,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     3.0,
+     "2026-10",
+     "Eurostat"
+    ],
+    "growth": [
+     1.7,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     43.8,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "HUN": {
+   "last_election": "2026-04-12",
+   "checked": "2026-12-25",
+   "economy": {
+    "inflation": [
+     2.6,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     4.4,
+     "2026-10",
+     "Eurostat"
+    ],
+    "growth": [
+     1.4,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     75.6,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "GRC": {
+   "last_election": "2023-06-25",
+   "checked": "2026-12-25",
+   "estimate": true,
+   "economy": {
+    "inflation": [
+     4.4,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     7.7,
+     "2026-10",
+     "Eurostat"
+    ],
+    "growth": [
+     2.0,
+     "2026-Q3",
+     "Eurostat"
+    ],
+    "debt": [
+     140.8,
      "2026-Q2",
      "Eurostat"
     ]

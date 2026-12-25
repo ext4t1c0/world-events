@@ -268,6 +268,80 @@
     "Q606620": "SVP",
     "Q370936": "UV"
    }
+  },
+  "IRL": {
+   "last_election": "2024-11-29",
+   "next_election": "2029-11-23",
+   "election_type": "Q22266583",
+   "head": "Q920403",
+   "pm": "FF",
+   "economy": "eurostat:IE",
+   "parties": {
+    "Q216517": "FF",
+    "Q247135": "FG",
+    "Q76382": "SF",
+    "Q20682633": "SD",
+    "Q503614": "LAB",
+    "Q3545406": "PBP",
+    "Q61090509": "AON",
+    "Q831015": "GP"
+   }
+  },
+  "CZE": {
+   "last_election": "2025-10-04",
+   "next_election": "2029-10-06",
+   "election_type": "Q14516417",
+   "head": "Q10819807",
+   "pm": "ANO",
+   "economy": "eurostat:CZ",
+   "parties": {
+    "Q10728124": "ANO",
+    "Q828099": "ODS",
+    "Q1142687": "KDU",
+    "Q651129": "TOP09",
+    "Q1586610": "STAN",
+    "Q341085": "PIR",
+    "Q20058756": "SPD",
+    "Q29789623": "AUTO",
+    "Q133126805": "STAC"
+   }
+  },
+  "HUN": {
+   "last_election": "2026-04-12",
+   "next_election": "2030-04-07",
+   "election_type": "Q716176",
+   "head": "Q124488292",
+   "pm": "TISZA",
+   "economy": "eurostat:HU",
+   "parties": {
+    "Q125418097": "TISZA",
+    "Q387006": "FIDESZ",
+    "Q277879": "FIDESZ",
+    "Q55443054": "MH",
+    "Q847504": "DK",
+    "Q832920": "MKKP"
+   }
+  },
+  "GRC": {
+   "last_election": "2023-06-25",
+   "next_election": "2027-06-20",
+   "estimate": true,
+   "election_type": "Q22160105",
+   "head": "Q552751",
+   "pm": "ND",
+   "economy": "eurostat:EL",
+   "parties": {
+    "Q223153": "ND",
+    "Q46505372": "PASOK",
+    "Q203934": "PASOK",
+    "Q50736163": "EL",
+    "Q192406": "KKE",
+    "Q24204945": "PE",
+    "Q61046702": "MERA",
+    "Q222897": "SYRIZA",
+    "Q118559247": "NIKI",
+    "Q119458066": "SPARTANS"
+   }
   }
  }
 }
