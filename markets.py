@@ -16,8 +16,8 @@ EU = dict(AT="AUT", BE="BEL", BG="BGR", CY="CYP", CZ="CZE", DE="DEU", DK="DNK", 
           HU="HUN", IE="IRL", IT="ITA", LT="LTU", LU="LUX", LV="LVA", MT="MLT", NL="NLD", PL="POL", PT="PRT", RO="ROU", SE="SWE", SI="SVN", SK="SVK")
 
 
-def get(url):
-    r = urllib.request.Request(url, headers={"User-Agent": "world-events-collector/1.0"})
+def get(url, post=None):
+    r = urllib.request.Request(url, post, {"User-Agent": "world-events-collector/1.0", "Content-Type": "application/json"} if post else {"User-Agent": "world-events-collector/1.0"})
     with urllib.request.urlopen(r, timeout=60) as f:
         return f.read()
 
@@ -93,6 +93,18 @@ def oil_bulletin():
     return out
 
 
+def norway():
+    """Monthly pump prices in Norway, in kroner, Statistics Norway table 09654, CC BY 4.0."""
+    ask = {"query": [{"code": "Tid", "selection": {"filter": "top", "values": [str(KEEP["month"])]}}], "response": {"format": "json-stat2"}}
+    d = json.loads(get("https://data.ssb.no/api/v0/en/table/09654", json.dumps(ask).encode()))
+    months = [m.replace("M", "-") for m in d["dimension"]["Tid"]["category"]["index"]]
+    out = {}
+    for code, i in d["dimension"]["PetroleumProd"]["category"]["index"].items():
+        p = [(m, d["value"][i * len(months) + j]) for j, m in enumerate(months) if d["value"][i * len(months) + j] is not None]
+        out[{"031": "petrol", "035": "diesel"}[code]] = {"NOR": series("nok_l", "month", "Statistics Norway", "https://www.ssb.no/en/statbank/table/09654", p)}
+    return out
+
+
 def ember():
     """Monthly average wholesale electricity prices, Ember, CC BY 4.0."""
     text = get("https://storage.googleapis.com/emb-prod-bkt-publicdata/public-downloads/price/outputs/european_wholesale_electricity_price_data_monthly.csv").decode("utf-8-sig")
@@ -111,7 +123,7 @@ def ecb():
         if day.get("time"):
             for c in day:
                 by.setdefault(c.get("currency"), []).append((day.get("time"), c.get("rate")))
-    for cur in ["USD", "GBP", "CHF", "JPY", "CNY", "BRL", "PLN", "TRY"]:
+    for cur in ["USD", "GBP", "CHF", "JPY", "CNY", "BRL", "PLN", "TRY", "SEK", "NOK", "DKK"]:
         out["eur_" + cur.lower()] = series("per_eur", "day", "European Central Bank", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html", by[cur], 4)
     rows = csv.DictReader(io.StringIO(get("https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1500&format=csvdata").decode()))
     last = {r["TIME_PERIOD"][:7]: r["OBS_VALUE"] for r in rows}  # the rate at the end of each month
@@ -135,11 +147,12 @@ def eurostat():
 def main():
     old = json.loads(OUT.read_text("utf8")) if OUT.exists() else {}
     data, failed = dict(old.get("series", {})), []
-    jobs = [eia, world_bank, oil_bulletin, ember, ecb, eurostat]
+    jobs = [eia, world_bank, oil_bulletin, norway, ember, ecb, eurostat]
     with ThreadPoolExecutor() as pool:
         for job, future in [(j, pool.submit(j)) for j in jobs]:
             try:
-                data.update(future.result())
+                for id, s in future.result().items():  # pump prices come from more than one source
+                    data[id] = s if "points" in s else {**data.get(id, {}), **s}
             except Exception as e:  # one broken source must not stop the others
                 failed.append(job.__name__)
                 print("FAILED", job.__name__, repr(e), file=sys.stderr)

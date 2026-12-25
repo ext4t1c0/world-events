@@ -35,6 +35,7 @@ Nothing here is in real time. Each series has its own date, frequency, unit, sou
 | U.S. Energy Information Administration, copies from [github.com/datasets](https://github.com/datasets) | Brent, WTI, US gas | public domain |
 | [World Bank, Commodity Price Data](https://www.worldbank.org/en/research/commodity-markets) | European gas, coal, metals, food | CC BY 4.0 in its data catalogue; some series come from other price services |
 | [European Commission, Weekly Oil Bulletin](https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en) | petrol and diesel | reuse allowed with credit |
+| [Statistics Norway](https://www.ssb.no/en/statbank/table/09654), table 09654 | petrol and diesel in Norway | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Ember](https://ember-energy.org/data/european-wholesale-electricity-price-data/) | wholesale electricity | CC BY 4.0; original data from ENTSO-E, EMR and SEMOpx |
 | [European Central Bank](https://www.ecb.europa.eu/stats/) | exchange rates, deposit rate | free with credit; see its site |
 | [Eurostat](https://ec.europa.eu/eurostat) | inflation | reuse allowed with credit |
