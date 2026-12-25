@@ -1,0 +1,592 @@
+{
+ "version": 1,
+ "updated": "2026-12-25T18:18Z",
+ "sources": {
+  "USGS": "2026-12-25T18:18Z",
+  "GDACS": "2026-12-25T18:18Z",
+  "WHO": "2026-12-25T18:18Z",
+  "GDELT": "2026-12-25T18:18Z"
+ },
+ "events": [
+  {
+   "id": "gdelt-conflict-RUS-20261225",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-25",
+   "iso": "RUS",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 37,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "horseedmedia.net",
+     "url": "https://horseedmedia.net/en/finland-russia-ambassador-likely-missile-explanation/429320/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-FIN-20261225",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-25",
+   "iso": "FIN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 33,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/finland-says-object-it-shot-down-was-likely-a-russian-cruise-missile"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-UKR-20261225",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-25",
+   "iso": "UKR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 32,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-SDN-20261225",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "SDN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 15,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "english.aawsat.com",
+     "url": "https://english.aawsat.com/arab-world/5356723-sudan%E2%80%99s-military-says-rsf-crossed-border-ethiopia-and-fighting-continues"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-agreement-AUSSLB-20261225",
+   "kind": "agreement",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "AUS",
+   "other": "SLB",
+   "lat": null,
+   "lon": null,
+   "value": 13,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "maitlandmercury.com.au",
+     "url": "https://www.maitlandmercury.com.au/story/9413844/opinion-how-australias-deals-are-reshaping-pacific-ties/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-IRN-20261225",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 11,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "tribune.com.pk",
+     "url": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-ETH-20261225",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "ETH",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 9,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-IRQ-20261225",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "IRQ",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 9,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "aol.co.uk",
+     "url": "https://www.aol.co.uk/articles/horror-iran-launches-strikes-tanker-155900000.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-AFG-20261225",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "AFG",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 9,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "pajhwok.com",
+     "url": "https://pajhwok.com/2026/12/25/2-armed-men-killed-1-arrested-in-clash-with-security-forces-in-parwan/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-PAK-20261225",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "PAK",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "avenuemail.in",
+     "url": "https://avenuemail.in/afghan-forces-hit-pakistani-intelligence-site-in-retaliatory-airstrike/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-ISR-20261225",
+   "kind": "protest",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "ISR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/right-wing-israeli-protesters-stage-rallies-against-eisenkot-government/4170514"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-IND-20261225",
+   "kind": "protest",
+   "level": 1,
+   "day": "2026-12-25",
+   "iso": "IND",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "freepressjournal.in",
+     "url": "https://www.freepressjournal.in/indore/around-200-residents-protest-traffic-congestion-encroachments-along-indores-bholaram-ustad-marg-demand-immediate-action"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "who-2026-DON638-CHN",
+   "kind": "disease",
+   "level": 2,
+   "day": "2026-12-20",
+   "iso": "CHN",
+   "lat": null,
+   "lon": null,
+   "name": "Middle East respiratory syndrome (MERS)",
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+    }
+   ]
+  },
+  {
+   "id": "who-2026-DON634-IND",
+   "kind": "disease",
+   "level": 2,
+   "day": "2026-12-19",
+   "iso": "IND",
+   "lat": null,
+   "lon": null,
+   "name": "Nipah virus infection",
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+    }
+   ]
+  },
+  {
+   "id": "usgs-us7000u7bn",
+   "kind": "quake",
+   "level": 1,
+   "day": "2026-12-19",
+   "iso": "TUR",
+   "lat": 38.91,
+   "lon": 43.73,
+   "value": 5.8,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "USGS",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
+    }
+   ]
+  },
+  {
+   "id": "who-2026-DON636-COD",
+   "kind": "disease",
+   "level": 2,
+   "day": "2026-12-18",
+   "iso": "COD",
+   "lat": null,
+   "lon": null,
+   "name": "Ebola disease caused by Bundibugyo virus",
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+    }
+   ]
+  },
+  {
+   "id": "who-2026-DON633-DEU",
+   "kind": "disease",
+   "level": 2,
+   "day": "2026-12-18",
+   "iso": "DEU",
+   "lat": null,
+   "lon": null,
+   "name": "Mpox clade Ia",
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
+    }
+   ]
+  },
+  {
+   "id": "usgs-us7000u727",
+   "kind": "quake",
+   "level": 1,
+   "day": "2026-12-18",
+   "iso": "",
+   "lat": 44.03,
+   "lon": 147.61,
+   "value": 7.1,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "USGS",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+    }
+   ]
+  },
+  {
+   "id": "usgs-us7000u61t",
+   "kind": "quake",
+   "level": 1,
+   "day": "2026-12-13",
+   "iso": "CHN",
+   "lat": 35.83,
+   "lon": 105.39,
+   "value": 5.4,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "USGS",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+    }
+   ]
+  },
+  {
+   "id": "usgs-aka2026yltogv",
+   "kind": "quake",
+   "level": 1,
+   "day": "2026-12-11",
+   "iso": "USA",
+   "lat": 65.23,
+   "lon": -149.4,
+   "value": 5.2,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "USGS",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+    }
+   ]
+  },
+  {
+   "id": "who-2026-DON629-USA",
+   "kind": "disease",
+   "level": 2,
+   "day": "2026-11-24",
+   "iso": "USA",
+   "lat": null,
+   "lon": null,
+   "name": "Influenza A(H5N1)",
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629"
+    }
+   ]
+  },
+  {
+   "id": "who-2026-DON628-SYR",
+   "kind": "disease",
+   "level": 2,
+   "day": "2026-11-23",
+   "iso": "SYR",
+   "lat": null,
+   "lon": null,
+   "name": "Circulating vaccine-derived poliovirus type 1",
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628"
+    }
+   ]
+  },
+  {
+   "id": "who-2026-DON630-KEN",
+   "kind": "disease",
+   "level": 2,
+   "day": "2026-11-20",
+   "iso": "KEN",
+   "lat": null,
+   "lon": null,
+   "name": "Ebola disease caused by Bundibugyo virus",
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+    }
+   ]
+  },
+  {
+   "id": "who-2026-DON630-NGA",
+   "kind": "disease",
+   "level": 2,
+   "day": "2026-11-20",
+   "iso": "NGA",
+   "lat": null,
+   "lon": null,
+   "name": "Ebola disease caused by Bundibugyo virus",
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+    }
+   ]
+  },
+  {
+   "id": "who-2026-DON627-CHE",
+   "kind": "disease",
+   "level": 2,
+   "day": "2026-11-17",
+   "iso": "CHE",
+   "lat": null,
+   "lon": null,
+   "name": "Chikungunya virus disease",
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627"
+    }
+   ]
+  },
+  {
+   "id": "who-2026-DON626-QAT",
+   "kind": "disease",
+   "level": 2,
+   "day": "2026-11-13",
+   "iso": "QAT",
+   "lat": null,
+   "lon": null,
+   "name": "Middle East respiratory syndrome (MERS)",
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626"
+    }
+   ]
+  },
+  {
+   "id": "gdacs-DR1027449",
+   "kind": "drought",
+   "level": 2,
+   "day": "2026-05-21",
+   "iso": "BLZ",
+   "lat": 14.4,
+   "lon": -88.56,
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "GDACS",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027449"
+    }
+   ]
+  },
+  {
+   "id": "gdacs-DR1027450",
+   "kind": "drought",
+   "level": 2,
+   "day": "2026-05-21",
+   "iso": "COD",
+   "lat": 8.35,
+   "lon": 31.17,
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "GDACS",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450"
+    }
+   ]
+  },
+  {
+   "id": "gdacs-DR1023877",
+   "kind": "drought",
+   "level": 2,
+   "day": "2026-04-21",
+   "iso": "ABW",
+   "lat": 9.16,
+   "lon": -79.55,
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "GDACS",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1023877"
+    }
+   ]
+  },
+  {
+   "id": "gdacs-DR1018545",
+   "kind": "drought",
+   "level": 2,
+   "day": "2026-03-21",
+   "iso": "BRN",
+   "lat": 13.75,
+   "lon": 108.0,
+   "value": 0,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "GDACS",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018545"
+    }
+   ]
+  }
+ ]
+}
