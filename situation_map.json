@@ -163,6 +163,87 @@
     "Q61568052": "KONF",
     "Q21006495": "RAZEM"
    }
+  },
+  "BEL": {
+   "last_election": "2024-06-09",
+   "next_election": "2029-06-10",
+   "election_type": "Q22266255",
+   "head": "Q336599",
+   "pm": "NVA",
+   "economy": "eurostat:BE",
+   "parties": {
+    "Q28982": "NVA",
+    "Q682990": "VB",
+    "Q533384": "MR",
+    "Q925616": "PTB",
+    "Q939354": "VOORUIT",
+    "Q645787": "PS",
+    "Q750673": "CDV",
+    "Q840814": "LE",
+    "Q1160192": "ANDERS",
+    "Q655611": "ECOLO",
+    "Q1470087": "DEFI"
+   }
+  },
+  "DNK": {
+   "last_election": "2026-03-24",
+   "next_election": "2030-03-19",
+   "election_type": "Q12311825",
+   "head": "Q5015",
+   "pm": "A",
+   "economy": "eurostat:DK",
+   "parties": {
+    "Q212101": "A",
+    "Q615603": "F",
+    "Q217321": "V",
+    "Q478180": "I",
+    "Q507170": "O",
+    "Q107110050": "M",
+    "Q902619": "C",
+    "Q25785": "EL",
+    "Q916161": "B",
+    "Q112677506": "DD",
+    "Q18042964": "ALT"
+   }
+  },
+  "NOR": {
+   "last_election": "2025-09-08",
+   "next_election": "2029-09-10",
+   "election_type": "Q22276038",
+   "head": "Q467948",
+   "pm": "AP",
+   "economy": "eurostat:NO",
+   "parties": {
+    "Q190219": "AP",
+    "Q485665": "FRP",
+    "Q586364": "H",
+    "Q488418": "SV",
+    "Q1512994": "R",
+    "Q1518568": "MDG",
+    "Q1166025": "KRF",
+    "Q500190": "V"
+   },
+   "file_has": {
+    "growth": "2026-Q3"
+   }
+  },
+  "FIN": {
+   "last_election": "2023-04-02",
+   "next_election": "2027-04-18",
+   "election_type": "Q2112448",
+   "head": "Q6029546",
+   "pm": "KOK",
+   "economy": "eurostat:FI",
+   "parties": {
+    "Q304191": "KOK",
+    "Q634277": "PS",
+    "Q499029": "SDP",
+    "Q506591": "KESK",
+    "Q196695": "VIHR",
+    "Q385927": "VAS",
+    "Q845537": "SFP",
+    "Q1138982": "KD"
+   }
   }
  }
 }

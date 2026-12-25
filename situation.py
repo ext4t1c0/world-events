@@ -200,7 +200,8 @@ def main(path):
     if stamp not in state.values():
         sys.exit("no source answered; the file was left as it was")
     for iso, c in known.items():
-        c["economy"] = before.get(iso, {}).get("economy", {}) | figures.get(iso, {})
+        has = MAP[iso].get("file_has", {}) if iso in MAP else {}   # the country file already has a newer month or quarter
+        c["economy"] = {k: v for k, v in (before.get(iso, {}).get("economy", {}) | figures.get(iso, {})).items() if v[1] > has.get(k, "")}
     for iso, m in MANUAL.items():
         if not iso.startswith("_"):
             known.setdefault(iso, {})["manual"] = m
