@@ -1,13 +1,30 @@
 {
  "version": 1,
- "updated": "2026-12-26T07:12Z",
+ "updated": "2026-12-26T14:25Z",
  "sources": {
-  "USGS": "2026-12-26T07:12Z",
-  "GDACS": "2026-12-26T07:12Z",
-  "WHO": "2026-12-26T07:12Z",
-  "GDELT": "2026-12-26T07:12Z"
+  "USGS": "2026-12-26T14:25Z",
+  "GDACS": "2026-12-26T14:25Z",
+  "WHO": "2026-12-26T14:25Z",
+  "GDELT": "2026-12-26T14:25Z"
  },
  "events": [
+  {
+   "id": "gdacs-EQ1584449",
+   "kind": "quake",
+   "level": 2,
+   "day": "2026-12-26",
+   "iso": "CHN",
+   "lat": 29.08,
+   "lon": 105.64,
+   "value": 5.1,
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "GDACS",
+     "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449"
+    }
+   ]
+  },
   {
    "id": "gdelt-conflict-RUS-20261226",
    "kind": "conflict",
@@ -21,8 +38,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "bgnes.com",
-     "url": "http://www.bgnes.com/conflicts/finland-summons-russian-ambassador-over-airspace-violation-involving-russian-missile"
+     "name": "pajhwok.com",
+     "url": "https://pajhwok.com/2026/12/26/russia-launches-missile-attack-on-kyiv-after-christmas-ceasefire-ends/"
     },
     {
      "name": "GDELT",
@@ -39,12 +56,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 53,
+   "value": 45,
    "status": "reported",
    "sources": [
     {
-     "name": "freemalaysiatoday.com",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/finland-says-object-it-shot-down-was-likely-a-russian-cruise-missile"
+     "name": "indiablooms.com",
+     "url": "https://www.indiablooms.com/world/one-dead-in-kyiv-as-russia-resumes-missile-strikes-after-christmas-truce/details"
     },
     {
      "name": "GDELT",
@@ -61,12 +78,78 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 36,
+   "value": 39,
    "status": "reported",
    "sources": [
     {
-     "name": "theadvocate.com.au",
-     "url": "https://www.theadvocate.com.au/story/9414108/kyiv-mayor-reports-renewed-attacks-after-ceasefire-ends/"
+     "name": "foxnews.com",
+     "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-TCD-20261226",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-26",
+   "iso": "TCD",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 20,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "dw.com",
+     "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-IRQ-20261226",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-26",
+   "iso": "IRQ",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 20,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "middleeasteye.net",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-NGA-20261226",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "NGA",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 16,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "punchng.com",
+     "url": "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
     },
     {
      "name": "GDELT",
@@ -83,78 +166,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 18,
+   "value": 14,
    "status": "reported",
    "sources": [
     {
      "name": "al-monitor.com",
      "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-IRQ-20261226",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-26",
-   "iso": "IRQ",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 16,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "middleeasteye.net",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-IRN-20261226",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-26",
-   "iso": "IRN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 10,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "tribune.com.pk",
-     "url": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-ETH-20261226",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-26",
-   "iso": "ETH",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 10,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "aljazeera.com",
-     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
     },
     {
      "name": "GDELT",
@@ -171,12 +188,100 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 8,
+   "value": 12,
    "status": "reported",
    "sources": [
     {
      "name": "geo.tv",
      "url": "https://www.geo.tv/latest/696544-kuwait-says-thursday-drone-attack-launched-from-iraqi-territory"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-IRN-20261226",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 12,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/25/784041/iran-condemns-deadly-terrorist-attack-at-funeral-in-pakistan"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-PAK-20261226",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "PAK",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 11,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "en.dailypakistan.com.pk",
+     "url": "https://en.dailypakistan.com.pk/26-Dec-2026/terrorists-are-not-freedom-fighters-pak-info-minister-slams-al-jazeera-over-reko-diq-coverage"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-NER-20261226",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "NER",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 10,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "ksevradio.com",
+     "url": "https://ksevradio.com/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-ETH-20261226",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "ETH",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
     },
     {
      "name": "GDELT",
@@ -193,12 +298,78 @@
    "other": "",
    "lat": null,
    "lon": null,
+   "value": 7,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/26/784103/saudi-airstrikes-kill-2-injure-14-across-yemen"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-FRA-20261226",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "FRA",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 7,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "newsroomamerica.com",
+     "url": "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/ukraine_s_general_staff_says_russia_launched_101_attacks_during_the_48_hour_truce_which_ended_at_11_01_p_m_on_dec_25_and_russia_rejected_kyiv_s_call_to_extend_it.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-SAU-20261226",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "SAU",
+   "other": "",
+   "lat": null,
+   "lon": null,
    "value": 6,
    "status": "reported",
    "sources": [
     {
-     "name": "aljazeera.com",
-     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+     "name": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/26/784103/saudi-airstrikes-kill-2-injure-14-across-yemen"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-tension-IRNUSA-20261226",
+   "kind": "tension",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "IRN",
+   "other": "USA",
+   "lat": null,
+   "lon": null,
+   "value": 5,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "bankingnews.gr",
+     "url": "https://www.bankingnews.gr/diethni/articles/919198/iran-threatens-us-data-centers-and-aircraft-carriers-in-new-war-warning"
     },
     {
      "name": "GDELT",
@@ -524,8 +695,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "bgnes.com",
-      "url": "http://www.bgnes.com/conflicts/finland-summons-russian-ambassador-over-airspace-violation-involving-russian-missile"
+      "name": "pajhwok.com",
+      "url": "https://pajhwok.com/2026/12/26/russia-launches-missile-attack-on-kyiv-after-christmas-ceasefire-ends/"
      },
      {
       "name": "GDELT",
@@ -564,16 +735,77 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 36,
+    "value": 39,
     "status": "reported",
     "sources": [
      {
-      "name": "theadvocate.com.au",
-      "url": "https://www.theadvocate.com.au/story/9414108/kyiv-mayor-reports-renewed-attacks-after-ceasefire-ends/"
+      "name": "foxnews.com",
+      "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-IRQ-20261226",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2026-12-26",
+    "iso": "IRQ",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 20,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-TCD-20261226",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2026-12-26",
+    "iso": "TCD",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 20,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "dw.com",
+      "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdacs-EQ1584449",
+    "kind": "quake",
+    "level": 2,
+    "day": "2026-12-26",
+    "iso": "CHN",
+    "lat": 29.08,
+    "lon": 105.64,
+    "value": 5.1,
+    "status": "confirmed",
+    "sources": [
+     {
+      "name": "GDACS",
+      "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449"
      }
     ]
    },
@@ -618,11 +850,11 @@
     ]
    },
    {
-    "id": "gdelt-conflict-IRQ-20261226",
+    "id": "gdelt-conflict-NGA-20261226",
     "kind": "conflict",
     "level": 1,
     "day": "2026-12-26",
-    "iso": "IRQ",
+    "iso": "NGA",
     "other": "",
     "lat": null,
     "lon": null,
@@ -630,8 +862,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "middleeasteye.net",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says"
+      "name": "punchng.com",
+      "url": "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/"
      },
      {
       "name": "GDELT",
@@ -648,12 +880,56 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 10,
+    "value": 12,
     "status": "reported",
     "sources": [
      {
-      "name": "tribune.com.pk",
-      "url": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz"
+      "name": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/25/784041/iran-condemns-deadly-terrorist-attack-at-funeral-in-pakistan"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-KWT-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "KWT",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 12,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "geo.tv",
+      "url": "https://www.geo.tv/latest/696544-kuwait-says-thursday-drone-attack-launched-from-iraqi-territory"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-PAK-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "PAK",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 11,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "en.dailypakistan.com.pk",
+      "url": "https://en.dailypakistan.com.pk/26-Dec-2026/terrorists-are-not-freedom-fighters-pak-info-minister-slams-al-jazeera-over-reko-diq-coverage"
      },
      {
       "name": "GDELT",
@@ -684,20 +960,20 @@
     ]
    },
    {
-    "id": "gdelt-conflict-KWT-20261226",
+    "id": "gdelt-conflict-NER-20261226",
     "kind": "conflict",
     "level": 1,
     "day": "2026-12-26",
-    "iso": "KWT",
+    "iso": "NER",
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 8,
+    "value": 10,
     "status": "reported",
     "sources": [
      {
-      "name": "geo.tv",
-      "url": "https://www.geo.tv/latest/696544-kuwait-says-thursday-drone-attack-launched-from-iraqi-territory"
+      "name": "ksevradio.com",
+      "url": "https://ksevradio.com/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says/"
      },
      {
       "name": "GDELT",
@@ -714,12 +990,78 @@
     "other": "",
     "lat": null,
     "lon": null,
+    "value": 7,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/26/784103/saudi-airstrikes-kill-2-injure-14-across-yemen"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-FRA-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "FRA",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 7,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "newsroomamerica.com",
+      "url": "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/ukraine_s_general_staff_says_russia_launched_101_attacks_during_the_48_hour_truce_which_ended_at_11_01_p_m_on_dec_25_and_russia_rejected_kyiv_s_call_to_extend_it.html"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-SAU-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "SAU",
+    "other": "",
+    "lat": null,
+    "lon": null,
     "value": 6,
     "status": "reported",
     "sources": [
      {
-      "name": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+      "name": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/26/784103/saudi-airstrikes-kill-2-injure-14-across-yemen"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-tension-IRNUSA-20261226",
+    "kind": "tension",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "IRN",
+    "other": "USA",
+    "lat": null,
+    "lon": null,
+    "value": 5,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "bankingnews.gr",
+      "url": "https://www.bankingnews.gr/diethni/articles/919198/iran-threatens-us-data-centers-and-aircraft-carriers-in-new-war-warning"
      },
      {
       "name": "GDELT",
