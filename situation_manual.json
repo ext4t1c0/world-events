@@ -42,5 +42,129 @@
     }
    }
   }
+ },
+ "BRA": {
+  "checked": "2026-12-26",
+  "source": "https://dadosabertos.camara.leg.br/api/v2/deputados and https://legis.senado.leg.br/dadosabertos/senador/lista/atual",
+  "before": {
+   "until": "2027-02-01",
+   "elected": "2022",
+   "seats": {
+    "PL": 97,
+    "PT": 84,
+    "UPP": 97,
+    "PSD": 49,
+    "REP": 44,
+    "MDB": 38,
+    "PODE": 31,
+    "PSDB": 19,
+    "PSB": 17,
+    "PSOL": 16,
+    "PDT": 6,
+    "PRD": 6,
+    "NOVO": 5,
+    "AVANTE": 3,
+    "MISSAO": 1,
+    "IND": 0
+   },
+   "senate": {
+    "ACRE": {
+     "3": "PSD"
+    },
+    "ALAGOAS": {
+     "2": "PSDB",
+     "3": "MDB"
+    },
+    "AMAZONAS": {
+     "1": "PSD"
+    },
+    "AMAPA": {
+     "2": "PSD",
+     "3": "PT"
+    },
+    "BAHIA": {
+     "2": "REP"
+    },
+    "CEARA": {
+     "3": "NOVO"
+    },
+    "DISTRITOFEDERAL": {
+     "3": "PSB"
+    },
+    "ESPIRITOSANTO": {
+     "2": "PT",
+     "3": "AVANTE"
+    },
+    "GOIAS": {
+     "2": "PSB",
+     "3": "PSD"
+    },
+    "MARANHAO": {
+     "2": "PSD",
+     "3": "PDT"
+    },
+    "MINASGERAIS": {
+     "1": "REP",
+     "2": "PSD",
+     "3": "UPP"
+    },
+    "MATOGROSSODOSUL": {
+     "2": "PSD",
+     "3": "PSB"
+    },
+    "MATOGROSSO": {
+     "2": "PSD",
+     "3": "UPP"
+    },
+    "PARA": {
+     "3": "PODE"
+    },
+    "PARAIBA": {
+     "2": "UPP"
+    },
+    "PERNAMBUCO": {
+     "2": "PSD",
+     "3": "PT"
+    },
+    "PIAUI": {
+     "1": "PSD",
+     "2": "UPP",
+     "3": "MDB"
+    },
+    "PARANA": {
+     "2": "PSB",
+     "3": "PSDB"
+    },
+    "RIOGRANDEDONORTE": {
+     "3": "PSD"
+    },
+    "RONDONIA": {
+     "2": "MDB"
+    },
+    "RORAIMA": {
+     "2": "PSB",
+     "3": "REP"
+    },
+    "RIOGRANDEDOSUL": {
+     "2": "UPP",
+     "3": "PT"
+    },
+    "SANTACATARINA": {
+     "2": "UPP",
+     "3": "MDB"
+    },
+    "SERGIPE": {
+     "2": "MDB",
+     "3": "PT"
+    },
+    "SAOPAULO": {
+     "2": "PODE",
+     "3": "PSD"
+    },
+    "TOCANTINS": {
+     "3": "PSD"
+    }
+   }
+  }
  }
 }

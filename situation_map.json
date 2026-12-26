@@ -377,6 +377,108 @@
     "Q781486": "GRN",
     "Q88967437": "TOP"
    }
+  },
+  "JPN": {
+   "last_election": "2026-02-08",
+   "next_election": "2030-02-03",
+   "estimate": true,
+   "file_has": {
+    "inflation": "2026-11",
+    "unemployment": "2026-11"
+   },
+   "election_type": "Q11267645",
+   "head": "Q1705028",
+   "pm": "LDP",
+   "economy": "oecd:JPN",
+   "parties": {
+    "Q232595": "LDP",
+    "Q21499745": "ISHIN",
+    "Q99233271": "CDP",
+    "Q1061354": "KOMEI",
+    "Q99527550": "DPFP",
+    "Q113009668": "SANSEITO",
+    "Q134414127": "MIRAI",
+    "Q641600": "JCP",
+    "Q64405573": "LIFE",
+    "Q122639399": "CPJ",
+    "Q835109": "SDP"
+   }
+  },
+  "IND": {
+   "last_election": "2024-06-01",
+   "next_election": "2029-05-26",
+   "estimate": true,
+   "file_has": {
+    "inflation": "2026-11",
+    "growth": "2026-Q3"
+   },
+   "election_type": "Q22696407",
+   "head": "Q1058",
+   "pm": "BJP",
+   "economy": "oecd:IND",
+   "parties": {
+    "Q10230": "BJP",
+    "Q10225": "INC",
+    "Q1546941": "SP",
+    "Q912899": "AITC",
+    "Q140215595": "NCPI",
+    "Q1255973": "DMK",
+    "Q124408791": "TVK",
+    "Q651141": "AIADMK",
+    "Q2279320": "TDP",
+    "Q8046035": "YSRCP",
+    "Q15940677": "JSP",
+    "Q114593583": "SHS",
+    "Q114637001": "SSUBT",
+    "Q1561861": "NCP",
+    "Q124988169": "NCPSP",
+    "Q904827": "JDU",
+    "Q3176919": "RJD",
+    "Q108829795": "LJPRV",
+    "Q234277": "CPIM",
+    "Q837159": "CPI",
+    "Q1452292": "CPIML",
+    "Q803681": "BSP",
+    "Q129844": "AAP",
+    "Q859993": "BJD",
+    "Q3518390": "BRS",
+    "Q3273397": "JMM",
+    "Q1601619": "JDS",
+    "Q5961363": "RLD",
+    "Q3196786": "IUML",
+    "Q7928160": "VCK"
+   }
+  },
+  "BRA": {
+   "last_election": "2026-10-04",
+   "next_election": "2030-10-06",
+   "election_type": "",
+   "head": "Q37181",
+   "pm": "PT",
+   "economy": "oecd:BRA",
+   "parties": {
+    "Q657089": "PT",
+    "Q504000": "PT",
+    "Q1234489": "PT",
+    "Q2731720": "PL",
+    "Q108837483": "UPP",
+    "Q732852": "UPP",
+    "Q2054750": "PSD",
+    "Q926973": "REP",
+    "Q1322751": "MDB",
+    "Q3181274": "PODE",
+    "Q1754827": "PSOL",
+    "Q10358279": "PSOL",
+    "Q2054789": "PSB",
+    "Q1322897": "PSDB",
+    "Q2598527": "PSDB",
+    "Q18552710": "NOVO",
+    "Q115156140": "PRD",
+    "Q20061311": "PRD",
+    "Q1414708": "PDT",
+    "Q3366792": "AVANTE",
+    "Q134984491": "MISSAO"
+   }
   }
  }
 }
