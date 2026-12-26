@@ -131,20 +131,22 @@ def ecb():
     return out
 
 
-def oecd():
-    """Monthly average exchange rates the ECB does not publish, OECD, CC BY 4.0: units for one euro, from the rates in dollars."""
+def for_one_dollar(*countries):
+    """Monthly averages for one US dollar, OECD, CC BY 4.0: {country: {month: units}}. EA20 is the euro."""
     by = {}
-    for r in csv.DictReader(io.StringIO(get("https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/EA20+ARG+CHL+COL.M.CC......?startPeriod=%d&format=csvfile" % (datetime.date.today().year - 6)).decode("utf-8-sig"))):
+    for r in csv.DictReader(io.StringIO(get("https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/%s.M.CC......?startPeriod=%d&format=csvfile" % ("+".join(("EA20",) + countries), datetime.date.today().year - 6)).decode("utf-8-sig"))):
         by.setdefault(r["REF_AREA"], {})[r["TIME_PERIOD"]] = float(r["OBS_VALUE"])
-    out = {"eur_" + cur: series("per_eur", "month", "OECD", "https://data-explorer.oecd.org/", [(m, v / by["EA20"][m]) for m, v in by[iso].items() if m in by["EA20"]])
-           for iso, cur in {"ARG": "ars", "CHL": "clp", "COL": "cop"}.items()}
-    for job in (peru, uruguay):  # neither the ECB nor the OECD has these two; both sources give soles or pesos for one dollar
-        try:
-            id, source, url, rows = job()
-            out[id] = series("per_eur", "month", source, url, [(m, v / by["EA20"][m]) for m, v in rows if m in by["EA20"]])
-        except Exception as e:
-            print("FAILED", job.__name__, repr(e), file=sys.stderr)
-    return out
+    return by
+
+
+def for_one_euro(source, url, rows, euro):
+    return series("per_eur", "month", source, url, [(m, v / euro[m]) for m, v in rows if m in euro])
+
+
+def oecd():
+    """Exchange rates the ECB does not publish."""
+    by = for_one_dollar("ARG", "CHL", "COL")
+    return {"eur_" + cur: for_one_euro("OECD", "https://data-explorer.oecd.org/", by[iso].items(), by["EA20"]) for iso, cur in {"ARG": "ars", "CHL": "clp", "COL": "cop"}.items()}
 
 
 def peru():
@@ -153,15 +155,25 @@ def peru():
     d = json.loads(get("https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01207PM/json/%d-1/%d-12" % (y - 6, y)))
     names = ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"]
     rows = [(p["name"], p["values"][0]) for p in d["periods"]]
-    return "eur_pen", "Banco Central de Reserva del Perú", "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01207PM/html", \
-        [("%s-%02d" % (n[-4:], names.index(n[:3].replace("Set", "Sep")) + 1), float(v)) for n, v in rows if v not in ("n.d.", "")]
+    rows = [("%s-%02d" % (n[-4:], names.index(n[:3].replace("Set", "Sep")) + 1), float(v)) for n, v in rows if v not in ("n.d.", "")]
+    return {"eur_pen": for_one_euro("Banco Central de Reserva del Perú", "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01207PM/html", rows, for_one_dollar()["EA20"])}
 
 
 def uruguay():
     """World Bank, Global Economic Monitor, CC BY 4.0. It comes out some months late."""
     y = datetime.date.today().year
-    rows = json.loads(get("https://api.worldbank.org/v2/country/URY/indicator/DPANUSLCU?source=15&format=json&per_page=400&date=%dM01:%dM12" % (y - 6, y)))[1]
-    return "eur_uyu", "World Bank", "https://databank.worldbank.org/source/global-economic-monitor-(gem)", [(r["date"].replace("M", "-"), r["value"]) for r in rows if r["value"]]
+    d = json.loads(get("https://api.worldbank.org/v2/country/URY/indicator/DPANUSLCU?source=15&format=json&per_page=400&date=%dM01:%dM12" % (y - 6, y)))[1]
+    rows = [(r["date"].replace("M", "-"), r["value"]) for r in d if r["value"]]
+    return {"eur_uyu": for_one_euro("World Bank", "https://databank.worldbank.org/source/global-economic-monitor-(gem)", rows, for_one_dollar()["EA20"])}
+
+
+def eurostat_money():
+    """Monthly average exchange rates of countries near the EU that the ECB does not publish, Eurostat."""
+    money = ["RSD", "ALL", "MKD", "MDL"]
+    d = json.loads(get("https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ert_bil_eur_m?format=JSON&statinfo=AVG&unit=NAC&lastTimePeriod=62&" + "&".join("currency=" + c for c in money)))
+    cur, time = (list(d["dimension"][k]["category"]["index"]) for k in ("currency", "time"))
+    return {"eur_" + c.lower(): series("per_eur", "month", "Eurostat", "https://ec.europa.eu/eurostat/databrowser/view/ert_bil_eur_m/default/table",
+                                       [(t, d["value"][str(i * len(time) + j)]) for j, t in enumerate(time) if str(i * len(time) + j) in d["value"]]) for i, c in enumerate(cur)}
 
 
 def eurostat():
@@ -180,7 +192,7 @@ def eurostat():
 def main():
     old = json.loads(OUT.read_text("utf8")) if OUT.exists() else {}
     data, failed = dict(old.get("series", {})), []
-    jobs = [eia, world_bank, oil_bulletin, norway, ember, ecb, oecd, eurostat]
+    jobs = [eia, world_bank, oil_bulletin, norway, ember, ecb, oecd, peru, uruguay, eurostat, eurostat_money]
     with ThreadPoolExecutor() as pool:
         for job, future in [(j, pool.submit(j)) for j in jobs]:
             try:
