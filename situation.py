@@ -36,12 +36,13 @@ def heads():
     """Country: {person: {"since": day, "parties": {...}}} for the heads of government in office.
     When an old one was left without an end date, the preferred one counts if it is also the newest.
     `head_of_state` in the map is for a president who governs next to a prime minister, as in South Korea.
-    A head without a starting day, as in Albania, counts only when there is no other."""
-    out = defaultdict(dict)
+    A head without a starting day, as in Albania, counts only when there is no other.
+    `code` is for a country with another code in Wikidata, as Kosovo."""
+    out, codes = defaultdict(dict), {c.get("code", i): i for i, c in MAP.items()}
     for r in sparql("""SELECT ?iso ?h ?start ?party ?rank WHERE { VALUES (?iso ?in ?is) { %s } ?c wdt:P298 ?iso; ?in ?s.
         ?s ?is ?h; wikibase:rank ?rank. OPTIONAL { ?s pq:P580 ?start } FILTER NOT EXISTS { ?s pq:P582 ?e }
-        OPTIONAL { ?h p:P102 ?m. ?m ps:P102 ?party. FILTER NOT EXISTS { ?m pq:P582 ?x } } }""" % " ".join('("%s" p:%s ps:%s)' % (i, *["P35" if c.get("head_of_state") else "P6"] * 2) for i, c in MAP.items())):
-        p = out[r["iso"]].setdefault(r["h"], {"since": r.get("start", "")[:10], "parties": set(), "best": r["rank"].endswith("PreferredRank")})
+        OPTIONAL { ?h p:P102 ?m. ?m ps:P102 ?party. FILTER NOT EXISTS { ?m pq:P582 ?x } } }""" % " ".join('("%s" p:%s ps:%s)' % (c.get("code", i), *["P35" if c.get("head_of_state") else "P6"] * 2) for i, c in MAP.items())):
+        p = out[codes[r["iso"]]].setdefault(r["h"], {"since": r.get("start", "")[:10], "parties": set(), "best": r["rank"].endswith("PreferredRank")})
         p["parties"].add(r.get("party", ""))
     for iso, people in out.items():
         people = out[iso] = {w: h for w, h in people.items() if h["since"]} or people

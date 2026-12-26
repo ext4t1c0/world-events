@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-26T11:09Z",
+ "updated": "2026-12-26T12:12Z",
  "sources": {
-  "Wikidata": "2026-12-26T11:09Z",
-  "Eurostat, OECD": "2026-12-26T11:09Z",
-  "UCDP": "2026-12-26T11:09Z"
+  "Wikidata": "2026-12-26T12:12Z",
+  "Eurostat, OECD": "2026-12-26T12:12Z",
+  "UCDP": "2026-12-26T12:12Z"
  },
  "countries": {
   "PRT": {
@@ -1256,6 +1256,55 @@
      7.5,
      "2026-Q3",
      "BNS"
+    ]
+   }
+  },
+  "ISR": {
+   "last_election": "2026-10-27",
+   "checked": "2026-12-26",
+   "economy": {
+    "inflation": [
+     1.4,
+     "2026-11",
+     "OECD"
+    ],
+    "unemployment": [
+     3.1,
+     "2026-10",
+     "OECD"
+    ],
+    "growth": [
+     6.7,
+     "2026-Q3",
+     "OECD"
+    ]
+   }
+  },
+  "XKX": {
+   "last_election": "2026-06-07",
+   "checked": "2026-12-26",
+   "estimate": true,
+   "economy": {
+    "inflation": [
+     5.9,
+     "2026-11",
+     "Eurostat"
+    ]
+   }
+  },
+  "BIH": {
+   "last_election": "2026-10-04",
+   "checked": "2026-12-26",
+   "economy": {
+    "unemployment": [
+     11.4,
+     "2026-09",
+     "Eurostat"
+    ],
+    "growth": [
+     2.4,
+     "2026-Q2",
+     "Eurostat"
     ]
    }
   }

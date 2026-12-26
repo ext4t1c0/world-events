@@ -1,5 +1,5 @@
 {
- "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file. Lithuania voted on 13 and 27 October 2024, but Wikidata has the 31st as the second day, so that is its last_election here. The head of Switzerland is the Federal Council itself, which has no date in Wikidata: the law keeps it until the next election. Albania's head has no date there either. North Macedonia's elections have only the general kind of all countries, so they are not followed.",
+ "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file. Lithuania voted on 13 and 27 October 2024, but Wikidata has the 31st as the second day, so that is its last_election here. The head of Switzerland is the Federal Council itself, which has no date in Wikidata: the law keeps it until the next election. Albania's head has no date there either. The elections of North Macedonia and Bosnia and Herzegovina have only the general kind of all countries, so they are not followed.",
  "countries": {
   "PRT": {
    "last_election": "2025-05-18",
@@ -984,6 +984,76 @@
     "Q4345957": "PPDA",
     "Q7314695": "PN",
     "Q111133867": "MAN"
+   }
+  },
+  "ISR": {
+   "last_election": "2026-10-27",
+   "next_election": "2030-10-29",
+   "election_type": "Q24659965",
+   "head": "Q796885",
+   "pm": "YAS",
+   "economy": "oecd:ISR",
+   "parties": {
+    "Q136306684": "YAS",
+    "Q187009": "LIK",
+    "Q18913555": "JL",
+    "Q126948059": "DEM",
+    "Q249078": "RAAM",
+    "Q46559": "OY",
+    "Q1466053": "UTJ",
+    "Q904635": "SHAS",
+    "Q2665610": "RZP",
+    "Q622716": "YA",
+    "Q514442": "YB"
+   }
+  },
+  "XKX": {
+   "last_election": "2026-06-07",
+   "next_election": "2030-06-09",
+   "estimate": true,
+   "code": "XKS",
+   "election_type": "Q22276226",
+   "head": "Q441633",
+   "pm": "LVV",
+   "economy": "eurostat:XK",
+   "parties": {
+    "Q29534": "LVV",
+    "Q1186316": "PDK",
+    "Q1164022": "LDK",
+    "Q1265971": "AAK",
+    "Q22205328": "SL",
+    "Q1785078": "KDTP",
+    "Q115805617": "ZSPO",
+    "Q7006883": "IRDK",
+    "Q18712927": "PLE",
+    "Q84830989": "JGP",
+    "Q1228840": "PREBK"
+   }
+  },
+  "BIH": {
+   "last_election": "2026-10-04",
+   "next_election": "2030-10-06",
+   "election_type": "",
+   "head": "Q387491",
+   "pm": "HDZ",
+   "economy": "eurostat:BA",
+   "parties": {
+    "Q1132677": "SDA",
+    "Q1258283": "SNSD",
+    "Q1143161": "SDP",
+    "Q16792": "HDZ",
+    "Q141415710": "PSS",
+    "Q290118": "SBIH",
+    "Q1164533": "SDS",
+    "Q97515918": "NIP",
+    "Q13231807": "DF",
+    "Q141684953": "C5",
+    "Q106449242": "NES",
+    "Q946306": "NS",
+    "Q122181806": "ZPR",
+    "Q2632431": "DNS",
+    "Q1276922": "SP",
+    "Q25462198": "US"
    }
   }
  }
