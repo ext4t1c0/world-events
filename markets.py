@@ -145,8 +145,8 @@ def for_one_euro(source, url, rows, euro):
 
 def oecd():
     """Exchange rates the ECB does not publish."""
-    by = for_one_dollar("ARG", "CHL", "COL")
-    return {"eur_" + cur: for_one_euro("OECD", "https://data-explorer.oecd.org/", by[iso].items(), by["EA20"]) for iso, cur in {"ARG": "ars", "CHL": "clp", "COL": "cop"}.items()}
+    by = for_one_dollar("ARG", "CHL", "COL", "RUS")
+    return {"eur_" + cur: for_one_euro("OECD", "https://data-explorer.oecd.org/", by[iso].items(), by["EA20"]) for iso, cur in {"ARG": "ars", "CHL": "clp", "COL": "cop", "RUS": "rub"}.items()}
 
 
 def peru():
@@ -159,12 +159,15 @@ def peru():
     return {"eur_pen": for_one_euro("Banco Central de Reserva del Perú", "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01207PM/html", rows, for_one_dollar()["EA20"])}
 
 
-def uruguay():
-    """World Bank, Global Economic Monitor, CC BY 4.0. It comes out some months late."""
+def world_bank_money():
+    """Exchange rates of Uruguay and Belarus. World Bank, Global Economic Monitor, CC BY 4.0. They come out some months late."""
     y = datetime.date.today().year
-    d = json.loads(get("https://api.worldbank.org/v2/country/URY/indicator/DPANUSLCU?source=15&format=json&per_page=400&date=%dM01:%dM12" % (y - 6, y)))[1]
-    rows = [(r["date"].replace("M", "-"), r["value"]) for r in d if r["value"]]
-    return {"eur_uyu": for_one_euro("World Bank", "https://databank.worldbank.org/source/global-economic-monitor-(gem)", rows, for_one_dollar()["EA20"])}
+    out, euro = {}, for_one_dollar()["EA20"]
+    for iso, cur in {"URY": "uyu", "BLR": "byn"}.items():
+        d = json.loads(get("https://api.worldbank.org/v2/country/%s/indicator/DPANUSLCU?source=15&format=json&per_page=400&date=%dM01:%dM12" % (iso, y - 6, y)))[1]
+        rows = [(r["date"].replace("M", "-"), r["value"]) for r in d if r["value"]]
+        out["eur_" + cur] = for_one_euro("World Bank", "https://databank.worldbank.org/source/global-economic-monitor-(gem)", rows, euro)
+    return out
 
 
 def eurostat_money():
@@ -192,7 +195,7 @@ def eurostat():
 def main():
     old = json.loads(OUT.read_text("utf8")) if OUT.exists() else {}
     data, failed = dict(old.get("series", {})), []
-    jobs = [eia, world_bank, oil_bulletin, norway, ember, ecb, oecd, peru, uruguay, eurostat, eurostat_money]
+    jobs = [eia, world_bank, oil_bulletin, norway, ember, ecb, oecd, peru, world_bank_money, eurostat, eurostat_money]
     with ThreadPoolExecutor() as pool:
         for job, future in [(j, pool.submit(j)) for j in jobs]:
             try:
