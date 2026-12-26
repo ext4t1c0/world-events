@@ -123,7 +123,7 @@ def ecb():
         if day.get("time"):
             for c in day:
                 by.setdefault(c.get("currency"), []).append((day.get("time"), c.get("rate")))
-    for cur in ["USD", "GBP", "CHF", "JPY", "CNY", "BRL", "PLN", "TRY", "SEK", "NOK", "DKK", "CZK", "HUF", "CAD", "AUD", "INR", "ISK", "NZD", "KRW"]:
+    for cur in ["USD", "GBP", "CHF", "JPY", "CNY", "BRL", "PLN", "TRY", "SEK", "NOK", "DKK", "CZK", "HUF", "CAD", "AUD", "INR", "ISK", "NZD", "KRW", "MXN"]:
         out["eur_" + cur.lower()] = series("per_eur", "day", "European Central Bank", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html", by[cur], 4)
     rows = csv.DictReader(io.StringIO(get("https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1500&format=csvdata").decode()))
     last = {r["TIME_PERIOD"][:7]: r["OBS_VALUE"] for r in rows}  # the rate at the end of each month
@@ -134,10 +134,34 @@ def ecb():
 def oecd():
     """Monthly average exchange rates the ECB does not publish, OECD, CC BY 4.0: units for one euro, from the rates in dollars."""
     by = {}
-    for r in csv.DictReader(io.StringIO(get("https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/EA20+ARG+CHL.M.CC......?startPeriod=%d&format=csvfile" % (datetime.date.today().year - 6)).decode("utf-8-sig"))):
+    for r in csv.DictReader(io.StringIO(get("https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/EA20+ARG+CHL+COL.M.CC......?startPeriod=%d&format=csvfile" % (datetime.date.today().year - 6)).decode("utf-8-sig"))):
         by.setdefault(r["REF_AREA"], {})[r["TIME_PERIOD"]] = float(r["OBS_VALUE"])
-    return {"eur_" + cur: series("per_eur", "month", "OECD", "https://data-explorer.oecd.org/", [(m, v / by["EA20"][m]) for m, v in by[iso].items() if m in by["EA20"]])
-            for iso, cur in {"ARG": "ars", "CHL": "clp"}.items()}
+    out = {"eur_" + cur: series("per_eur", "month", "OECD", "https://data-explorer.oecd.org/", [(m, v / by["EA20"][m]) for m, v in by[iso].items() if m in by["EA20"]])
+           for iso, cur in {"ARG": "ars", "CHL": "clp", "COL": "cop"}.items()}
+    for job in (peru, uruguay):  # neither the ECB nor the OECD has these two; both sources give soles or pesos for one dollar
+        try:
+            id, source, url, rows = job()
+            out[id] = series("per_eur", "month", source, url, [(m, v / by["EA20"][m]) for m, v in rows if m in by["EA20"]])
+        except Exception as e:
+            print("FAILED", job.__name__, repr(e), file=sys.stderr)
+    return out
+
+
+def peru():
+    """Banco Central de Reserva del Perú, average between banks. Its terms allow reproduction with the source named."""
+    y = datetime.date.today().year
+    d = json.loads(get("https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01207PM/json/%d-1/%d-12" % (y - 6, y)))
+    names = ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"]
+    rows = [(p["name"], p["values"][0]) for p in d["periods"]]
+    return "eur_pen", "Banco Central de Reserva del Perú", "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01207PM/html", \
+        [("%s-%02d" % (n[-4:], names.index(n[:3].replace("Set", "Sep")) + 1), float(v)) for n, v in rows if v not in ("n.d.", "")]
+
+
+def uruguay():
+    """World Bank, Global Economic Monitor, CC BY 4.0. It comes out some months late."""
+    y = datetime.date.today().year
+    rows = json.loads(get("https://api.worldbank.org/v2/country/URY/indicator/DPANUSLCU?source=15&format=json&per_page=400&date=%dM01:%dM12" % (y - 6, y)))[1]
+    return "eur_uyu", "World Bank", "https://databank.worldbank.org/source/global-economic-monitor-(gem)", [(r["date"].replace("M", "-"), r["value"]) for r in rows if r["value"]]
 
 
 def eurostat():
