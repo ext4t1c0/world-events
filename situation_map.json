@@ -1,5 +1,5 @@
 {
- "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file. Lithuania voted on 13 and 27 October 2024, but Wikidata has the 31st as the second day, so that is its last_election here. The head of Switzerland is the Federal Council itself, which has no date in Wikidata: the law keeps it until the next election. Albania's head has no date there either. The elections of North Macedonia and Bosnia and Herzegovina have only the general kind of all countries, so they are not followed.",
+ "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file. Lithuania voted on 13 and 27 October 2024, but Wikidata has the 31st as the second day, so that is its last_election here. The head of Switzerland is the Federal Council itself, which has no date in Wikidata: the law keeps it until the next election. Albania's head has no date there either. The elections of North Macedonia and Bosnia and Herzegovina have only the general kind of all countries, so they are not followed. San Marino has no head of government, so the secretary for foreign affairs is followed.",
  "countries": {
   "PRT": {
    "last_election": "2025-05-18",
@@ -1054,6 +1054,57 @@
     "Q2632431": "DNS",
     "Q1276922": "SP",
     "Q25462198": "US"
+   }
+  },
+  "AND": {
+   "last_election": "2023-04-02",
+   "next_election": "2027-05-30",
+   "estimate": true,
+   "election_type": "Q22276316",
+   "head": "Q21001195",
+   "pm": "DA",
+   "economy": "",
+   "parties": {
+    "Q24863": "DA",
+    "Q116153001": "CON",
+    "Q24866": "PS",
+    "Q116465504": "AE",
+    "Q116466813": "ACC",
+    "Q20104903": "CCO"
+   }
+  },
+  "LIE": {
+   "last_election": "2025-02-09",
+   "next_election": "2029-02-11",
+   "estimate": true,
+   "election_type": "Q22695893",
+   "head": "Q129676165",
+   "pm": "VU",
+   "economy": "",
+   "parties": {
+    "Q49673": "VU",
+    "Q49670": "FBP",
+    "Q64441611": "DPL",
+    "Q49668": "FL"
+   }
+  },
+  "SMR": {
+   "last_election": "2024-06-09",
+   "next_election": "2029-06-10",
+   "estimate": true,
+   "office": "Q3954367",
+   "election_type": "Q22695896",
+   "head": "Q15998324",
+   "pm": "PDCS",
+   "economy": "",
+   "parties": {
+    "Q44282": "PDCS",
+    "Q107657249": "LIB",
+    "Q44102": "PSD",
+    "Q39056971": "RF",
+    "Q105475605": "DML",
+    "Q126946890": "AR",
+    "Q25399163": "RETE"
    }
   }
  }
