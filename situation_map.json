@@ -1,5 +1,5 @@
 {
- "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file. Lithuania voted on 13 and 27 October 2024, but Wikidata has the 31st as the second day, so that is its last_election here.",
+ "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file. Lithuania voted on 13 and 27 October 2024, but Wikidata has the 31st as the second day, so that is its last_election here. The head of Switzerland is the Federal Council itself, which has no date in Wikidata, so its government is never confirmed here: the law keeps it until the next election.",
  "countries": {
   "PRT": {
    "last_election": "2025-05-18",
@@ -601,6 +601,129 @@
     "Q51077566": "LRP",
     "Q1142007": "DP",
     "Q64252730": "LP"
+   }
+  },
+  "ISL": {
+   "last_election": "2024-11-30",
+   "next_election": "2028-11-25",
+   "estimate": true,
+   "election_type": "Q22276080",
+   "head": "Q108856371",
+   "pm": "S",
+   "economy": "eurostat:IS",
+   "parties": {
+    "Q1141127": "S",
+    "Q218303": "D",
+    "Q41280154": "M",
+    "Q23789296": "C",
+    "Q1046777": "B",
+    "Q1130754": "V",
+    "Q27273216": "F",
+    "Q31750381": "J",
+    "Q198403": "P"
+   }
+  },
+  "LUX": {
+   "last_election": "2023-10-08",
+   "next_election": "2028-10-08",
+   "election_type": "Q22266624",
+   "head": "Q592101",
+   "pm": "CSV",
+   "economy": "eurostat:LU",
+   "parties": {
+    "Q1344670": "CSV",
+    "Q1029792": "DP",
+    "Q1070311": "LSAP",
+    "Q339280": "ADR",
+    "Q1270494": "LENK",
+    "Q3079953": "PIR",
+    "Q110980566": "FOK",
+    "Q121673399": "LF",
+    "Q321673": "KPL",
+    "Q767761": "GRE"
+   }
+  },
+  "BGR": {
+   "last_election": "2026-04-19",
+   "next_election": "2030-06-16",
+   "estimate": true,
+   "election_type": "Q22275982",
+   "head": "Q26257557",
+   "pm": "PB",
+   "economy": "eurostat:BG",
+   "parties": {
+    "Q138546752": "PB",
+    "Q133968": "GERB",
+    "Q115817806": "GERB",
+    "Q108601789": "PP",
+    "Q62808154": "DB",
+    "Q164242": "DPS",
+    "Q28943121": "VAZ",
+    "Q752259": "BSP",
+    "Q126688908": "MECH",
+    "Q126478515": "VEL",
+    "Q139963336": "SIY",
+    "Q130313846": "APS",
+    "Q98098908": "ITN"
+   }
+  },
+  "MLT": {
+   "last_election": "2026-05-30",
+   "next_election": "2031-05-24",
+   "estimate": true,
+   "election_type": "Q16939528",
+   "head": "Q37860840",
+   "pm": "PL",
+   "economy": "eurostat:MT",
+   "parties": {
+    "Q684886": "PL",
+    "Q594056": "PN",
+    "Q132126726": "MOM",
+    "Q104001229": "ADPD",
+    "Q110221237": "AHW"
+   }
+  },
+  "CYP": {
+   "last_election": "2026-05-24",
+   "next_election": "2031-05-25",
+   "estimate": true,
+   "election_type": "Q22275878",
+   "head": "Q48905549",
+   "pm": "IND",
+   "economy": "eurostat:CY",
+   "parties": {
+    "Q644973": "DISY",
+    "Q212158": "AKEL",
+    "Q2748384": "ELAM",
+    "Q816863": "DIKO",
+    "Q139552238": "ALMA",
+    "Q138026801": "ADK",
+    "Q259800": "EDEK",
+    "Q125881259": "KEKK",
+    "Q60785287": "DIPA",
+    "Q123858100": "VOLT",
+    "Q1650110": "KOSP",
+    "Q327591": "IND"
+   }
+  },
+  "CHE": {
+   "last_election": "2023-10-22",
+   "next_election": "2027-10-24",
+   "election_type": "Q22160401",
+   "head": "Q30917",
+   "pm": "SVP",
+   "economy": "eurostat:CH",
+   "parties": {
+    "Q385258": "SVP",
+    "Q303745": "SP",
+    "Q202638": "FDP",
+    "Q100934025": "MITTE",
+    "Q659739": "GPS",
+    "Q545900": "GLP",
+    "Q667718": "EVP",
+    "Q667836": "EDU",
+    "Q668101": "LEGA",
+    "Q663580": "MCG"
    }
   }
  }
