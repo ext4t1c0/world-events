@@ -803,6 +803,88 @@
     "Q598744": "FIT",
     "Q124102072": "IF"
    }
+  },
+  "URY": {
+   "last_election": "2024-10-27",
+   "next_election": "2029-10-28",
+   "election_type": "Q22338592",
+   "head": "Q19946921",
+   "pm": "FA",
+   "economy": "",
+   "parties": {
+    "Q1066799": "FA",
+    "Q1549793": "PN",
+    "Q1430823": "PC",
+    "Q127347656": "IS",
+    "Q63495952": "CA",
+    "Q1624802": "PI"
+   }
+  },
+  "COL": {
+   "last_election": "2026-03-08",
+   "next_election": "2030-03-10",
+   "head_of_state": true,
+   "election_type": "Q18248981",
+   "head": "Q137204778",
+   "pm": "DP",
+   "economy": "oecd:COL",
+   "parties": {
+    "Q140034366": "DP",
+    "Q107790469": "PH",
+    "Q135581316": "PH",
+    "Q15909095": "CD",
+    "Q939021": "PL",
+    "Q747333": "PC",
+    "Q973542": "PU",
+    "Q429642": "CR",
+    "Q1452567": "AV",
+    "Q3326610": "MSN",
+    "Q13988": "MIRA",
+    "Q7009804": "NL",
+    "Q112111634": "CREE"
+   },
+   "file_has": {
+    "unemployment": "2026-11"
+   }
+  },
+  "MEX": {
+   "last_election": "2024-06-02",
+   "next_election": "2027-06-06",
+   "head_of_state": true,
+   "election_type": "",
+   "head": "Q5771800",
+   "pm": "MORENA",
+   "economy": "oecd:MEX",
+   "parties": {
+    "Q15717618": "MORENA",
+    "Q383718": "PVEM",
+    "Q540320": "PT",
+    "Q851087": "PAN",
+    "Q682969": "PRI",
+    "Q10920094": "MC",
+    "Q140370199": "PAZ",
+    "Q140358103": "SOMOS"
+   },
+   "file_has": {
+    "unemployment": "2026-11"
+   }
+  },
+  "PER": {
+   "last_election": "2026-04-12",
+   "next_election": "2031-04-13",
+   "head_of_state": true,
+   "election_type": "",
+   "head": "Q235137",
+   "pm": "FP",
+   "economy": "bcrp",
+   "parties": {
+    "Q1472820": "FP",
+    "Q76656948": "JP",
+    "Q101116021": "RP",
+    "Q130172024": "PBG",
+    "Q27961548": "OBRAS",
+    "Q130170951": "AN"
+   }
   }
  }
 }

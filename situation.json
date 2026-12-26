@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-26T05:02Z",
+ "updated": "2026-12-26T09:12Z",
  "sources": {
-  "Wikidata": "2026-12-26T05:02Z",
-  "Eurostat, OECD": "2026-12-26T05:02Z",
-  "UCDP": "2026-12-26T05:02Z"
+  "Wikidata": "2026-12-26T09:12Z",
+  "Eurostat, OECD": "2026-12-26T09:12Z",
+  "UCDP": "2026-12-26T09:12Z"
  },
  "countries": {
   "PRT": {
@@ -1123,6 +1123,59 @@
      -1.1,
      "2026-Q3",
      "OECD"
+    ]
+   }
+  },
+  "URY": {
+   "last_election": "2024-10-27",
+   "checked": "2026-12-26",
+   "economy": {}
+  },
+  "COL": {
+   "last_election": "2026-03-08",
+   "checked": "2026-12-26",
+   "economy": {
+    "inflation": [
+     6.6,
+     "2026-11",
+     "OECD"
+    ],
+    "growth": [
+     0.5,
+     "2026-Q3",
+     "OECD"
+    ]
+   }
+  },
+  "MEX": {
+   "last_election": "2024-06-02",
+   "checked": "2026-12-26",
+   "economy": {
+    "inflation": [
+     3.9,
+     "2026-11",
+     "OECD"
+    ],
+    "growth": [
+     3.3,
+     "2026-Q3",
+     "OECD"
+    ]
+   }
+  },
+  "PER": {
+   "last_election": "2026-04-12",
+   "checked": "2026-12-26",
+   "economy": {
+    "inflation": [
+     6.3,
+     "2026-11",
+     "BCRP"
+    ],
+    "growth": [
+     3.1,
+     "2026-Q3",
+     "BCRP"
     ]
    }
   }

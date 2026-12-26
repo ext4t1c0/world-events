@@ -6,6 +6,7 @@ Sources:
   Wikidata  who leads each government, elections held or called (CC0)
   Eurostat  prices, jobs, growth and debt of EU countries (reuse allowed with credit)
   OECD      the same for the United Kingdom and the United States (CC BY 4.0, except debt)
+  BCRP      prices and growth of Peru, which has no figures in the OECD (free to use with credit)
   UCDP      wars between or against governments, deaths of the last three months (CC BY 4.0)
 
 Seats and coalitions have no open source that is always right, so they are typed in situation_manual.json. When an
@@ -140,8 +141,23 @@ def oecd(what):
     return {what: out}
 
 
+def bcrp(what):
+    """The central bank of Peru. Its periods are "Nov.2026" or "Q3.26"."""
+    if not any(c["economy"] == "bcrp" for c in MAP.values()):
+        return {}
+    code, span = {"inflation": ("PN01273PM", "%d-1/%d-12"), "growth": ("PN02507AQ", "%d-1/%d-4")}[what]
+    d = json.loads(get("https://estadisticas.bcrp.gob.pe/estadisticas/series/api/%s/json/%s/ing" % (code, span % (NOW.year - 1, NOW.year))))
+    out = {}
+    for p in d["periods"]:   # from old to new; a value that is missing is "n.d."
+        a, year = p["name"].split(".")
+        when = "20%s-%s" % (year, a) if a[0] == "Q" else "%s-%02d" % (year, "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split().index(a) + 1)
+        if re.fullmatch(r"-?\d+(\.\d+)?", p["values"][0]):
+            out = {iso: [round(float(p["values"][0]), 1), when, "BCRP"] for iso, c in MAP.items() if c["economy"] == "bcrp"}
+    return {what: out}
+
+
 def economy():
-    jobs = [(eurostat, k) for k in EUROSTAT] + [(oecd, k) for k in ("inflation", "unemployment", "growth")]
+    jobs = [(eurostat, k) for k in EUROSTAT] + [(oecd, k) for k in ("inflation", "unemployment", "growth")] + [(bcrp, k) for k in ("inflation", "growth")]
 
     def run(job):
         try:
