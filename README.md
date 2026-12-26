@@ -8,6 +8,8 @@ It holds facts only (what, where, when, how strong) and a link to each source. N
 
 `status` is `confirmed` when an official body reports the event and `reported` when it comes from news sites only. Reported events are coded by machine and **some of them are wrong**: open the link before relying on one.
 
+`week` holds the last seven days, put together from earlier runs: news keep the strongest day of each subject, official events keep their newest figures and highest alert. `days` lists the days it has seen.
+
 ## Sources and terms
 
 | Source | Used for | Terms |

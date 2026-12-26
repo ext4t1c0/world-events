@@ -224,6 +224,29 @@ def merge(events):
     return sorted(out, key=lambda e: (e["day"], e["level"]), reverse=True)
 
 
+def week(old, events):
+    """The last seven days, because each run only sees the present. News keep the strongest day of each subject. Official
+    events keep their newest figures and their highest alert, also when an earthquake is first in GDACS and later in USGS."""
+    first = day(NOW - dt.timedelta(days=6))
+    links = lambda e: {s["url"] for s in e["sources"]}
+    best = {}
+    for e in old.get("week", {}).get("events", []) + events:
+        if not first <= e["day"] <= day(NOW):
+            continue
+        if e["id"].startswith("gdelt-"):
+            key = (e["kind"], e["iso"], e.get("other", ""))
+            if key not in best or (e["level"], e["value"], e["day"]) >= (best[key]["level"], best[key]["value"], best[key]["day"]):
+                best[key] = e
+            continue
+        for k in [k for k, b in best.items() if k == e["id"] or (e["kind"] == b["kind"] == "quake" and links(e) & links(b))]:
+            b = best.pop(k)
+            e = e | {"level": max(e["level"], b["level"]), "sources": e["sources"] + [s for s in b["sources"] if s["url"] not in links(e)]}
+        best[e["id"]] = e
+    kept = sorted(best.values(), key=lambda e: (e["level"], e["value"]), reverse=True)[:150]
+    days = sorted({d for d in old.get("week", {}).get("days", []) if first <= d} | {day(NOW)})
+    return {"days": days, "events": kept}
+
+
 def main(path):
     old = {}
     if os.path.exists(path):
@@ -243,8 +266,9 @@ def main(path):
     if not any(v.startswith(NOW.strftime("%Y-%m-%dT%H")) for v in state.values()):
         sys.exit("no source answered; the file was left as it was")
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    events = merge(events)
     with open(path + ".new", "w", encoding="utf-8", newline="\n") as f:
-        json.dump({"version": 1, "updated": NOW.strftime("%Y-%m-%dT%H:%MZ"), "sources": state, "events": merge(events)}, f, ensure_ascii=False, indent=1)
+        json.dump({"version": 1, "updated": NOW.strftime("%Y-%m-%dT%H:%MZ"), "sources": state, "events": events, "week": week(old, events)}, f, ensure_ascii=False, indent=1)
     os.replace(path + ".new", path)
 
 
