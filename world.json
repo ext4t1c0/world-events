@@ -1,23 +1,23 @@
 {
  "version": 1,
- "updated": "2026-12-25T20:48Z",
+ "updated": "2026-12-26T01:03Z",
  "sources": {
-  "USGS": "2026-12-25T20:48Z",
-  "GDACS": "2026-12-25T20:48Z",
-  "WHO": "2026-12-25T20:48Z",
-  "GDELT": "2026-12-25T20:48Z"
+  "USGS": "2026-12-26T01:03Z",
+  "GDACS": "2026-12-26T01:03Z",
+  "WHO": "2026-12-26T01:03Z",
+  "GDELT": "2026-12-26T01:03Z"
  },
  "events": [
   {
-   "id": "gdelt-conflict-FIN-20261225",
+   "id": "gdelt-conflict-FIN-20261226",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "iso": "FIN",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 40,
+   "value": 48,
    "status": "reported",
    "sources": [
     {
@@ -31,15 +31,15 @@
    ]
   },
   {
-   "id": "gdelt-conflict-RUS-20261225",
+   "id": "gdelt-conflict-RUS-20261226",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "iso": "RUS",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 36,
+   "value": 43,
    "status": "reported",
    "sources": [
     {
@@ -53,20 +53,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-UKR-20261225",
+   "id": "gdelt-conflict-UKR-20261226",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "iso": "UKR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 31,
+   "value": 34,
    "status": "reported",
    "sources": [
     {
-     "name": "euronews.com",
-     "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     "name": "theadvocate.com.au",
+     "url": "https://www.theadvocate.com.au/story/9414108/kyiv-mayor-reports-renewed-attacks-after-ceasefire-ends/"
     },
     {
      "name": "GDELT",
@@ -75,20 +75,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SDN-20261225",
+   "id": "gdelt-conflict-SDN-20261226",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "iso": "SDN",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 17,
+   "value": 19,
    "status": "reported",
    "sources": [
     {
-     "name": "dabangasudan.org",
-     "url": "https://www.dabangasudan.org/en/all-news/article/sudan-armed-forces-claim-rsf-ground-attack-repelled-as-drones-hit-el-gedaref"
+     "name": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
     },
     {
      "name": "GDELT",
@@ -97,10 +97,10 @@
    ]
   },
   {
-   "id": "gdelt-agreement-AUSSLB-20261225",
+   "id": "gdelt-agreement-AUSSLB-20261226",
    "kind": "agreement",
    "level": 1,
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "iso": "AUS",
    "other": "SLB",
    "lat": null,
@@ -119,10 +119,10 @@
    ]
   },
   {
-   "id": "gdelt-conflict-ETH-20261225",
+   "id": "gdelt-conflict-ETH-20261226",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "iso": "ETH",
    "other": "",
    "lat": null,
@@ -141,37 +141,15 @@
    ]
   },
   {
-   "id": "gdelt-conflict-IRN-20261225",
+   "id": "gdelt-conflict-IRQ-20261226",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-25",
-   "iso": "IRN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 10,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "tribune.com.pk",
-     "url": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-IRQ-20261225",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-25",
+   "day": "2026-12-26",
    "iso": "IRQ",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 9,
+   "value": 10,
    "status": "reported",
    "sources": [
     {
@@ -185,10 +163,32 @@
    ]
   },
   {
-   "id": "gdelt-conflict-YEM-20261225",
+   "id": "gdelt-conflict-IRN-20261226",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-25",
+   "day": "2026-12-26",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 9,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "tribune.com.pk",
+     "url": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-YEM-20261226",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-26",
    "iso": "YEM",
    "other": "",
    "lat": null,
@@ -207,11 +207,11 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SAU-20261225",
+   "id": "gdelt-conflict-KWT-20261226",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-25",
-   "iso": "SAU",
+   "day": "2026-12-26",
+   "iso": "KWT",
    "other": "",
    "lat": null,
    "lon": null,
@@ -219,30 +219,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/yemeni-army-repels-houthi-attacks-in-taiz/4170527"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-protest-IND-20261225",
-   "kind": "protest",
-   "level": 1,
-   "day": "2026-12-25",
-   "iso": "IND",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "freepressjournal.in",
-     "url": "https://www.freepressjournal.in/indore/around-200-residents-protest-traffic-congestion-encroachments-along-indores-bholaram-ustad-marg-demand-immediate-action"
+     "name": "geo.tv",
+     "url": "https://www.geo.tv/latest/696544-kuwait-says-thursday-drone-attack-launched-from-iraqi-territory"
     },
     {
      "name": "GDELT",
