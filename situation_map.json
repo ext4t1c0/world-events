@@ -1106,6 +1106,40 @@
     "Q126946890": "AR",
     "Q25399163": "RETE"
    }
+  },
+  "BLR": {
+   "last_election": "2024-02-25",
+   "next_election": "2029-02-25",
+   "estimate": true,
+   "head_of_state": true,
+   "election_type": "Q22330922",
+   "head": "Q2866",
+   "pm": "IND",
+   "economy": "",
+   "parties": {
+    "Q14340731": "BRUS",
+    "Q2436636": "RPTS",
+    "Q325413": "CPB",
+    "Q2994036": "LDPB"
+   }
+  },
+  "RUS": {
+   "last_election": "2026-09-20",
+   "next_election": "2031-09-21",
+   "estimate": true,
+   "head_of_state": true,
+   "election_type": "Q4128600",
+   "head": "Q7747",
+   "pm": "IND",
+   "economy": "",
+   "parties": {
+    "Q151469": "ER",
+    "Q192187": "KPRF",
+    "Q212115": "LDPR",
+    "Q98842815": "NL",
+    "Q210692": "SR",
+    "Q1190255": "ROD"
+   }
   }
  }
 }

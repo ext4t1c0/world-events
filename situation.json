@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-26T13:29Z",
+ "updated": "2026-12-26T16:57Z",
  "sources": {
-  "Wikidata": "2026-12-26T13:29Z",
-  "Eurostat, OECD": "2026-12-26T13:29Z",
-  "UCDP": "2026-12-26T13:29Z"
+  "Wikidata": "2026-12-26T16:57Z",
+  "Eurostat, OECD": "2026-12-26T16:57Z",
+  "UCDP": "2026-12-26T16:57Z"
  },
  "countries": {
   "PRT": {
@@ -1322,6 +1322,18 @@
   },
   "SMR": {
    "last_election": "2024-06-09",
+   "checked": "2026-12-26",
+   "estimate": true,
+   "economy": {}
+  },
+  "BLR": {
+   "last_election": "2024-02-25",
+   "checked": "2026-12-26",
+   "estimate": true,
+   "economy": {}
+  },
+  "RUS": {
+   "last_election": "2026-09-20",
    "checked": "2026-12-26",
    "estimate": true,
    "economy": {}
