@@ -1,35 +1,13 @@
 {
  "version": 1,
- "updated": "2026-12-26T01:03Z",
+ "updated": "2026-12-26T07:12Z",
  "sources": {
-  "USGS": "2026-12-26T01:03Z",
-  "GDACS": "2026-12-26T01:03Z",
-  "WHO": "2026-12-26T01:03Z",
-  "GDELT": "2026-12-26T01:03Z"
+  "USGS": "2026-12-26T07:12Z",
+  "GDACS": "2026-12-26T07:12Z",
+  "WHO": "2026-12-26T07:12Z",
+  "GDELT": "2026-12-26T07:12Z"
  },
  "events": [
-  {
-   "id": "gdelt-conflict-FIN-20261226",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-26",
-   "iso": "FIN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 48,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "freemalaysiatoday.com",
-     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/finland-says-object-it-shot-down-was-likely-a-russian-cruise-missile"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
   {
    "id": "gdelt-conflict-RUS-20261226",
    "kind": "conflict",
@@ -39,12 +17,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 43,
+   "value": 56,
    "status": "reported",
    "sources": [
     {
      "name": "bgnes.com",
      "url": "http://www.bgnes.com/conflicts/finland-summons-russian-ambassador-over-airspace-violation-involving-russian-missile"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-FIN-20261226",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-26",
+   "iso": "FIN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 53,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "freemalaysiatoday.com",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/finland-says-object-it-shot-down-was-likely-a-russian-cruise-missile"
     },
     {
      "name": "GDELT",
@@ -61,7 +61,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 34,
+   "value": 36,
    "status": "reported",
    "sources": [
     {
@@ -83,56 +83,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 19,
+   "value": 18,
    "status": "reported",
    "sources": [
     {
      "name": "al-monitor.com",
      "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-agreement-AUSSLB-20261226",
-   "kind": "agreement",
-   "level": 1,
-   "day": "2026-12-26",
-   "iso": "AUS",
-   "other": "SLB",
-   "lat": null,
-   "lon": null,
-   "value": 13,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "maitlandmercury.com.au",
-     "url": "https://www.maitlandmercury.com.au/story/9413844/opinion-how-australias-deals-are-reshaping-pacific-ties/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-ETH-20261226",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-26",
-   "iso": "ETH",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 11,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "aljazeera.com",
-     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
     },
     {
      "name": "GDELT",
@@ -149,7 +105,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 10,
+   "value": 16,
    "status": "reported",
    "sources": [
     {
@@ -171,7 +127,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 9,
+   "value": 10,
    "status": "reported",
    "sources": [
     {
@@ -185,20 +141,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-YEM-20261226",
+   "id": "gdelt-conflict-ETH-20261226",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-26",
-   "iso": "YEM",
+   "iso": "ETH",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 10,
    "status": "reported",
    "sources": [
     {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/yemeni-army-repels-houthi-attacks-in-taiz/4170527"
+     "name": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
     },
     {
      "name": "GDELT",
@@ -215,12 +171,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 6,
+   "value": 8,
    "status": "reported",
    "sources": [
     {
      "name": "geo.tv",
      "url": "https://www.geo.tv/latest/696544-kuwait-says-thursday-drone-attack-launched-from-iraqi-territory"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-YEM-20261226",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "YEM",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
     },
     {
      "name": "GDELT",
@@ -348,23 +326,6 @@
     {
      "name": "USGS",
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
-    }
-   ]
-  },
-  {
-   "id": "usgs-aka2026yltogv",
-   "kind": "quake",
-   "level": 1,
-   "day": "2026-12-11",
-   "iso": "USA",
-   "lat": 65.23,
-   "lon": -149.4,
-   "value": 5.2,
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "USGS",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
     }
    ]
   },
@@ -544,5 +505,228 @@
     }
    ]
   }
- ]
+ ],
+ "week": {
+  "days": [
+   "2026-12-26"
+  ],
+  "events": [
+   {
+    "id": "gdelt-conflict-RUS-20261226",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2026-12-26",
+    "iso": "RUS",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 56,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "bgnes.com",
+      "url": "http://www.bgnes.com/conflicts/finland-summons-russian-ambassador-over-airspace-violation-involving-russian-missile"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-FIN-20261226",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2026-12-26",
+    "iso": "FIN",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 53,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/finland-says-object-it-shot-down-was-likely-a-russian-cruise-missile"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-UKR-20261226",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2026-12-26",
+    "iso": "UKR",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 36,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "theadvocate.com.au",
+      "url": "https://www.theadvocate.com.au/story/9414108/kyiv-mayor-reports-renewed-attacks-after-ceasefire-ends/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "who-2026-DON638-CHN",
+    "kind": "disease",
+    "level": 2,
+    "day": "2026-12-20",
+    "iso": "CHN",
+    "lat": null,
+    "lon": null,
+    "name": "Middle East respiratory syndrome (MERS)",
+    "value": 0,
+    "status": "confirmed",
+    "sources": [
+     {
+      "name": "WHO",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-SDN-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "SDN",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 18,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-IRQ-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "IRQ",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 16,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-IRN-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "IRN",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 10,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "tribune.com.pk",
+      "url": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-ETH-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "ETH",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 10,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-KWT-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "KWT",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 8,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "geo.tv",
+      "url": "https://www.geo.tv/latest/696544-kuwait-says-thursday-drone-attack-launched-from-iraqi-territory"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-YEM-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "YEM",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 6,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   }
+  ]
+ }
 }
