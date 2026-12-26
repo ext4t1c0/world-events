@@ -31,13 +31,18 @@ def sparql(query):
 
 
 def heads():
-    """Country: {person: {"since": day, "parties": {...}}} for the heads of government in office."""
+    """Country: {person: {"since": day, "parties": {...}}} for the heads of government in office.
+    When an old one was left without an end date, the preferred one counts if it is also the newest."""
     out = defaultdict(dict)
-    for r in sparql("""SELECT ?iso ?h ?start ?party WHERE { VALUES ?iso { %s } ?c wdt:P298 ?iso; p:P6 ?s.
-        ?s ps:P6 ?h; pq:P580 ?start. FILTER NOT EXISTS { ?s pq:P582 ?e }
+    for r in sparql("""SELECT ?iso ?h ?start ?party ?rank WHERE { VALUES ?iso { %s } ?c wdt:P298 ?iso; p:P6 ?s.
+        ?s ps:P6 ?h; wikibase:rank ?rank; pq:P580 ?start. FILTER NOT EXISTS { ?s pq:P582 ?e }
         OPTIONAL { ?h p:P102 ?m. ?m ps:P102 ?party. FILTER NOT EXISTS { ?m pq:P582 ?x } } }""" % " ".join('"%s"' % i for i in MAP)):
-        p = out[r["iso"]].setdefault(r["h"], {"since": r["start"][:10], "parties": set()})
+        p = out[r["iso"]].setdefault(r["h"], {"since": r["start"][:10], "parties": set(), "best": r["rank"].endswith("PreferredRank")})
         p["parties"].add(r.get("party", ""))
+    for iso, people in out.items():
+        best = [w for w, h in people.items() if h["best"] and h["since"] == max(o["since"] for o in people.values())]
+        if len(best) == 1:
+            out[iso] = {best[0]: people[best[0]]}
     return out
 
 

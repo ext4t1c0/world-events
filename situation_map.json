@@ -1,5 +1,5 @@
 {
- "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file.",
+ "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file. Lithuania voted on 13 and 27 October 2024, but Wikidata has the 31st as the second day, so that is its last_election here.",
  "countries": {
   "PRT": {
    "last_election": "2025-05-18",
@@ -478,6 +478,129 @@
     "Q1414708": "PDT",
     "Q3366792": "AVANTE",
     "Q134984491": "MISSAO"
+   }
+  },
+  "SVK": {
+   "last_election": "2023-09-30",
+   "next_election": "2027-09-25",
+   "estimate": true,
+   "election_type": "Q4345493",
+   "head": "Q57606",
+   "pm": "SMER",
+   "economy": "eurostat:SK",
+   "parties": {
+    "Q821929": "SMER",
+    "Q48844389": "PS",
+    "Q96754424": "HLAS",
+    "Q372043": "SLOV",
+    "Q904070": "KDH",
+    "Q220847": "SAS",
+    "Q221480": "SNS",
+    "Q1519778": "REP",
+    "Q107224161": "ALI"
+   }
+  },
+  "SVN": {
+   "last_election": "2026-03-22",
+   "next_election": "2030-03-17",
+   "estimate": true,
+   "election_type": "Q22160120",
+   "head": "Q57627",
+   "pm": "SDS",
+   "economy": "eurostat:SI",
+   "parties": {
+    "Q106704283": "GS",
+    "Q526294": "SDS",
+    "Q1258564": "NSI",
+    "Q917211": "SD",
+    "Q30668436": "LEV",
+    "Q108870451": "RES",
+    "Q136653870": "PVP",
+    "Q5314301": "PIR",
+    "Q1049922": "SNS",
+    "Q131279103": "DEM"
+   }
+  },
+  "LVA": {
+   "last_election": "2026-10-03",
+   "next_election": "2030-10-05",
+   "election_type": "Q22269333",
+   "head": "Q115604300",
+   "pm": "AS",
+   "economy": "eurostat:LV",
+   "parties": {
+    "Q113163582": "AS",
+    "Q108096403": "LPV",
+    "Q113588197": "SV",
+    "Q1576026": "NA",
+    "Q28966907": "PRO",
+    "Q167928": "ZZS",
+    "Q108601883": "MMN",
+    "Q15379125": "LA",
+    "Q112227296": "ST",
+    "Q98104169": "JV"
+   }
+  },
+  "EST": {
+   "last_election": "2023-03-05",
+   "next_election": "2027-03-07",
+   "election_type": "Q22160112",
+   "head": "Q1789192",
+   "pm": "REF",
+   "economy": "eurostat:EE",
+   "parties": {
+    "Q738947": "REF",
+    "Q928652": "KESK",
+    "Q794028": "EKRE",
+    "Q56249403": "E200",
+    "Q913551": "SDE",
+    "Q163347": "ISA",
+    "Q113677848": "PAR",
+    "Q1295694": "EER",
+    "Q116946223": "KOOS"
+   }
+  },
+  "HRV": {
+   "last_election": "2024-04-17",
+   "next_election": "2028-04-30",
+   "estimate": true,
+   "election_type": "Q22276008",
+   "head": "Q11685764",
+   "pm": "HDZ",
+   "economy": "eurostat:HR",
+   "parties": {
+    "Q738439": "HDZ",
+    "Q830323": "SDP",
+    "Q96099072": "MOZ",
+    "Q16116415": "MOST",
+    "Q86756923": "DP",
+    "Q130378788": "DOM",
+    "Q1261390": "IDS",
+    "Q125584906": "NPS",
+    "Q30324660": "CEN",
+    "Q107121702": "FR",
+    "Q1261401": "SDSS"
+   }
+  },
+  "LTU": {
+   "last_election": "2024-10-31",
+   "next_election": "2028-10-08",
+   "election_type": "Q22269349",
+   "head": "Q1936326",
+   "pm": "LSDP",
+   "economy": "eurostat:LT",
+   "parties": {
+    "Q4362": "LSDP",
+    "Q81556": "TS",
+    "Q124472979": "PPNA",
+    "Q110966457": "DSVL",
+    "Q1466907": "LS",
+    "Q285817": "LVZS",
+    "Q1357218": "LLRA",
+    "Q97216079": "NS",
+    "Q51077566": "LRP",
+    "Q1142007": "DP",
+    "Q64252730": "LP"
    }
   }
  }
