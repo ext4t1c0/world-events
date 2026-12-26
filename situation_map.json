@@ -383,7 +383,6 @@
    "next_election": "2030-02-03",
    "estimate": true,
    "file_has": {
-    "inflation": "2026-11",
     "unemployment": "2026-11"
    },
    "election_type": "Q11267645",
@@ -724,6 +723,85 @@
     "Q667836": "EDU",
     "Q668101": "LEGA",
     "Q663580": "MCG"
+   }
+  },
+  "NZL": {
+   "last_election": "2026-11-07",
+   "next_election": "2029-11-03",
+   "estimate": true,
+   "election_type": "Q22162827",
+   "head": "Q74370310",
+   "pm": "NAT",
+   "economy": "oecd:NZL",
+   "parties": {
+    "Q204716": "NAT",
+    "Q1048192": "LAB",
+    "Q1327761": "GRN",
+    "Q288838": "ACT",
+    "Q180059": "NZF",
+    "Q28181034": "OPP",
+    "Q1375170": "TPM"
+   }
+  },
+  "KOR": {
+   "last_election": "2024-04-10",
+   "next_election": "2028-04-12",
+   "head_of_state": true,
+   "election_type": "Q5518656",
+   "head": "Q12612463",
+   "pm": "DPK",
+   "economy": "oecd:KOR",
+   "parties": {
+    "Q15978686": "DPK",
+    "Q65438511": "DPK",
+    "Q85412437": "PPP",
+    "Q124657368": "RKP",
+    "Q42109033": "PPK",
+    "Q85974516": "BIP",
+    "Q124335482": "RPK"
+   }
+  },
+  "CHL": {
+   "last_election": "2025-11-16",
+   "next_election": "2029-11-18",
+   "election_type": "Q112679158",
+   "head": "Q5937916",
+   "pm": "PRCH",
+   "economy": "oecd:CHL",
+   "parties": {
+    "Q64539214": "PRCH",
+    "Q602131": "UDI",
+    "Q16565533": "EVO",
+    "Q126425000": "PNL",
+    "Q115257709": "PCR",
+    "Q107012458": "PDG",
+    "Q126899719": "FA",
+    "Q317952": "PCCH",
+    "Q823648": "PS",
+    "Q1759292": "PPD",
+    "Q1395049": "PDC",
+    "Q1549779": "PR",
+    "Q28868044": "FRVS",
+    "Q1422826": "RN",
+    "Q3885147": "PL"
+   }
+  },
+  "ARG": {
+   "last_election": "2025-10-26",
+   "next_election": "2027-10-24",
+   "election_type": "Q22266213",
+   "head": "Q52395487",
+   "pm": "LLA",
+   "economy": "oecd:ARG",
+   "parties": {
+    "Q108454548": "LLA",
+    "Q129572375": "LLA",
+    "Q1053668": "FP",
+    "Q1507720": "PRO",
+    "Q123585": "UCR",
+    "Q136756659": "PU",
+    "Q598744": "FIT",
+    "Q124102072": "IF"
    }
   }
  }

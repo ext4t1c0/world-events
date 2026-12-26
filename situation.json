@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-26T03:51Z",
+ "updated": "2026-12-26T05:02Z",
  "sources": {
-  "Wikidata": "2026-12-26T03:51Z",
-  "Eurostat, OECD": "2026-12-26T03:51Z",
-  "UCDP": "2026-12-26T03:51Z"
+  "Wikidata": "2026-12-26T05:02Z",
+  "Eurostat, OECD": "2026-12-26T05:02Z",
+  "UCDP": "2026-12-26T05:02Z"
  },
  "countries": {
   "PRT": {
@@ -583,6 +583,11 @@
      1.1,
      "2026-Q3",
      "OECD"
+    ],
+    "inflation": [
+     2.5,
+     "2026-11",
+     "OECD"
     ]
    }
   },
@@ -1038,6 +1043,86 @@
      2.6,
      "2026-Q3",
      "Eurostat"
+    ]
+   }
+  },
+  "NZL": {
+   "last_election": "2026-11-07",
+   "checked": "2026-12-26",
+   "estimate": true,
+   "economy": {
+    "inflation": [
+     3.7,
+     "2026-Q3",
+     "OECD"
+    ],
+    "unemployment": [
+     5.7,
+     "2026-Q3",
+     "OECD"
+    ],
+    "growth": [
+     1.7,
+     "2026-Q3",
+     "OECD"
+    ]
+   }
+  },
+  "KOR": {
+   "last_election": "2024-04-10",
+   "checked": "2026-12-26",
+   "economy": {
+    "inflation": [
+     2.7,
+     "2026-11",
+     "OECD"
+    ],
+    "unemployment": [
+     2.6,
+     "2026-11",
+     "OECD"
+    ],
+    "growth": [
+     3.5,
+     "2026-Q3",
+     "OECD"
+    ]
+   }
+  },
+  "CHL": {
+   "last_election": "2025-11-16",
+   "checked": "2026-12-26",
+   "economy": {
+    "inflation": [
+     4.8,
+     "2026-11",
+     "OECD"
+    ],
+    "unemployment": [
+     9.9,
+     "2026-09",
+     "OECD"
+    ],
+    "growth": [
+     -2.1,
+     "2026-Q3",
+     "OECD"
+    ]
+   }
+  },
+  "ARG": {
+   "last_election": "2025-10-26",
+   "checked": "2026-12-26",
+   "economy": {
+    "inflation": [
+     31.9,
+     "2026-11",
+     "OECD"
+    ],
+    "growth": [
+     -1.1,
+     "2026-Q3",
+     "OECD"
     ]
    }
   }

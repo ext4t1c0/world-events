@@ -32,11 +32,12 @@ def sparql(query):
 
 def heads():
     """Country: {person: {"since": day, "parties": {...}}} for the heads of government in office.
-    When an old one was left without an end date, the preferred one counts if it is also the newest."""
+    When an old one was left without an end date, the preferred one counts if it is also the newest.
+    `head_of_state` in the map is for a president who governs next to a prime minister, as in South Korea."""
     out = defaultdict(dict)
-    for r in sparql("""SELECT ?iso ?h ?start ?party ?rank WHERE { VALUES ?iso { %s } ?c wdt:P298 ?iso; p:P6 ?s.
-        ?s ps:P6 ?h; wikibase:rank ?rank; pq:P580 ?start. FILTER NOT EXISTS { ?s pq:P582 ?e }
-        OPTIONAL { ?h p:P102 ?m. ?m ps:P102 ?party. FILTER NOT EXISTS { ?m pq:P582 ?x } } }""" % " ".join('"%s"' % i for i in MAP)):
+    for r in sparql("""SELECT ?iso ?h ?start ?party ?rank WHERE { VALUES (?iso ?in ?is) { %s } ?c wdt:P298 ?iso; ?in ?s.
+        ?s ?is ?h; wikibase:rank ?rank; pq:P580 ?start. FILTER NOT EXISTS { ?s pq:P582 ?e }
+        OPTIONAL { ?h p:P102 ?m. ?m ps:P102 ?party. FILTER NOT EXISTS { ?m pq:P582 ?x } } }""" % " ".join('("%s" p:%s ps:%s)' % (i, *["P35" if c.get("head_of_state") else "P6"] * 2) for i, c in MAP.items())):
         p = out[r["iso"]].setdefault(r["h"], {"since": r["start"][:10], "parties": set(), "best": r["rank"].endswith("PreferredRank")})
         p["parties"].add(r.get("party", ""))
     for iso, people in out.items():
@@ -114,18 +115,28 @@ def eurostat(what):
     return {what: out}
 
 
+def month(period):
+    """The last month of a period, to compare a quarter with a month: 2026-Q3 is 2026-09."""
+    return "%s-%02d" % (period[:4], int(period[6:]) * 3) if "Q" in period else period
+
+
 def oecd(what):
     places = "+".join(c["economy"][5:] for c in MAP.values() if c["economy"].startswith("oecd:"))
+    kei = "OECD.SDD.STES,DSD_KEI@DF_KEI,4.0/%s.M+Q."   # New Zealand has quarters only
     if what == "growth":
-        path, want = "OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD,/Q..%s...B1GQ......GY.", {}
-    else:
-        path, want = "OECD.SDD.STES,DSD_KEI@DF_KEI,4.0/%s.M." + ("CP.GR..." if what == "inflation" else "UNEMP...."), {"inflation": {"TRANSFORMATION": "GY"}, "unemployment": {"UNIT_MEASURE": "PT_LF"}}[what]
-    text = get("https://sdmx.oecd.org/public/rest/data/" + path % places + "?lastNObservations=2&format=csvfile").decode("utf-8-sig")
+        tables = [("OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_OECD,/Q..%s...B1GQ......GY.", {})]
+    elif what == "unemployment":
+        tables = [(kei + "UNEMP....", {"UNIT_MEASURE": "PT_LF"})]
+    else:   # countries with the new classification of prices, such as Japan and Chile, stopped in the first table
+        tables = [(kei + "CP.GR...", {"TRANSFORMATION": "GY"}), ("OECD.SDD.TPS,DSD_PRICES_COICOP2018@DF_PRICES_C2018_ALL,/%s.M.N.CPI.PA._T.N.GY", {})]
     out = {}
-    for r in csv.DictReader(io.StringIO(text)):
-        if all(r[k] == v for k, v in want.items()) and r["OBS_VALUE"]:
-            if r["TIME_PERIOD"] > out.get(r["REF_AREA"], [0, ""])[1]:
-                out[r["REF_AREA"]] = [round(float(r["OBS_VALUE"]), 1), r["TIME_PERIOD"], "OECD"]
+    for path, want in tables:
+        text = get("https://sdmx.oecd.org/public/rest/data/" + path % places + "?lastNObservations=2&format=csvfile").decode("utf-8-sig")
+        for r in csv.DictReader(io.StringIO(text)):
+            if all(r[k] == v for k, v in want.items()) and r["OBS_VALUE"]:
+                t, had = r["TIME_PERIOD"], out.get(r["REF_AREA"], [0, "0000-00"])[1]
+                if (month(t), "Q" not in t) > (month(had), "Q" not in had):
+                    out[r["REF_AREA"]] = [round(float(r["OBS_VALUE"]), 1), t, "OECD"]
     return {what: out}
 
 
@@ -215,7 +226,7 @@ def main(path):
         sys.exit("no source answered; the file was left as it was")
     for iso, c in known.items():
         has = MAP[iso].get("file_has", {}) if iso in MAP else {}   # the country file already has a newer month or quarter
-        c["economy"] = {k: v for k, v in (before.get(iso, {}).get("economy", {}) | figures.get(iso, {})).items() if v[1] > has.get(k, "")}
+        c["economy"] = {k: v for k, v in (before.get(iso, {}).get("economy", {}) | figures.get(iso, {})).items() if month(v[1]) > month(has.get(k, ""))}
     for iso, m in MANUAL.items():
         if not iso.startswith("_"):
             known.setdefault(iso, {})["manual"] = m
