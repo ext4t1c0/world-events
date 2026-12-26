@@ -123,12 +123,21 @@ def ecb():
         if day.get("time"):
             for c in day:
                 by.setdefault(c.get("currency"), []).append((day.get("time"), c.get("rate")))
-    for cur in ["USD", "GBP", "CHF", "JPY", "CNY", "BRL", "PLN", "TRY", "SEK", "NOK", "DKK", "CZK", "HUF", "CAD", "AUD", "INR", "ISK"]:
+    for cur in ["USD", "GBP", "CHF", "JPY", "CNY", "BRL", "PLN", "TRY", "SEK", "NOK", "DKK", "CZK", "HUF", "CAD", "AUD", "INR", "ISK", "NZD", "KRW"]:
         out["eur_" + cur.lower()] = series("per_eur", "day", "European Central Bank", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html", by[cur], 4)
     rows = csv.DictReader(io.StringIO(get("https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1500&format=csvdata").decode()))
     last = {r["TIME_PERIOD"][:7]: r["OBS_VALUE"] for r in rows}  # the rate at the end of each month
     out["rate_ecb"] = series("pct", "month", "European Central Bank", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html", last.items())
     return out
+
+
+def oecd():
+    """Monthly average exchange rates the ECB does not publish, OECD, CC BY 4.0: units for one euro, from the rates in dollars."""
+    by = {}
+    for r in csv.DictReader(io.StringIO(get("https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_FINMARK,4.0/EA20+ARG+CHL.M.CC......?startPeriod=%d&format=csvfile" % (datetime.date.today().year - 6)).decode("utf-8-sig"))):
+        by.setdefault(r["REF_AREA"], {})[r["TIME_PERIOD"]] = float(r["OBS_VALUE"])
+    return {"eur_" + cur: series("per_eur", "month", "OECD", "https://data-explorer.oecd.org/", [(m, v / by["EA20"][m]) for m, v in by[iso].items() if m in by["EA20"]])
+            for iso, cur in {"ARG": "ars", "CHL": "clp"}.items()}
 
 
 def eurostat():
@@ -147,7 +156,7 @@ def eurostat():
 def main():
     old = json.loads(OUT.read_text("utf8")) if OUT.exists() else {}
     data, failed = dict(old.get("series", {})), []
-    jobs = [eia, world_bank, oil_bulletin, norway, ember, ecb, eurostat]
+    jobs = [eia, world_bank, oil_bulletin, norway, ember, ecb, oecd, eurostat]
     with ThreadPoolExecutor() as pool:
         for job, future in [(j, pool.submit(j)) for j in jobs]:
             try:
