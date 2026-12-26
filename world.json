@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-26T19:04Z",
+ "updated": "2026-12-26T22:44Z",
  "sources": {
-  "USGS": "2026-12-26T19:04Z",
-  "GDACS": "2026-12-26T19:04Z",
-  "WHO": "2026-12-26T19:04Z",
-  "GDELT": "2026-12-26T19:04Z"
+  "USGS": "2026-12-26T22:44Z",
+  "GDACS": "2026-12-26T22:44Z",
+  "WHO": "2026-12-26T22:44Z",
+  "GDELT": "2026-12-26T22:44Z"
  },
  "events": [
   {
@@ -34,7 +34,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 52,
+   "value": 51,
    "status": "reported",
    "sources": [
     {
@@ -56,7 +56,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 40,
+   "value": 41,
    "status": "reported",
    "sources": [
     {
@@ -78,7 +78,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 34,
+   "value": 26,
    "status": "reported",
    "sources": [
     {
@@ -116,40 +116,18 @@
   {
    "id": "gdelt-conflict-IRQ-20261226",
    "kind": "conflict",
-   "level": 2,
+   "level": 1,
    "day": "2026-12-26",
    "iso": "IRQ",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 20,
+   "value": 18,
    "status": "reported",
    "sources": [
     {
-     "name": "middleeasteye.net",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/thursday-drone-attacks-kuwait-launched-iraq-kuwait-foreign-ministry-says"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-YEM-20261226",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-26",
-   "iso": "YEM",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 13,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "presstv.co.uk",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/26/784103/saudi-airstrikes-kill-2-injure-14-across-yemen"
+     "name": "en.apa.az",
+     "url": "https://en.apa.az/asia/iraqi-army-placed-on-highest-level-of-combat-readiness-544691"
     },
     {
      "name": "GDELT",
@@ -166,7 +144,29 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 13,
+   "value": 14,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "middleeasteye.net",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gulf-states-condemn-riyadh-missile-attack-killed-two-women"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-YEM-20261226",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "YEM",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 12,
    "status": "reported",
    "sources": [
     {
@@ -180,11 +180,11 @@
    ]
   },
   {
-   "id": "gdelt-conflict-KWT-20261226",
+   "id": "gdelt-conflict-NER-20261226",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-26",
-   "iso": "KWT",
+   "iso": "NER",
    "other": "",
    "lat": null,
    "lon": null,
@@ -192,8 +192,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "geo.tv",
-     "url": "https://www.geo.tv/latest/696544-kuwait-says-thursday-drone-attack-launched-from-iraqi-territory"
+     "name": "ksevradio.com",
+     "url": "https://ksevradio.com/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says/"
     },
     {
      "name": "GDELT",
@@ -224,20 +224,42 @@
    ]
   },
   {
-   "id": "gdelt-conflict-NER-20261226",
+   "id": "gdelt-conflict-KWT-20261226",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-26",
-   "iso": "NER",
+   "iso": "KWT",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 11,
+   "value": 9,
    "status": "reported",
    "sources": [
     {
-     "name": "ksevradio.com",
-     "url": "https://ksevradio.com/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says/"
+     "name": "en.apa.az",
+     "url": "https://en.apa.az/asia/iraqi-army-placed-on-highest-level-of-combat-readiness-544691"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-ISR-20261226",
+   "kind": "protest",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "ISR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 9,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "al-monitor.com",
+     "url": "https://www.al-monitor.com/originals/2026/12/pro-netanyahu-protesters-clash-israeli-police-set-fires"
     },
     {
      "name": "GDELT",
@@ -290,6 +312,28 @@
    ]
   },
   {
+   "id": "gdelt-protest-IND-20261226",
+   "kind": "protest",
+   "level": 1,
+   "day": "2026-12-26",
+   "iso": "IND",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "thehindu.com",
+     "url": "https://www.thehindu.com/news/national/karnataka/congress-in-karnataka-to-hold-more-division-level-protests-over-drought-relief-in-january/article71858713.ece"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
    "id": "gdelt-tension-IRNUSA-20261226",
    "kind": "tension",
    "level": 1,
@@ -298,7 +342,7 @@
    "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 4,
+   "value": 5,
    "status": "reported",
    "sources": [
     {
@@ -669,7 +713,7 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 40,
+    "value": 41,
     "status": "reported",
     "sources": [
      {
@@ -806,20 +850,20 @@
     ]
    },
    {
-    "id": "gdelt-conflict-YEM-20261226",
+    "id": "gdelt-conflict-SAU-20261226",
     "kind": "conflict",
     "level": 1,
     "day": "2026-12-26",
-    "iso": "YEM",
+    "iso": "SAU",
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 13,
+    "value": 14,
     "status": "reported",
     "sources": [
      {
-      "name": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/26/784103/saudi-airstrikes-kill-2-injure-14-across-yemen"
+      "name": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gulf-states-condemn-riyadh-missile-attack-killed-two-women"
      },
      {
       "name": "GDELT",
@@ -828,11 +872,11 @@
     ]
    },
    {
-    "id": "gdelt-conflict-SAU-20261226",
+    "id": "gdelt-conflict-YEM-20261226",
     "kind": "conflict",
     "level": 1,
     "day": "2026-12-26",
-    "iso": "SAU",
+    "iso": "YEM",
     "other": "",
     "lat": null,
     "lon": null,
@@ -894,6 +938,28 @@
     ]
    },
    {
+    "id": "gdelt-conflict-NER-20261226",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "NER",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 12,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "ksevradio.com",
+      "url": "https://ksevradio.com/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
     "id": "gdelt-conflict-PAK-20261226",
     "kind": "conflict",
     "level": 1,
@@ -908,28 +974,6 @@
      {
       "name": "en.dailypakistan.com.pk",
       "url": "https://en.dailypakistan.com.pk/26-Dec-2026/terrorists-are-not-freedom-fighters-pak-info-minister-slams-al-jazeera-over-reko-diq-coverage"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
-    "id": "gdelt-conflict-NER-20261226",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2026-12-26",
-    "iso": "NER",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 11,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "ksevradio.com",
-      "url": "https://ksevradio.com/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says/"
      },
      {
       "name": "GDELT",
@@ -960,6 +1004,28 @@
     ]
    },
    {
+    "id": "gdelt-protest-ISR-20261226",
+    "kind": "protest",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "ISR",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 9,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/12/pro-netanyahu-protesters-clash-israeli-police-set-fires"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
     "id": "gdelt-conflict-FRA-20261226",
     "kind": "conflict",
     "level": 1,
@@ -982,6 +1048,28 @@
     ]
    },
    {
+    "id": "gdelt-protest-IND-20261226",
+    "kind": "protest",
+    "level": 1,
+    "day": "2026-12-26",
+    "iso": "IND",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 6,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "thehindu.com",
+      "url": "https://www.thehindu.com/news/national/karnataka/congress-in-karnataka-to-hold-more-division-level-protests-over-drought-relief-in-january/article71858713.ece"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
     "id": "gdelt-tension-IRNUSA-20261226",
     "kind": "tension",
     "level": 1,
@@ -994,8 +1082,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "bankingnews.gr",
-      "url": "https://www.bankingnews.gr/diethni/articles/919198/iran-threatens-us-data-centers-and-aircraft-carriers-in-new-war-warning"
+      "name": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
      },
      {
       "name": "GDELT",
