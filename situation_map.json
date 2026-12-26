@@ -1,5 +1,5 @@
 {
- "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file. Lithuania voted on 13 and 27 October 2024, but Wikidata has the 31st as the second day, so that is its last_election here. The head of Switzerland is the Federal Council itself, which has no date in Wikidata, so its government is never confirmed here: the law keeps it until the next election.",
+ "_about": "What the game's country files say, and how the outside sources name the same things. Change the first block of a country whenever its file in data/countries changes. A country without an entry starts with the values of its own file. Lithuania voted on 13 and 27 October 2024, but Wikidata has the 31st as the second day, so that is its last_election here. The head of Switzerland is the Federal Council itself, which has no date in Wikidata: the law keeps it until the next election. Albania's head has no date there either. North Macedonia's elections have only the general kind of all countries, so they are not followed.",
  "countries": {
   "PRT": {
    "last_election": "2025-05-18",
@@ -884,6 +884,106 @@
     "Q130172024": "PBG",
     "Q27961548": "OBRAS",
     "Q130170951": "AN"
+   }
+  },
+  "SRB": {
+   "last_election": "2026-10-25",
+   "next_election": "2030-10-27",
+   "estimate": true,
+   "file_has": {
+    "growth": "2026-Q3"
+   },
+   "election_type": "Q29054308",
+   "head": "Q42478807",
+   "pm": "SNS",
+   "economy": "eurostat:RS",
+   "parties": {
+    "Q140383774": "SL",
+    "Q253586": "SNS",
+    "Q752521": "SPS",
+    "Q1076922": "VMSZ",
+    "Q1264885": "SDAS",
+    "Q24084648": "SPP",
+    "Q110046100": "NADA",
+    "Q65061085": "SSP",
+    "Q389698": "PSS"
+   }
+  },
+  "ALB": {
+   "last_election": "2025-05-11",
+   "next_election": "2029-05-13",
+   "estimate": true,
+   "election_type": "Q22276264",
+   "head": "Q316901",
+   "pm": "PS",
+   "economy": "eurostat:AL",
+   "parties": {
+    "Q642882": "PS",
+    "Q845743": "PD",
+    "Q1533055": "PSD",
+    "Q126915964": "PM",
+    "Q132861200": "SHB",
+    "Q122926639": "LB"
+   }
+  },
+  "MKD": {
+   "last_election": "2024-05-08",
+   "next_election": "2028-05-07",
+   "estimate": true,
+   "file_has": {
+    "growth": "2026-Q3"
+   },
+   "election_type": "",
+   "head": "Q46675558",
+   "pm": "VMRO",
+   "economy": "eurostat:MK",
+   "parties": {
+    "Q945717": "VMRO",
+    "Q160188": "SDSM",
+    "Q1186346": "DUI",
+    "Q126192947": "VLEN",
+    "Q25553804": "LEV",
+    "Q124415752": "ZNAM"
+   }
+  },
+  "MNE": {
+   "last_election": "2023-06-11",
+   "next_election": "2027-06-13",
+   "estimate": true,
+   "election_type": "Q22276186",
+   "head": "Q101225458",
+   "pm": "PES",
+   "economy": "eurostat:ME",
+   "parties": {
+    "Q113453660": "PES",
+    "Q648211": "DPS",
+    "Q1984843": "NSD",
+    "Q24007621": "DNP",
+    "Q21029989": "URA",
+    "Q23641777": "DCG",
+    "Q4947380": "BS",
+    "Q24908528": "SD",
+    "Q2711827": "SNP",
+    "Q116779523": "AF",
+    "Q4709067": "AA",
+    "Q5187103": "HGI"
+   }
+  },
+  "MDA": {
+   "last_election": "2025-09-28",
+   "next_election": "2029-09-30",
+   "estimate": true,
+   "election_type": "Q22276298",
+   "head": "Q140480413",
+   "pm": "PAS",
+   "economy": "bns",
+   "parties": {
+    "Q24909066": "PAS",
+    "Q2603304": "PSRM",
+    "Q750116": "PCRM",
+    "Q4345957": "PPDA",
+    "Q7314695": "PN",
+    "Q111133867": "MAN"
    }
   }
  }

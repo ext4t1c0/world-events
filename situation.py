@@ -7,13 +7,14 @@ Sources:
   Eurostat  prices, jobs, growth and debt of EU countries (reuse allowed with credit)
   OECD      the same for the United Kingdom and the United States (CC BY 4.0, except debt)
   BCRP      prices and growth of Peru, which has no figures in the OECD (free to use with credit)
+  BNS       prices and jobs of Moldova, from its statistics office (CC BY 4.0)
   UCDP      wars between or against governments, deaths of the last three months (CC BY 4.0)
 
 Seats and coalitions have no open source that is always right, so they are typed in situation_manual.json. When an
 election or a change of government is found and those are missing, the file says so and the game shows it.
 Anyone can edit Wikidata: a change only counts after it has been there for WAIT days.
 """
-import csv, datetime as dt, functools, io, json, os, re, sys, urllib.parse
+import csv, datetime as dt, functools, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from collect import HERE, NAMES, NOW, WORLD, get
@@ -34,14 +35,16 @@ def sparql(query):
 def heads():
     """Country: {person: {"since": day, "parties": {...}}} for the heads of government in office.
     When an old one was left without an end date, the preferred one counts if it is also the newest.
-    `head_of_state` in the map is for a president who governs next to a prime minister, as in South Korea."""
+    `head_of_state` in the map is for a president who governs next to a prime minister, as in South Korea.
+    A head without a starting day, as in Albania, counts only when there is no other."""
     out = defaultdict(dict)
     for r in sparql("""SELECT ?iso ?h ?start ?party ?rank WHERE { VALUES (?iso ?in ?is) { %s } ?c wdt:P298 ?iso; ?in ?s.
-        ?s ?is ?h; wikibase:rank ?rank; pq:P580 ?start. FILTER NOT EXISTS { ?s pq:P582 ?e }
+        ?s ?is ?h; wikibase:rank ?rank. OPTIONAL { ?s pq:P580 ?start } FILTER NOT EXISTS { ?s pq:P582 ?e }
         OPTIONAL { ?h p:P102 ?m. ?m ps:P102 ?party. FILTER NOT EXISTS { ?m pq:P582 ?x } } }""" % " ".join('("%s" p:%s ps:%s)' % (i, *["P35" if c.get("head_of_state") else "P6"] * 2) for i, c in MAP.items())):
-        p = out[r["iso"]].setdefault(r["h"], {"since": r["start"][:10], "parties": set(), "best": r["rank"].endswith("PreferredRank")})
+        p = out[r["iso"]].setdefault(r["h"], {"since": r.get("start", "")[:10], "parties": set(), "best": r["rank"].endswith("PreferredRank")})
         p["parties"].add(r.get("party", ""))
     for iso, people in out.items():
+        people = out[iso] = {w: h for w, h in people.items() if h["since"]} or people
         best = [w for w, h in people.items() if h["best"] and h["since"] == max(o["since"] for o in people.values())]
         if len(best) == 1:
             out[iso] = {best[0]: people[best[0]]}
@@ -73,7 +76,9 @@ def politics(old):
         if len(now) == 1:
             r["checked"] = TODAY
             (who, h), = now.items()
-            if who != c["head"] and steady(iso, "head " + who):
+            if who != c["head"] and not h["since"]:   # somebody new, but since when?
+                r["checked"] = old.get("countries", {}).get(iso, {}).get("checked", "")
+            elif who != c["head"] and steady(iso, "head " + who):
                 ids = {c["parties"][p] for p in h["parties"] if p in c["parties"]}
                 r["government"] = {"pm": ids.pop() if len(ids) == 1 else "", "day": h["since"]}
         else:  # nobody, or two people: not safe to say
@@ -156,8 +161,40 @@ def bcrp(what):
     return {what: out}
 
 
+def bns(what):
+    """The statistics office of Moldova: tables with years and then months or quarters, asked for with a POST."""
+    if not any(c["economy"] == "bns" for c in MAP.values()):
+        return {}
+    table, pick, part = {"inflation": ("40 Statistica economica/05 PRE/PRE010/serii lunare/PRE012600.px", {"Grupe de marfuri si servicii": "0"}, "Luni"),
+        "unemployment": ("30 Statistica sociala/03 FM/03 MUN/MUN010/serii trimestriale/MUN110200.px", {"Rate": "8", "Sexe": "0", "Medii": "0"}, "Trimestre")}[what]
+    ask = [{"code": k, "selection": {"filter": "item", "values": [v]}} for k, v in pick.items()] + [{"code": "Ani", "selection": {"filter": "top", "values": ["2"]}},
+        {"code": part, "selection": {"filter": "all", "values": ["*"]}}]
+    r = urllib.request.Request("https://statbank.statistica.md/PxWeb/api/v1/en/" + urllib.parse.quote(table), json.dumps({"query": ask, "response": {"format": "json-stat2"}}).encode(),
+        {"User-Agent": "world-events-collector/1.0", "Content-Type": "application/json"})
+    for wait in (15, 30, 0):   # it often answers 429, too many requests
+        try:
+            with urllib.request.urlopen(r, timeout=25) as f:
+                d = json.loads(f.read(1_000_000))
+            break
+        except urllib.error.HTTPError as err:
+            if err.code != 429 or not wait:
+                raise
+            time.sleep(wait)
+    if d["id"][-2:] != ["Ani", part] or [n for n in d["size"][:-2] if n != 1]:
+        raise ValueError("unexpected table of Moldova for " + what)
+    parts = list(d["dimension"][d["id"][-1]]["category"]["index"])
+    out = {}
+    for i, year in enumerate(d["dimension"]["Ani"]["category"]["index"]):
+        for j, p in enumerate(parts):
+            v = d["value"][i * len(parts) + j]
+            if v is not None and p != "0":   # quarter 0 is the average of the year
+                when = "%s-%s" % (year, p) if what == "inflation" else "%s-Q%s" % (year, p)
+                out = {iso: [round(v - 100 if what == "inflation" else v, 1), when, "BNS"] for iso, c in MAP.items() if c["economy"] == "bns"}
+    return {what: out}
+
+
 def economy():
-    jobs = [(eurostat, k) for k in EUROSTAT] + [(oecd, k) for k in ("inflation", "unemployment", "growth")] + [(bcrp, k) for k in ("inflation", "growth")]
+    jobs = [(eurostat, k) for k in EUROSTAT] + [(oecd, k) for k in ("inflation", "unemployment", "growth")] + [(bcrp, k) for k in ("inflation", "growth")] + [(bns, k) for k in ("inflation", "unemployment")]
 
     def run(job):
         try:

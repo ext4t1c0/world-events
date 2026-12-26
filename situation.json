@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-26T09:12Z",
+ "updated": "2026-12-26T10:16Z",
  "sources": {
-  "Wikidata": "2026-12-26T09:12Z",
-  "Eurostat, OECD": "2026-12-26T09:12Z",
-  "UCDP": "2026-12-26T09:12Z"
+  "Wikidata": "2026-12-26T10:16Z",
+  "Eurostat, OECD": "2026-12-26T10:16Z",
+  "UCDP": "2026-12-26T10:16Z"
  },
  "countries": {
   "PRT": {
@@ -1027,7 +1027,7 @@
   },
   "CHE": {
    "last_election": "2023-10-22",
-   "checked": "",
+   "checked": "2026-12-26",
    "economy": {
     "inflation": [
      1.5,
@@ -1176,6 +1176,86 @@
      3.1,
      "2026-Q3",
      "BCRP"
+    ]
+   }
+  },
+  "SRB": {
+   "last_election": "2026-10-25",
+   "checked": "2026-12-26",
+   "estimate": true,
+   "economy": {
+    "inflation": [
+     4.7,
+     "2026-11",
+     "Eurostat"
+    ]
+   }
+  },
+  "ALB": {
+   "last_election": "2025-05-11",
+   "checked": "2026-12-26",
+   "estimate": true,
+   "economy": {
+    "inflation": [
+     3.5,
+     "2026-11",
+     "Eurostat"
+    ],
+    "growth": [
+     3.6,
+     "2026-Q2",
+     "Eurostat"
+    ]
+   }
+  },
+  "MKD": {
+   "last_election": "2024-05-08",
+   "checked": "2026-12-26",
+   "estimate": true,
+   "economy": {
+    "inflation": [
+     3.9,
+     "2026-11",
+     "Eurostat"
+    ],
+    "unemployment": [
+     10.9,
+     "2026-10",
+     "Eurostat"
+    ]
+   }
+  },
+  "MNE": {
+   "last_election": "2023-06-11",
+   "checked": "2026-12-26",
+   "estimate": true,
+   "economy": {
+    "inflation": [
+     6.7,
+     "2026-11",
+     "Eurostat"
+    ],
+    "growth": [
+     3.7,
+     "2026-Q3",
+     "Eurostat"
+    ]
+   }
+  },
+  "MDA": {
+   "last_election": "2025-09-28",
+   "checked": "2026-12-26",
+   "estimate": true,
+   "economy": {
+    "inflation": [
+     11.5,
+     "2026-11",
+     "BNS"
+    ],
+    "unemployment": [
+     7.5,
+     "2026-Q3",
+     "BNS"
     ]
    }
   }
