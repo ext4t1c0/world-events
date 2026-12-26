@@ -43,7 +43,7 @@ Nothing here is in real time. Each series has its own date, frequency, unit, sou
 | [OECD](https://data-explorer.oecd.org/) | exchange rates of the Argentine, Chilean and Colombian peso, monthly, turned from dollars into euros | CC BY 4.0 |
 | [Banco Central de Reserva del Perú](https://estadisticas.bcrp.gob.pe/estadisticas/series/) | exchange rate of the sol, monthly, turned from dollars into euros | [free with the source named](https://estadisticas.bcrp.gob.pe/estadisticas/series/ayuda/condiciones-de-uso) |
 | [World Bank, Global Economic Monitor](https://databank.worldbank.org/source/global-economic-monitor-(gem)) | exchange rate of the Uruguayan peso, monthly, some months late, turned from dollars into euros | CC BY 4.0 |
-| [Eurostat](https://ec.europa.eu/eurostat) | inflation; exchange rates of the Serbian dinar, Albanian lek, Macedonian denar and Moldovan leu, monthly | reuse allowed with credit |
+| [Eurostat](https://ec.europa.eu/eurostat) | inflation; exchange rates of the Serbian dinar, Albanian lek, Macedonian denar, Moldovan leu and Bosnian mark, monthly | reuse allowed with credit |
 
 Run: `python markets.py markets.json`. If a source does not answer, its last series are kept with their old dates.
 

@@ -123,7 +123,7 @@ def ecb():
         if day.get("time"):
             for c in day:
                 by.setdefault(c.get("currency"), []).append((day.get("time"), c.get("rate")))
-    for cur in ["USD", "GBP", "CHF", "JPY", "CNY", "BRL", "PLN", "TRY", "SEK", "NOK", "DKK", "CZK", "HUF", "CAD", "AUD", "INR", "ISK", "NZD", "KRW", "MXN"]:
+    for cur in ["USD", "GBP", "CHF", "JPY", "CNY", "BRL", "PLN", "TRY", "SEK", "NOK", "DKK", "CZK", "HUF", "CAD", "AUD", "INR", "ISK", "NZD", "KRW", "MXN", "ILS"]:
         out["eur_" + cur.lower()] = series("per_eur", "day", "European Central Bank", "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html", by[cur], 4)
     rows = csv.DictReader(io.StringIO(get("https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1500&format=csvdata").decode()))
     last = {r["TIME_PERIOD"][:7]: r["OBS_VALUE"] for r in rows}  # the rate at the end of each month
@@ -169,7 +169,7 @@ def uruguay():
 
 def eurostat_money():
     """Monthly average exchange rates of countries near the EU that the ECB does not publish, Eurostat."""
-    money = ["RSD", "ALL", "MKD", "MDL"]
+    money = ["RSD", "ALL", "MKD", "MDL", "BAM"]
     d = json.loads(get("https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ert_bil_eur_m?format=JSON&statinfo=AVG&unit=NAC&lastTimePeriod=62&" + "&".join("currency=" + c for c in money)))
     cur, time = (list(d["dimension"][k]["category"]["index"]) for k in ("currency", "time"))
     return {"eur_" + c.lower(): series("per_eur", "month", "Eurostat", "https://ec.europa.eu/eurostat/databrowser/view/ert_bil_eur_m/default/table",
