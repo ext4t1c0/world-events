@@ -282,7 +282,8 @@ def main(path):
         sys.exit("no source answered; the file was left as it was")
     for iso, c in known.items():
         has = MAP[iso].get("file_has", {}) if iso in MAP else {}   # the country file already has a newer month or quarter
-        c["economy"] = {k: v for k, v in (before.get(iso, {}).get("economy", {}) | figures.get(iso, {})).items() if month(v[1]) > month(has.get(k, ""))}
+        kept = before.get(iso, {}).get("economy", {}) if MAP.get(iso, {}).get("economy") else {}   # no source any more: its old figures go too
+        c["economy"] = {k: v for k, v in (kept | figures.get(iso, {})).items() if month(v[1]) > month(has.get(k, ""))}
     for iso, m in MANUAL.items():
         if not iso.startswith("_"):
             known.setdefault(iso, {})["manual"] = m
