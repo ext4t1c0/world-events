@@ -1,35 +1,13 @@
 {
  "version": 1,
- "updated": "2026-12-27T09:22Z",
+ "updated": "2026-12-27T16:33Z",
  "sources": {
-  "USGS": "2026-12-27T09:22Z",
-  "GDACS": "2026-12-27T09:22Z",
-  "WHO": "2026-12-27T09:22Z",
-  "GDELT": "2026-12-27T09:22Z"
+  "USGS": "2026-12-27T16:33Z",
+  "GDACS": "2026-12-27T16:33Z",
+  "WHO": "2026-12-27T16:33Z",
+  "GDELT": "2026-12-27T16:33Z"
  },
  "events": [
-  {
-   "id": "gdelt-conflict-RUS-20261227",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-27",
-   "iso": "RUS",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 37,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "aljazeera.com",
-     "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
   {
    "id": "gdelt-conflict-ISR-20261227",
    "kind": "conflict",
@@ -39,12 +17,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 35,
+   "value": 58,
    "status": "reported",
    "sources": [
     {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/israeli-army-stages-fresh-incursion-into-southern-syria/4171789"
+     "name": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279527134/israel-says-hamas-judea-and-samaria-chief-shakeeb-owewi-killed-in-gaza-airstrike"
     },
     {
      "name": "GDELT",
@@ -53,20 +31,42 @@
    ]
   },
   {
-   "id": "gdelt-conflict-UKR-20261227",
+   "id": "gdelt-conflict-RUS-20261227",
    "kind": "conflict",
    "level": 2,
    "day": "2026-12-27",
-   "iso": "UKR",
+   "iso": "RUS",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 30,
+   "value": 38,
    "status": "reported",
    "sources": [
     {
-     "name": "eaworldview.com",
-     "url": "https://eaworldview.com/2026/12/ukraine-war-zelensky-warns-of-russia-massive-attacks-before-new-years-ceasefire/"
+     "name": "kosovarja-ks.com",
+     "url": "https://www.kosovarja-ks.com/en/2026/12/zelenskyy-warns-russia-launch-massive-attack-days/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-LBN-20261227",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-27",
+   "iso": "LBN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 35,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/26/784150/at-least-one-martyred-several-injured-after-israeli-attack-near-beirut"
     },
     {
      "name": "GDELT",
@@ -83,12 +83,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 27,
+   "value": 32,
    "status": "reported",
    "sources": [
     {
-     "name": "al-monitor.com",
-     "url": "https://www.al-monitor.com/originals/2026/12/pro-netanyahu-protesters-clash-israeli-police-set-fires"
+     "name": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-UKR-20261227",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-27",
+   "iso": "UKR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 31,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "eaworldview.com",
+     "url": "https://eaworldview.com/2026/12/ukraine-war-zelensky-warns-of-russia-massive-attacks-before-new-years-ceasefire/"
     },
     {
      "name": "GDELT",
@@ -99,62 +121,18 @@
   {
    "id": "gdelt-conflict-SAU-20261227",
    "kind": "conflict",
-   "level": 2,
+   "level": 1,
    "day": "2026-12-27",
    "iso": "SAU",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 20,
+   "value": 18,
    "status": "reported",
    "sources": [
     {
      "name": "bignewsnetwork.com",
      "url": "http://www.bignewsnetwork.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-TCD-20261227",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-27",
-   "iso": "TCD",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 19,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "dw.com",
-     "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-LBN-20261227",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-27",
-   "iso": "LBN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 17,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "presstv.co.uk",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/26/784150/at-least-one-martyred-several-injured-after-israeli-attack-near-beirut"
     },
     {
      "name": "GDELT",
@@ -171,12 +149,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 16,
+   "value": 12,
    "status": "reported",
    "sources": [
     {
-     "name": "presstv.co.uk",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/26/784103/saudi-airstrikes-kill-2-injure-14-across-yemen"
+     "name": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279528021/saudi-airstrikes-hit-markets-factories-in-yemen-killing-11-houthi-media"
     },
     {
      "name": "GDELT",
@@ -193,56 +171,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 13,
+   "value": 12,
    "status": "reported",
    "sources": [
     {
-     "name": "indiablooms.com",
-     "url": "https://www.indiablooms.com/world/one-dead-in-kyiv-as-russia-resumes-missile-strikes-after-christmas-truce/details"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-PAK-20261227",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-27",
-   "iso": "PAK",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 9,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "en.dailypakistan.com.pk",
-     "url": "https://en.dailypakistan.com.pk/26-Dec-2026/terrorists-are-not-freedom-fighters-pak-info-minister-slams-al-jazeera-over-reko-diq-coverage"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-IRQ-20261227",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-27",
-   "iso": "IRQ",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 9,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "en.apa.az",
-     "url": "https://en.apa.az/asia/iraqi-army-placed-on-highest-level-of-combat-readiness-544691"
+     "name": "nzherald.co.nz",
+     "url": "https://www.nzherald.co.nz/world/russian-drone-crashes-in-poland-after-a-missile-was-downed-in-finland/NMY2JXGJ4VELLAXOY4FWRS3QTE/"
     },
     {
      "name": "GDELT",
@@ -259,7 +193,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 8,
+   "value": 12,
    "status": "reported",
    "sources": [
     {
@@ -295,55 +229,11 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SDN-20261227",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-27",
-   "iso": "SDN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 7,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "aljazeera.com",
-     "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-KWT-20261227",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-27",
-   "iso": "KWT",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "en.apa.az",
-     "url": "https://en.apa.az/asia/iraqi-army-placed-on-highest-level-of-combat-readiness-544691"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-protest-BGD-20261227",
+   "id": "gdelt-protest-LBN-20261227",
    "kind": "protest",
    "level": 1,
    "day": "2026-12-27",
-   "iso": "BGD",
+   "iso": "LBN",
    "other": "",
    "lat": null,
    "lon": null,
@@ -351,8 +241,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "straitstimes.com",
-     "url": "https://www.straitstimes.com/asia/south-asia/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile"
+     "name": "cedarnews.net",
+     "url": "https://cedarnews.net/newstasks/1349209/israel-strikes-lebanon-while-protesters-clash-police/"
     },
     {
      "name": "GDELT",
@@ -361,42 +251,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-FRA-20261227",
-   "kind": "conflict",
+   "id": "gdelt-tension-CUBUSA-20261227",
+   "kind": "tension",
    "level": 1,
    "day": "2026-12-27",
-   "iso": "FRA",
-   "other": "",
+   "iso": "CUB",
+   "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 6,
+   "value": 5,
    "status": "reported",
    "sources": [
     {
-     "name": "ugandaonline.net",
-     "url": "https://www.ugandaonline.net/news/2026-12-26--boko-haram-kills-56-chadian-soldiers-in-clashes-near-niger-border--4ffaef2fcad0/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-NER-20261227",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-27",
-   "iso": "NER",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "cbsnews.com",
-     "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/"
+     "name": "heraldglobe.com",
+     "url": "http://www.heraldglobe.com/news/279527399/us-lawmakers-warn-trump-against-attacking-cuba"
     },
     {
      "name": "GDELT",
@@ -728,6 +596,28 @@
   ],
   "events": [
    {
+    "id": "gdelt-conflict-ISR-20261227",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2026-12-27",
+    "iso": "ISR",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 58,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279527134/israel-says-hamas-judea-and-samaria-chief-shakeeb-owewi-killed-in-gaza-airstrike"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
     "id": "gdelt-conflict-RUS-20261226",
     "kind": "conflict",
     "level": 2,
@@ -794,11 +684,11 @@
     ]
    },
    {
-    "id": "gdelt-conflict-ISR-20261227",
+    "id": "gdelt-conflict-LBN-20261227",
     "kind": "conflict",
     "level": 2,
     "day": "2026-12-27",
-    "iso": "ISR",
+    "iso": "LBN",
     "other": "",
     "lat": null,
     "lon": null,
@@ -806,8 +696,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "aa.com.tr",
-      "url": "https://aa.com.tr/en/middle-east/israeli-army-stages-fresh-incursion-into-southern-syria/4171789"
+      "name": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/26/784150/at-least-one-martyred-several-injured-after-israeli-attack-near-beirut"
      },
      {
       "name": "GDELT",
@@ -824,12 +714,12 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 27,
+    "value": 32,
     "status": "reported",
     "sources": [
      {
-      "name": "al-monitor.com",
-      "url": "https://www.al-monitor.com/originals/2026/12/pro-netanyahu-protesters-clash-israeli-police-set-fires"
+      "name": "cbsnews.com",
+      "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
      },
      {
       "name": "GDELT",
@@ -935,28 +825,6 @@
      {
       "name": "al-monitor.com",
       "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
-    "id": "gdelt-conflict-LBN-20261227",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2026-12-27",
-    "iso": "LBN",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 17,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/26/784150/at-least-one-martyred-several-injured-after-israeli-attack-near-beirut"
      },
      {
       "name": "GDELT",
@@ -1075,6 +943,28 @@
     ]
    },
    {
+    "id": "gdelt-conflict-SYR-20261227",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-27",
+    "iso": "SYR",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 12,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "arabnews.com",
+      "url": "https://www.arabnews.com/middle-east/israeli-military-says-kills-militant-in-strike-in-southern-syria-3017895"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
     "id": "gdelt-conflict-PAK-20261226",
     "kind": "conflict",
     "level": 1,
@@ -1133,28 +1023,6 @@
      {
       "name": "newsroomamerica.com",
       "url": "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/ukraine_s_general_staff_says_russia_launched_101_attacks_during_the_48_hour_truce_which_ended_at_11_01_p_m_on_dec_25_and_russia_rejected_kyiv_s_call_to_extend_it.html"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
-    "id": "gdelt-conflict-SYR-20261227",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2026-12-27",
-    "iso": "SYR",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 8,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "arabnews.com",
-      "url": "https://www.arabnews.com/middle-east/israeli-military-says-kills-militant-in-strike-in-southern-syria-3017895"
      },
      {
       "name": "GDELT",
@@ -1229,6 +1097,28 @@
     ]
    },
    {
+    "id": "gdelt-protest-LBN-20261227",
+    "kind": "protest",
+    "level": 1,
+    "day": "2026-12-27",
+    "iso": "LBN",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 6,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "cedarnews.net",
+      "url": "https://cedarnews.net/newstasks/1349209/israel-strikes-lebanon-while-protesters-clash-police/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
     "id": "gdelt-tension-IRNUSA-20261226",
     "kind": "tension",
     "level": 1,
@@ -1243,6 +1133,28 @@
      {
       "name": "aljazeera.com",
       "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-tension-CUBUSA-20261227",
+    "kind": "tension",
+    "level": 1,
+    "day": "2026-12-27",
+    "iso": "CUB",
+    "other": "USA",
+    "lat": null,
+    "lon": null,
+    "value": 5,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "heraldglobe.com",
+      "url": "http://www.heraldglobe.com/news/279527399/us-lawmakers-warn-trump-against-attacking-cuba"
      },
      {
       "name": "GDELT",
