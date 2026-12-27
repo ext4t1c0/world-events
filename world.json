@@ -1,23 +1,23 @@
 {
  "version": 1,
- "updated": "2026-12-27T16:33Z",
+ "updated": "2026-12-27T20:58Z",
  "sources": {
-  "USGS": "2026-12-27T16:33Z",
-  "GDACS": "2026-12-27T16:33Z",
-  "WHO": "2026-12-27T16:33Z",
-  "GDELT": "2026-12-27T16:33Z"
+  "USGS": "2026-12-27T20:58Z",
+  "GDACS": "2026-12-27T20:58Z",
+  "WHO": "2026-12-27T20:58Z",
+  "GDELT": "2026-12-27T20:58Z"
  },
  "events": [
   {
    "id": "gdelt-conflict-ISR-20261227",
    "kind": "conflict",
-   "level": 2,
+   "level": 3,
    "day": "2026-12-27",
    "iso": "ISR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 58,
+   "value": 68,
    "status": "reported",
    "sources": [
     {
@@ -39,12 +39,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 38,
+   "value": 40,
    "status": "reported",
    "sources": [
     {
-     "name": "kosovarja-ks.com",
-     "url": "https://www.kosovarja-ks.com/en/2026/12/zelenskyy-warns-russia-launch-massive-attack-days/"
+     "name": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
     },
     {
      "name": "GDELT",
@@ -61,34 +61,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 35,
+   "value": 38,
    "status": "reported",
    "sources": [
     {
      "name": "presstv.co.uk",
      "url": "https://www.presstv.co.uk/Detail/2026/12/26/784150/at-least-one-martyred-several-injured-after-israeli-attack-near-beirut"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-protest-ISR-20261227",
-   "kind": "protest",
-   "level": 2,
-   "day": "2026-12-27",
-   "iso": "ISR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 32,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "cbsnews.com",
-     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
     },
     {
      "name": "GDELT",
@@ -105,7 +83,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 31,
+   "value": 35,
    "status": "reported",
    "sources": [
     {
@@ -119,42 +97,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SAU-20261227",
-   "kind": "conflict",
-   "level": 1,
+   "id": "gdelt-protest-ISR-20261227",
+   "kind": "protest",
+   "level": 2,
    "day": "2026-12-27",
-   "iso": "SAU",
+   "iso": "ISR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 18,
+   "value": 34,
    "status": "reported",
    "sources": [
     {
-     "name": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-YEM-20261227",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-27",
-   "iso": "YEM",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 12,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279528021/saudi-airstrikes-hit-markets-factories-in-yemen-killing-11-houthi-media"
+     "name": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
     },
     {
      "name": "GDELT",
@@ -193,12 +149,56 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 12,
+   "value": 11,
    "status": "reported",
    "sources": [
     {
      "name": "arabnews.com",
      "url": "https://www.arabnews.com/middle-east/israeli-military-says-kills-militant-in-strike-in-southern-syria-3017895"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-SAU-20261227",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-27",
+   "iso": "SAU",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 10,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-IRN-20261227",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-27",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 10,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "cyprus-mail.com",
+     "url": "https://cyprus-mail.com/2026/12/27/israeli-airstrikes-hit-hezbollah-stronghold-in-lebanon"
     },
     {
      "name": "GDELT",
@@ -219,8 +219,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "foxnews.com",
-     "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
+     "name": "rnz.co.nz",
+     "url": "https://www.rnz.co.nz/news/world/3371054/zelensky-warns-of-more-russian-attacks-after-strikes-on-kyiv-leave-large-swathes-without-water-power"
     },
     {
      "name": "GDELT",
@@ -229,11 +229,33 @@
    ]
   },
   {
-   "id": "gdelt-protest-LBN-20261227",
-   "kind": "protest",
+   "id": "gdelt-conflict-YEM-20261227",
+   "kind": "conflict",
    "level": 1,
    "day": "2026-12-27",
-   "iso": "LBN",
+   "iso": "YEM",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 7,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "middleeasteye.net",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-launch-14-ballistic-missiles-drones-towards-taiz-city-report"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-POL-20261227",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-27",
+   "iso": "POL",
    "other": "",
    "lat": null,
    "lon": null,
@@ -241,8 +263,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "cedarnews.net",
-     "url": "https://cedarnews.net/newstasks/1349209/israel-strikes-lebanon-while-protesters-clash-police/"
+     "name": "mid-day.com",
+     "url": "https://www.mid-day.com/news/world-news/article/russia-ukraine-war-russian-attacks-kill-10-as-moldova-poland-report-drone-incidents-23665776"
     },
     {
      "name": "GDELT",
@@ -598,13 +620,13 @@
    {
     "id": "gdelt-conflict-ISR-20261227",
     "kind": "conflict",
-    "level": 2,
+    "level": 3,
     "day": "2026-12-27",
     "iso": "ISR",
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 58,
+    "value": 68,
     "status": "reported",
     "sources": [
      {
@@ -692,7 +714,7 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 35,
+    "value": 38,
     "status": "reported",
     "sources": [
      {
@@ -714,7 +736,7 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 32,
+    "value": 34,
     "status": "reported",
     "sources": [
      {
@@ -1043,8 +1065,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "foxnews.com",
-      "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
+      "name": "rnz.co.nz",
+      "url": "https://www.rnz.co.nz/news/world/3371054/zelensky-warns-of-more-russian-attacks-after-strikes-on-kyiv-leave-large-swathes-without-water-power"
      },
      {
       "name": "GDELT",
@@ -1111,6 +1133,28 @@
      {
       "name": "cedarnews.net",
       "url": "https://cedarnews.net/newstasks/1349209/israel-strikes-lebanon-while-protesters-clash-police/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-POL-20261227",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-27",
+    "iso": "POL",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 6,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "mid-day.com",
+      "url": "https://www.mid-day.com/news/world-news/article/russia-ukraine-war-russian-attacks-kill-10-as-moldova-poland-report-drone-incidents-23665776"
      },
      {
       "name": "GDELT",
