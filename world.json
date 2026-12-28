@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-28T00:56Z",
+ "updated": "2026-12-28T07:58Z",
  "sources": {
-  "USGS": "2026-12-28T00:56Z",
-  "GDACS": "2026-12-28T00:56Z",
-  "WHO": "2026-12-28T00:56Z",
-  "GDELT": "2026-12-28T00:56Z"
+  "USGS": "2026-12-28T07:58Z",
+  "GDACS": "2026-12-28T07:58Z",
+  "WHO": "2026-12-28T07:58Z",
+  "GDELT": "2026-12-28T07:58Z"
  },
  "events": [
   {
@@ -17,34 +17,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 69,
+   "value": 63,
    "status": "reported",
    "sources": [
     {
-     "name": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279527134/israel-says-hamas-judea-and-samaria-chief-shakeeb-owewi-killed-in-gaza-airstrike"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-LBN-20261228",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-28",
-   "iso": "LBN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 40,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/8-lebanese-security-personnel-injured-in-grenade-attack-during-hezbollah-protests-in-beirut/4172775"
+     "name": "cyprus-mail.com",
+     "url": "https://cyprus-mail.com/2026/12/27/hezbollah-buries-military-chief-killed-in-israeli-strike"
     },
     {
      "name": "GDELT",
@@ -61,34 +39,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 36,
+   "value": 43,
    "status": "reported",
    "sources": [
     {
-     "name": "aljazeera.com",
-     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-protest-ISR-20261228",
-   "kind": "protest",
-   "level": 2,
-   "day": "2026-12-28",
-   "iso": "ISR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 30,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "cbsnews.com",
-     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
+     "name": "pajhwok.com",
+     "url": "https://pajhwok.com/2026/12/28/russian-strikes-kill-at-least-13-people-across-ukraine/"
     },
     {
      "name": "GDELT",
@@ -105,12 +61,56 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 30,
+   "value": 37,
    "status": "reported",
    "sources": [
     {
      "name": "eaworldview.com",
      "url": "https://eaworldview.com/2026/12/ukraine-war-zelensky-warns-of-russia-massive-attacks-before-new-years-ceasefire/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-LBN-20261228",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-28",
+   "iso": "LBN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 32,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/8-lebanese-security-personnel-injured-in-grenade-attack-during-hezbollah-protests-in-beirut/4172775"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-ISR-20261228",
+   "kind": "protest",
+   "level": 2,
+   "day": "2026-12-28",
+   "iso": "ISR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 23,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "cbsnews.com",
+     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
     },
     {
      "name": "GDELT",
@@ -127,12 +127,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 12,
+   "value": 16,
    "status": "reported",
    "sources": [
     {
      "name": "aa.com.tr",
      "url": "https://aa.com.tr/en/americas/trump-warns-iran-treading-on-very-dangerous-territory-overplaying-their-hand/4172787"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-CUB-20261228",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-28",
+   "iso": "CUB",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 15,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "ktrh.iheart.com",
+     "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-28-breaking-trump-announces-us-military-strike-against-cuba/"
     },
     {
      "name": "GDELT",
@@ -149,34 +171,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 11,
+   "value": 9,
    "status": "reported",
    "sources": [
     {
-     "name": "arabnews.com",
-     "url": "https://www.arabnews.com/middle-east/israeli-military-says-kills-militant-in-strike-in-southern-syria-3017895"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-FIN-20261228",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-28",
-   "iso": "FIN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 10,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "en.apa.az",
-     "url": "https://en.apa.az/europe/russian-drone-crashes-in-poland-after-violating-its-airspace-544722"
+     "name": "whbl.com",
+     "url": "https://whbl.com/2026/12/27/israeli-shelling-damages-water-pumping-station-in-southern-syria/"
     },
     {
      "name": "GDELT",
@@ -193,7 +193,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 10,
+   "value": 9,
    "status": "reported",
    "sources": [
     {
@@ -215,12 +215,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 9,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
-     "name": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd"
+     "name": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-FIN-20261228",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-28",
+   "iso": "FIN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 7,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "kenya-today.com",
+     "url": "https://kenya-today.com/report-ballistic-strikes-resume-over-kyiv-after-brief-christmas-ceasefire-48000/"
     },
     {
      "name": "GDELT",
@@ -237,34 +259,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 6,
    "status": "reported",
    "sources": [
     {
      "name": "middleeasteye.net",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-launch-14-ballistic-missiles-drones-towards-taiz-city-report"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-POL-20261228",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-28",
-   "iso": "POL",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "mid-day.com",
-     "url": "https://www.mid-day.com/news/world-news/article/russia-ukraine-war-russian-attacks-kill-10-as-moldova-poland-report-drone-incidents-23665776"
     },
     {
      "name": "GDELT",
@@ -285,8 +285,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "heraldglobe.com",
-     "url": "http://www.heraldglobe.com/news/279527399/us-lawmakers-warn-trump-against-attacking-cuba"
+     "name": "ibtimes.co.uk",
+     "url": "https://www.ibtimes.co.uk/el-sayed-trump-cuba-threats-epstein-files-1841116"
     },
     {
      "name": "GDELT",
@@ -303,34 +303,12 @@
    "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 4,
+   "value": 5,
    "status": "reported",
    "sources": [
     {
      "name": "nypost.com",
      "url": "https://nypost.com/2026/12/27/world-news/china-warns-us-against-attacking-cuba-despite-balking-at-backward-struggling-island/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-tension-RUSUKR-20261228",
-   "kind": "tension",
-   "level": 1,
-   "day": "2026-12-28",
-   "iso": "RUS",
-   "other": "UKR",
-   "lat": null,
-   "lon": null,
-   "value": 4,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "eaworldview.com",
-     "url": "https://eaworldview.com/2026/12/ukraine-war-zelensky-warns-of-russia-massive-attacks-before-new-years-ceasefire/"
     },
     {
      "name": "GDELT",
@@ -952,12 +930,34 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 12,
+    "value": 16,
     "status": "reported",
     "sources": [
      {
       "name": "aa.com.tr",
       "url": "https://aa.com.tr/en/americas/trump-warns-iran-treading-on-very-dangerous-territory-overplaying-their-hand/4172787"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-CUB-20261228",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-28",
+    "iso": "CUB",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 15,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "ktrh.iheart.com",
+      "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-28-breaking-trump-announces-us-military-strike-against-cuba/"
      },
      {
       "name": "GDELT",
@@ -1242,8 +1242,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "heraldglobe.com",
-      "url": "http://www.heraldglobe.com/news/279527399/us-lawmakers-warn-trump-against-attacking-cuba"
+      "name": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/el-sayed-trump-cuba-threats-epstein-files-1841116"
      },
      {
       "name": "GDELT",
@@ -1260,7 +1260,7 @@
     "other": "USA",
     "lat": null,
     "lon": null,
-    "value": 4,
+    "value": 5,
     "status": "reported",
     "sources": [
      {
