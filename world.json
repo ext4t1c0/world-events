@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-29T02:19Z",
+ "updated": "2026-12-29T09:57Z",
  "sources": {
-  "USGS": "2026-12-29T02:19Z",
-  "GDACS": "2026-12-29T02:19Z",
-  "WHO": "2026-12-29T02:19Z",
-  "GDELT": "2026-12-29T02:19Z"
+  "USGS": "2026-12-29T09:57Z",
+  "GDACS": "2026-12-29T09:57Z",
+  "WHO": "2026-12-29T09:57Z",
+  "GDELT": "2026-12-29T09:57Z"
  },
  "events": [
   {
@@ -17,12 +17,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 171,
+   "value": 185,
    "status": "reported",
    "sources": [
     {
      "name": "flightglobal.com",
      "url": "https://www.flightglobal.com/airlines/2026/12/airlines-cancel-flights-as-us-attacks-cuba/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-CUB-20261229",
+   "kind": "protest",
+   "level": 3,
+   "day": "2026-12-29",
+   "iso": "CUB",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 78,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "wlos.com",
+     "url": "https://wlos.com/news/local/strikes-protest-cuba-us-asheville-peace-jamie-ager-community-north-carolina-westernlibre-viva-holiday-season"
     },
     {
      "name": "GDELT",
@@ -39,56 +61,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 50,
+   "value": 44,
    "status": "reported",
    "sources": [
     {
-     "name": "pajhwok.com",
-     "url": "https://pajhwok.com/2026/12/28/russian-strikes-kill-at-least-13-people-across-ukraine/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-protest-CUB-20261229",
-   "kind": "protest",
-   "level": 2,
-   "day": "2026-12-29",
-   "iso": "CUB",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 36,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "lynnnews.co.uk",
-     "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-ISR-20261229",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-29",
-   "iso": "ISR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 32,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "krcgtv.com",
-     "url": "https://krcgtv.com/news/nation-world/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000"
+     "name": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html"
     },
     {
      "name": "GDELT",
@@ -105,12 +83,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 30,
+   "value": 29,
    "status": "reported",
    "sources": [
     {
      "name": "wnd.com",
      "url": "https://www.wnd.com/2026/12/watch-israeli-major-charged-using-classified-war-secrets/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-ISR-20261229",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-29",
+   "iso": "ISR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 27,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "krcgtv.com",
+     "url": "https://krcgtv.com/news/nation-world/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000"
     },
     {
      "name": "GDELT",
@@ -127,7 +127,7 @@
    "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 24,
+   "value": 22,
    "status": "reported",
    "sources": [
     {
@@ -143,13 +143,13 @@
   {
    "id": "gdelt-conflict-UKR-20261229",
    "kind": "conflict",
-   "level": 2,
+   "level": 1,
    "day": "2026-12-29",
    "iso": "UKR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 21,
+   "value": 16,
    "status": "reported",
    "sources": [
     {
@@ -207,28 +207,6 @@
    ]
   },
   {
-   "id": "gdelt-protest-ISR-20261229",
-   "kind": "protest",
-   "level": 1,
-   "day": "2026-12-29",
-   "iso": "ISR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 15,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "irishtimes.com",
-     "url": "https://www.irishtimes.com/world/europe/2026/12/28/police-officer-who-punched-activist-kitty-obrien-during-berlin-protest-given-six-months/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
    "id": "gdelt-protest-GBR-20261229",
    "kind": "protest",
    "level": 1,
@@ -237,12 +215,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 10,
+   "value": 12,
    "status": "reported",
    "sources": [
     {
      "name": "lynnnews.co.uk",
      "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-ISR-20261229",
+   "kind": "protest",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "ISR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 12,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "irishtimes.com",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/28/police-officer-who-punched-activist-kitty-obrien-during-berlin-protest-given-six-months/"
     },
     {
      "name": "GDELT",
@@ -259,7 +259,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 10,
+   "value": 11,
    "status": "reported",
    "sources": [
     {
@@ -295,33 +295,11 @@
    ]
   },
   {
-   "id": "gdelt-protest-IND-20261229",
-   "kind": "protest",
-   "level": 1,
-   "day": "2026-12-29",
-   "iso": "IND",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 9,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "freepressjournal.in",
-     "url": "https://www.freepressjournal.in/mumbai/bjp-burns-sanjay-rauts-effigies-in-protest-against-his-gaddar-remark-on-chhatrapati-sambhaji-maharaj"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-ETH-20261229",
+   "id": "gdelt-conflict-YEM-20261229",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-29",
-   "iso": "ETH",
+   "iso": "YEM",
    "other": "",
    "lat": null,
    "lon": null,
@@ -329,30 +307,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "middle-east-online.com",
-     "url": "https://middle-east-online.com/en/au-urges-immediate-ceasefire-along-ethiopia%e2%80%93sudan-border"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-SAU-20261229",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-29",
-   "iso": "SAU",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 7,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "presstv.co.uk",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/28/784246/yemeni-army-moves-deeper-into-taizz-amid-fighting-with-saudi-backed-forces"
+     "name": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/yemeni-army-says-it-captured-strategic-heights-from-houthis-in-lahj-province/4174038"
     },
     {
      "name": "GDELT",
@@ -373,30 +329,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "marxist.com",
-     "url": "https://marxist.com/us-attacks-cuba-mobilise-widely"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-YEM-20261229",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-29",
-   "iso": "YEM",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/yemeni-army-says-it-captured-strategic-heights-from-houthis-in-lahj-province/4174038"
+     "name": "riotimesonline.com",
+     "url": "https://www.riotimesonline.com/catemaco-black-unicorn-warlock-wife-shot-dead/"
     },
     {
      "name": "GDELT",
@@ -419,6 +353,28 @@
     {
      "name": "cameroon-concord.com",
      "url": "https://www.cameroon-concord.com/headlines/sudan-ethiopia-aggressor-state-au-ceasefire-call-gallabat"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-ETH-20261229",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "ETH",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "middle-east-online.com",
+     "url": "https://middle-east-online.com/en/au-urges-immediate-ceasefire-along-ethiopia%e2%80%93sudan-border"
     },
     {
      "name": "GDELT",
@@ -743,12 +699,34 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 171,
+    "value": 185,
     "status": "reported",
     "sources": [
      {
       "name": "flightglobal.com",
       "url": "https://www.flightglobal.com/airlines/2026/12/airlines-cancel-flights-as-us-attacks-cuba/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-protest-CUB-20261229",
+    "kind": "protest",
+    "level": 3,
+    "day": "2026-12-29",
+    "iso": "CUB",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 78,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "wlos.com",
+      "url": "https://wlos.com/news/local/strikes-protest-cuba-us-asheville-peace-jamie-ager-community-north-carolina-westernlibre-viva-holiday-season"
      },
      {
       "name": "GDELT",
@@ -859,28 +837,6 @@
      {
       "name": "aa.com.tr",
       "url": "https://aa.com.tr/en/middle-east/8-lebanese-security-personnel-injured-in-grenade-attack-during-hezbollah-protests-in-beirut/4172775"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
-    "id": "gdelt-protest-CUB-20261229",
-    "kind": "protest",
-    "level": 2,
-    "day": "2026-12-29",
-    "iso": "CUB",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 36,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "lynnnews.co.uk",
-      "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
      },
      {
       "name": "GDELT",
@@ -1192,6 +1148,28 @@
     ]
    },
    {
+    "id": "gdelt-protest-GBR-20261229",
+    "kind": "protest",
+    "level": 1,
+    "day": "2026-12-29",
+    "iso": "GBR",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 12,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "lynnnews.co.uk",
+      "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
     "id": "gdelt-conflict-PAK-20261226",
     "kind": "conflict",
     "level": 1,
@@ -1228,28 +1206,6 @@
      {
       "name": "aljazeera.com",
       "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
-    "id": "gdelt-protest-GBR-20261229",
-    "kind": "protest",
-    "level": 1,
-    "day": "2026-12-29",
-    "iso": "GBR",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 10,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "lynnnews.co.uk",
-      "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
      },
      {
       "name": "GDELT",
@@ -1446,8 +1402,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "marxist.com",
-      "url": "https://marxist.com/us-attacks-cuba-mobilise-widely"
+      "name": "riotimesonline.com",
+      "url": "https://www.riotimesonline.com/catemaco-black-unicorn-warlock-wife-shot-dead/"
      },
      {
       "name": "GDELT",
