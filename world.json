@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-29T09:57Z",
+ "updated": "2026-12-29T17:52Z",
  "sources": {
-  "USGS": "2026-12-29T09:57Z",
-  "GDACS": "2026-12-29T09:57Z",
-  "WHO": "2026-12-29T09:57Z",
-  "GDELT": "2026-12-29T09:57Z"
+  "USGS": "2026-12-29T17:52Z",
+  "GDACS": "2026-12-29T17:52Z",
+  "WHO": "2026-12-29T17:52Z",
+  "GDELT": "2026-12-29T17:52Z"
  },
  "events": [
   {
@@ -17,12 +17,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 185,
+   "value": 140,
    "status": "reported",
    "sources": [
     {
-     "name": "flightglobal.com",
-     "url": "https://www.flightglobal.com/airlines/2026/12/airlines-cancel-flights-as-us-attacks-cuba/"
+     "name": "theepochtimes.com",
+     "url": "https://www.theepochtimes.com/world/us-military-strikes-on-cuba-what-to-know-6142120"
     },
     {
      "name": "GDELT",
@@ -39,7 +39,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 78,
+   "value": 90,
    "status": "reported",
    "sources": [
     {
@@ -61,12 +61,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 44,
+   "value": 31,
    "status": "reported",
    "sources": [
     {
-     "name": "independent.co.uk",
-     "url": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html"
+     "name": "irishtimes.com",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/29/finland-strengthens-defences-after-drone-incursions/"
     },
     {
      "name": "GDELT",
@@ -83,12 +83,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 29,
+   "value": 28,
    "status": "reported",
    "sources": [
     {
-     "name": "wnd.com",
-     "url": "https://www.wnd.com/2026/12/watch-israeli-major-charged-using-classified-war-secrets/"
+     "name": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/29/784364/iranian-border-guards-discover-advanced-us-drone-on-qeshm-island-coast"
     },
     {
      "name": "GDELT",
@@ -105,78 +105,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 27,
+   "value": 23,
    "status": "reported",
    "sources": [
     {
      "name": "krcgtv.com",
      "url": "https://krcgtv.com/news/nation-world/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-tension-CUBUSA-20261229",
-   "kind": "tension",
-   "level": 2,
-   "day": "2026-12-29",
-   "iso": "CUB",
-   "other": "USA",
-   "lat": null,
-   "lon": null,
-   "value": 22,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "ibtimes.com.au",
-     "url": "https://www.ibtimes.com.au/us-strikes-havana-cuban-drone-threat-1882103"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-UKR-20261229",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-29",
-   "iso": "UKR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 16,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "westhawaiitoday.com",
-     "url": "https://www.westhawaiitoday.com/2026/12/28/nation-world-news/russian-drone-strikes-on-ukraine-kill-one-in-kyiv-and-six-elsewhere/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-VEN-20261229",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-29",
-   "iso": "VEN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 16,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "independent.com",
-     "url": "https://www.independent.com/posts/carbajal-and-schiff-denounce-attack-on-cuba"
     },
     {
      "name": "GDELT",
@@ -193,12 +127,78 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 15,
+   "value": 18,
    "status": "reported",
    "sources": [
     {
-     "name": "independent.co.uk",
-     "url": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html"
+     "name": "theage.com.au",
+     "url": "https://www.theage.com.au/world/europe/putin-admits-russian-missile-crossed-into-finland-says-it-was-unintentional-20261229-p61p5c.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-tension-CUBUSA-20261229",
+   "kind": "tension",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "CUB",
+   "other": "USA",
+   "lat": null,
+   "lon": null,
+   "value": 16,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "riotimesonline.com",
+     "url": "https://www.riotimesonline.com/us-sanctions-cuban-firms-london-bank-havin-2026-12-18/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-UKR-20261229",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "UKR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 12,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279532082/1-killed-3-injured-in-ukrainian-drone-attack-in-russia-belgorod-region"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-VEN-20261229",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "VEN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 12,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "independent.com",
+     "url": "https://www.independent.com/posts/carbajal-and-schiff-denounce-attack-on-cuba"
     },
     {
      "name": "GDELT",
@@ -229,50 +229,6 @@
    ]
   },
   {
-   "id": "gdelt-protest-ISR-20261229",
-   "kind": "protest",
-   "level": 1,
-   "day": "2026-12-29",
-   "iso": "ISR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 12,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "irishtimes.com",
-     "url": "https://www.irishtimes.com/world/europe/2026/12/28/police-officer-who-punched-activist-kitty-obrien-during-berlin-protest-given-six-months/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-LBN-20261229",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-29",
-   "iso": "LBN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 11,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "naharnet.com",
-     "url": "https://naharnet.com/stories/en/324692-report-syria-renews-proposal-to-send-troops-into-lebanon-to-fight-hezbollah"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
    "id": "gdelt-conflict-MOZ-20261229",
    "kind": "conflict",
    "level": 1,
@@ -295,28 +251,6 @@
    ]
   },
   {
-   "id": "gdelt-conflict-YEM-20261229",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-29",
-   "iso": "YEM",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 8,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/yemeni-army-says-it-captured-strategic-heights-from-houthis-in-lahj-province/4174038"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
    "id": "gdelt-conflict-MEX-20261229",
    "kind": "conflict",
    "level": 1,
@@ -325,12 +259,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 6,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
-     "name": "riotimesonline.com",
-     "url": "https://www.riotimesonline.com/catemaco-black-unicorn-warlock-wife-shot-dead/"
+     "name": "indiatimes.com",
+     "url": "https://www.indiatimes.com/trending/did-unicornio-negro-and-wife-die-after-exposing-alleged-scammer-fatal-attack-on-brujo-mayor-de-catemaco-tied-to-recent-ritual-on-impersonator/articleshow/137135253.html"
     },
     {
      "name": "GDELT",
@@ -347,12 +281,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 6,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
-     "name": "cameroon-concord.com",
-     "url": "https://www.cameroon-concord.com/headlines/sudan-ethiopia-aggressor-state-au-ceasefire-call-gallabat"
+     "name": "arabnews.com",
+     "url": "https://www.arabnews.com/world/explosions-heard-near-ethiopian-military-camp-close-to-sudanese-border-witnesses-say-3018164"
     },
     {
      "name": "GDELT",
@@ -361,20 +295,42 @@
    ]
   },
   {
-   "id": "gdelt-conflict-ETH-20261229",
+   "id": "gdelt-conflict-YEM-20261229",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-29",
-   "iso": "ETH",
+   "iso": "YEM",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 6,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
-     "name": "middle-east-online.com",
-     "url": "https://middle-east-online.com/en/au-urges-immediate-ceasefire-along-ethiopia%e2%80%93sudan-border"
+     "name": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/yemeni-army-says-it-captured-strategic-heights-from-houthis-in-lahj-province/4174038"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-agreement-BGDTUR-20261229",
+   "kind": "agreement",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "BGD",
+   "other": "TUR",
+   "lat": null,
+   "lon": null,
+   "value": 4,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "thedailystar.net",
+     "url": "https://www.thedailystar.net/news/bangladesh/armed-forces/news/bangladesh-eyes-turkish-attack-helicopters-air-force-prepares-sign-defence-deal-4372056"
     },
     {
      "name": "GDELT",
@@ -596,24 +552,6 @@
    ]
   },
   {
-   "id": "who-2026-DON626-QAT",
-   "kind": "disease",
-   "level": 2,
-   "day": "2026-11-13",
-   "iso": "QAT",
-   "lat": null,
-   "lon": null,
-   "name": "Middle East respiratory syndrome (MERS)",
-   "value": 0,
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "WHO",
-     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626"
-    }
-   ]
-  },
-  {
    "id": "gdacs-DR1027449",
    "kind": "drought",
    "level": 2,
@@ -721,7 +659,7 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 78,
+    "value": 90,
     "status": "reported",
     "sources": [
      {
@@ -1324,6 +1262,28 @@
     ]
    },
    {
+    "id": "gdelt-conflict-MEX-20261229",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-29",
+    "iso": "MEX",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 7,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "indiatimes.com",
+      "url": "https://www.indiatimes.com/trending/did-unicornio-negro-and-wife-die-after-exposing-alleged-scammer-fatal-attack-on-brujo-mayor-de-catemaco-tied-to-recent-ritual-on-impersonator/articleshow/137135253.html"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
     "id": "gdelt-protest-BGD-20261227",
     "kind": "protest",
     "level": 1,
@@ -1390,28 +1350,6 @@
     ]
    },
    {
-    "id": "gdelt-conflict-MEX-20261229",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2026-12-29",
-    "iso": "MEX",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 6,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "riotimesonline.com",
-      "url": "https://www.riotimesonline.com/catemaco-black-unicorn-warlock-wife-shot-dead/"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
     "id": "gdelt-tension-IRNUSA-20261226",
     "kind": "tension",
     "level": 1,
@@ -1426,6 +1364,28 @@
      {
       "name": "aljazeera.com",
       "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-agreement-BGDTUR-20261229",
+    "kind": "agreement",
+    "level": 1,
+    "day": "2026-12-29",
+    "iso": "BGD",
+    "other": "TUR",
+    "lat": null,
+    "lon": null,
+    "value": 4,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "thedailystar.net",
+      "url": "https://www.thedailystar.net/news/bangladesh/armed-forces/news/bangladesh-eyes-turkish-attack-helicopters-air-force-prepares-sign-defence-deal-4372056"
      },
      {
       "name": "GDELT",
