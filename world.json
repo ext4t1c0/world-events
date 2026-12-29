@@ -1,23 +1,23 @@
 {
  "version": 1,
- "updated": "2026-12-28T18:54Z",
+ "updated": "2026-12-29T02:19Z",
  "sources": {
-  "USGS": "2026-12-28T18:54Z",
-  "GDACS": "2026-12-28T18:54Z",
-  "WHO": "2026-12-28T18:54Z",
-  "GDELT": "2026-12-28T18:54Z"
+  "USGS": "2026-12-29T02:19Z",
+  "GDACS": "2026-12-29T02:19Z",
+  "WHO": "2026-12-29T02:19Z",
+  "GDELT": "2026-12-29T02:19Z"
  },
  "events": [
   {
-   "id": "gdelt-conflict-CUB-20261228",
+   "id": "gdelt-conflict-CUB-20261229",
    "kind": "conflict",
    "level": 3,
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "iso": "CUB",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 107,
+   "value": 171,
    "status": "reported",
    "sources": [
     {
@@ -31,15 +31,15 @@
    ]
   },
   {
-   "id": "gdelt-conflict-RUS-20261228",
+   "id": "gdelt-conflict-RUS-20261229",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "iso": "RUS",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 53,
+   "value": 50,
    "status": "reported",
    "sources": [
     {
@@ -53,20 +53,42 @@
    ]
   },
   {
-   "id": "gdelt-conflict-ISR-20261228",
+   "id": "gdelt-protest-CUB-20261229",
+   "kind": "protest",
+   "level": 2,
+   "day": "2026-12-29",
+   "iso": "CUB",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 36,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "lynnnews.co.uk",
+     "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-ISR-20261229",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "iso": "ISR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 43,
+   "value": 32,
    "status": "reported",
    "sources": [
     {
-     "name": "pakistantoday.com.pk",
-     "url": "https://www.pakistantoday.com.pk/2026/12/27/israel-pounds-hezbollah-stronghold-in-lebanon-signals-wider-military-escalation"
+     "name": "krcgtv.com",
+     "url": "https://krcgtv.com/news/nation-world/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000"
     },
     {
      "name": "GDELT",
@@ -75,64 +97,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-UKR-20261228",
+   "id": "gdelt-conflict-IRN-20261229",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-28",
-   "iso": "UKR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 29,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "channelnewsasia.com",
-     "url": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-LBN-20261228",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-28",
-   "iso": "LBN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 21,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/8-lebanese-security-personnel-injured-in-grenade-attack-during-hezbollah-protests-in-beirut/4172775"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-IRN-20261228",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "iso": "IRN",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 21,
+   "value": 30,
    "status": "reported",
    "sources": [
     {
-     "name": "newsweek.com",
-     "url": "https://www.newsweek.com/cuba-strikes-what-china-russia-said-would-happen-us-12879151"
+     "name": "wnd.com",
+     "url": "https://www.wnd.com/2026/12/watch-israeli-major-charged-using-classified-war-secrets/"
     },
     {
      "name": "GDELT",
@@ -141,37 +119,15 @@
    ]
   },
   {
-   "id": "gdelt-protest-ISR-20261228",
-   "kind": "protest",
-   "level": 2,
-   "day": "2026-12-28",
-   "iso": "ISR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 20,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "fm99.com",
-     "url": "https://fm99.com/news/030030-protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-tension-CUBUSA-20261228",
+   "id": "gdelt-tension-CUBUSA-20261229",
    "kind": "tension",
-   "level": 1,
-   "day": "2026-12-28",
+   "level": 2,
+   "day": "2026-12-29",
    "iso": "CUB",
    "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 17,
+   "value": 24,
    "status": "reported",
    "sources": [
     {
@@ -185,20 +141,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-VEN-20261228",
+   "id": "gdelt-conflict-UKR-20261229",
    "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-28",
-   "iso": "VEN",
+   "level": 2,
+   "day": "2026-12-29",
+   "iso": "UKR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 10,
+   "value": 21,
    "status": "reported",
    "sources": [
     {
-     "name": "article.wn.com",
-     "url": "https://article.wn.com/view/2026/12/28/US_attacks_Cuba_Five_key_moments_clashes_in_WashingtonHavana/"
+     "name": "westhawaiitoday.com",
+     "url": "https://www.westhawaiitoday.com/2026/12/28/nation-world-news/russian-drone-strikes-on-ukraine-kill-one-in-kyiv-and-six-elsewhere/"
     },
     {
      "name": "GDELT",
@@ -207,10 +163,142 @@
    ]
   },
   {
-   "id": "gdelt-protest-IND-20261228",
+   "id": "gdelt-conflict-VEN-20261229",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "VEN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 16,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "independent.com",
+     "url": "https://www.independent.com/posts/carbajal-and-schiff-denounce-attack-on-cuba"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-FIN-20261229",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "FIN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 15,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-ISR-20261229",
    "kind": "protest",
    "level": 1,
-   "day": "2026-12-28",
+   "day": "2026-12-29",
+   "iso": "ISR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 15,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "irishtimes.com",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/28/police-officer-who-punched-activist-kitty-obrien-during-berlin-protest-given-six-months/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-GBR-20261229",
+   "kind": "protest",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "GBR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 10,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "lynnnews.co.uk",
+     "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-LBN-20261229",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "LBN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 10,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "naharnet.com",
+     "url": "https://naharnet.com/stories/en/324692-report-syria-renews-proposal-to-send-troops-into-lebanon-to-fight-hezbollah"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-MOZ-20261229",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "MOZ",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 9,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "diplomat.so",
+     "url": "https://diplomat.so/articles/1713/Deadly-Attacks-Kill-42-in-Northern-Mozambique"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-IND-20261229",
+   "kind": "protest",
+   "level": 1,
+   "day": "2026-12-29",
    "iso": "IND",
    "other": "",
    "lat": null,
@@ -229,32 +317,10 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SAU-20261228",
+   "id": "gdelt-conflict-ETH-20261229",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-28",
-   "iso": "SAU",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 9,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "aljazeera.com",
-     "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-ETH-20261228",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "iso": "ETH",
    "other": "",
    "lat": null,
@@ -273,11 +339,11 @@
    ]
   },
   {
-   "id": "gdelt-conflict-POL-20261228",
+   "id": "gdelt-conflict-SAU-20261229",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-28",
-   "iso": "POL",
+   "day": "2026-12-29",
+   "iso": "SAU",
    "other": "",
    "lat": null,
    "lon": null,
@@ -285,8 +351,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "mid-day.com",
-     "url": "https://www.mid-day.com/news/world-news/article/russia-ukraine-war-russian-attacks-kill-10-as-moldova-poland-report-drone-incidents-23665776"
+     "name": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/28/784246/yemeni-army-moves-deeper-into-taizz-amid-fighting-with-saudi-backed-forces"
     },
     {
      "name": "GDELT",
@@ -295,20 +361,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-FIN-20261228",
+   "id": "gdelt-conflict-MEX-20261229",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-28",
-   "iso": "FIN",
+   "day": "2026-12-29",
+   "iso": "MEX",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 6,
    "status": "reported",
    "sources": [
     {
-     "name": "independent.co.uk",
-     "url": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html"
+     "name": "marxist.com",
+     "url": "https://marxist.com/us-attacks-cuba-mobilise-widely"
     },
     {
      "name": "GDELT",
@@ -317,10 +383,32 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SDN-20261228",
+   "id": "gdelt-conflict-YEM-20261229",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-28",
+   "day": "2026-12-29",
+   "iso": "YEM",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/yemeni-army-says-it-captured-strategic-heights-from-houthis-in-lahj-province/4174038"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-SDN-20261229",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-29",
    "iso": "SDN",
    "other": "",
    "lat": null,
@@ -331,28 +419,6 @@
     {
      "name": "cameroon-concord.com",
      "url": "https://www.cameroon-concord.com/headlines/sudan-ethiopia-aggressor-state-au-ceasefire-call-gallabat"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-tension-CHNUSA-20261228",
-   "kind": "tension",
-   "level": 1,
-   "day": "2026-12-28",
-   "iso": "CHN",
-   "other": "USA",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "nypost.com",
-     "url": "https://nypost.com/2026/12/27/world-news/china-warns-us-against-attacking-cuba-despite-balking-at-backward-struggling-island/"
     },
     {
      "name": "GDELT",
@@ -480,23 +546,6 @@
     {
      "name": "USGS",
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
-    }
-   ]
-  },
-  {
-   "id": "usgs-us7000u61t",
-   "kind": "quake",
-   "level": 1,
-   "day": "2026-12-13",
-   "iso": "CHN",
-   "lat": 35.83,
-   "lon": 105.39,
-   "value": 5.4,
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "USGS",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
     }
    ]
   },
@@ -681,19 +730,20 @@
   "days": [
    "2026-12-26",
    "2026-12-27",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-29"
   ],
   "events": [
    {
-    "id": "gdelt-conflict-CUB-20261228",
+    "id": "gdelt-conflict-CUB-20261229",
     "kind": "conflict",
     "level": 3,
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "iso": "CUB",
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 107,
+    "value": 171,
     "status": "reported",
     "sources": [
      {
@@ -817,6 +867,28 @@
     ]
    },
    {
+    "id": "gdelt-protest-CUB-20261229",
+    "kind": "protest",
+    "level": 2,
+    "day": "2026-12-29",
+    "iso": "CUB",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 36,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "lynnnews.co.uk",
+      "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
     "id": "gdelt-protest-ISR-20261227",
     "kind": "protest",
     "level": 2,
@@ -831,6 +903,28 @@
      {
       "name": "cbsnews.com",
       "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-IRN-20261229",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2026-12-29",
+    "iso": "IRN",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 30,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "wnd.com",
+      "url": "https://www.wnd.com/2026/12/watch-israeli-major-charged-using-classified-war-secrets/"
      },
      {
       "name": "GDELT",
@@ -861,20 +955,20 @@
     ]
    },
    {
-    "id": "gdelt-conflict-IRN-20261228",
-    "kind": "conflict",
+    "id": "gdelt-tension-CUBUSA-20261229",
+    "kind": "tension",
     "level": 2,
-    "day": "2026-12-28",
-    "iso": "IRN",
-    "other": "",
+    "day": "2026-12-29",
+    "iso": "CUB",
+    "other": "USA",
     "lat": null,
     "lon": null,
-    "value": 21,
+    "value": 24,
     "status": "reported",
     "sources": [
      {
-      "name": "newsweek.com",
-      "url": "https://www.newsweek.com/cuba-strikes-what-china-russia-said-would-happen-us-12879151"
+      "name": "ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/us-strikes-havana-cuban-drone-threat-1882103"
      },
      {
       "name": "GDELT",
@@ -966,28 +1060,6 @@
     ]
    },
    {
-    "id": "gdelt-tension-CUBUSA-20261228",
-    "kind": "tension",
-    "level": 1,
-    "day": "2026-12-28",
-    "iso": "CUB",
-    "other": "USA",
-    "lat": null,
-    "lon": null,
-    "value": 17,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/us-strikes-havana-cuban-drone-threat-1882103"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
     "id": "gdelt-conflict-NGA-20261226",
     "kind": "conflict",
     "level": 1,
@@ -1024,6 +1096,28 @@
      {
       "name": "presstv.co.uk",
       "url": "https://www.presstv.co.uk/Detail/2026/12/26/784103/saudi-airstrikes-kill-2-injure-14-across-yemen"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-VEN-20261229",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-29",
+    "iso": "VEN",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 16,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "independent.com",
+      "url": "https://www.independent.com/posts/carbajal-and-schiff-denounce-attack-on-cuba"
      },
      {
       "name": "GDELT",
@@ -1142,11 +1236,11 @@
     ]
    },
    {
-    "id": "gdelt-conflict-VEN-20261228",
-    "kind": "conflict",
+    "id": "gdelt-protest-GBR-20261229",
+    "kind": "protest",
     "level": 1,
-    "day": "2026-12-28",
-    "iso": "VEN",
+    "day": "2026-12-29",
+    "iso": "GBR",
     "other": "",
     "lat": null,
     "lon": null,
@@ -1154,8 +1248,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "article.wn.com",
-      "url": "https://article.wn.com/view/2026/12/28/US_attacks_Cuba_Five_key_moments_clashes_in_WashingtonHavana/"
+      "name": "lynnnews.co.uk",
+      "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
      },
      {
       "name": "GDELT",
@@ -1164,10 +1258,10 @@
     ]
    },
    {
-    "id": "gdelt-protest-IND-20261228",
+    "id": "gdelt-protest-IND-20261229",
     "kind": "protest",
     "level": 1,
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "iso": "IND",
     "other": "",
     "lat": null,
@@ -1178,6 +1272,28 @@
      {
       "name": "freepressjournal.in",
       "url": "https://www.freepressjournal.in/mumbai/bjp-burns-sanjay-rauts-effigies-in-protest-against-his-gaddar-remark-on-chhatrapati-sambhaji-maharaj"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-MOZ-20261229",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-29",
+    "iso": "MOZ",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 9,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "diplomat.so",
+      "url": "https://diplomat.so/articles/1713/Deadly-Attacks-Kill-42-in-Northern-Mozambique"
      },
      {
       "name": "GDELT",
@@ -1310,6 +1426,28 @@
      {
       "name": "nypost.com",
       "url": "https://nypost.com/2026/12/27/world-news/china-warns-us-against-attacking-cuba-despite-balking-at-backward-struggling-island/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-conflict-MEX-20261229",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-29",
+    "iso": "MEX",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 6,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "marxist.com",
+      "url": "https://marxist.com/us-attacks-cuba-mobilise-widely"
      },
      {
       "name": "GDELT",
