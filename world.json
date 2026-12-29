@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-29T17:52Z",
+ "updated": "2026-12-29T23:27Z",
  "sources": {
-  "USGS": "2026-12-29T17:52Z",
-  "GDACS": "2026-12-29T17:52Z",
-  "WHO": "2026-12-29T17:52Z",
-  "GDELT": "2026-12-29T17:52Z"
+  "USGS": "2026-12-29T23:27Z",
+  "GDACS": "2026-12-29T23:27Z",
+  "WHO": "2026-12-29T23:27Z",
+  "GDELT": "2026-12-29T23:27Z"
  },
  "events": [
   {
@@ -17,7 +17,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 140,
+   "value": 115,
    "status": "reported",
    "sources": [
     {
@@ -39,12 +39,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 90,
+   "value": 91,
    "status": "reported",
    "sources": [
     {
-     "name": "wlos.com",
-     "url": "https://wlos.com/news/local/strikes-protest-cuba-us-asheville-peace-jamie-ager-community-north-carolina-westernlibre-viva-holiday-season"
+     "name": "irishnews.com",
+     "url": "https://www.irishnews.com/news/northern-ireland/bloody-sunday-victims-son-calls-on-irish-america-to-stand-up-to-trump-over-cuba-at-derry-rally-SK7YK5VFJ5CELDIXJTZLMDSG4A/"
     },
     {
      "name": "GDELT",
@@ -61,7 +61,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 31,
+   "value": 29,
    "status": "reported",
    "sources": [
     {
@@ -105,12 +105,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 23,
+   "value": 21,
    "status": "reported",
    "sources": [
     {
-     "name": "krcgtv.com",
-     "url": "https://krcgtv.com/news/nation-world/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000"
+     "name": "illawarramercury.com.au",
+     "url": "https://www.illawarramercury.com.au/story/9415109/israels-legal-chief-decries-attacks-on-arabs/"
     },
     {
      "name": "GDELT",
@@ -127,34 +127,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 18,
+   "value": 13,
    "status": "reported",
    "sources": [
     {
      "name": "theage.com.au",
      "url": "https://www.theage.com.au/world/europe/putin-admits-russian-missile-crossed-into-finland-says-it-was-unintentional-20261229-p61p5c.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-tension-CUBUSA-20261229",
-   "kind": "tension",
-   "level": 1,
-   "day": "2026-12-29",
-   "iso": "CUB",
-   "other": "USA",
-   "lat": null,
-   "lon": null,
-   "value": 16,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "riotimesonline.com",
-     "url": "https://www.riotimesonline.com/us-sanctions-cuban-firms-london-bank-havin-2026-12-18/"
     },
     {
      "name": "GDELT",
@@ -171,7 +149,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 12,
+   "value": 13,
    "status": "reported",
    "sources": [
     {
@@ -193,12 +171,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 12,
+   "value": 11,
    "status": "reported",
    "sources": [
     {
-     "name": "independent.com",
-     "url": "https://www.independent.com/posts/carbajal-and-schiff-denounce-attack-on-cuba"
+     "name": "defensenews.com",
+     "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/"
     },
     {
      "name": "GDELT",
@@ -207,20 +185,20 @@
    ]
   },
   {
-   "id": "gdelt-protest-GBR-20261229",
-   "kind": "protest",
+   "id": "gdelt-tension-CUBUSA-20261229",
+   "kind": "tension",
    "level": 1,
    "day": "2026-12-29",
-   "iso": "GBR",
-   "other": "",
+   "iso": "CUB",
+   "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 12,
+   "value": 10,
    "status": "reported",
    "sources": [
     {
-     "name": "lynnnews.co.uk",
-     "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
+     "name": "riotimesonline.com",
+     "url": "https://www.riotimesonline.com/us-sanctions-cuban-firms-london-bank-havin-2026-12-18/"
     },
     {
      "name": "GDELT",
@@ -251,11 +229,33 @@
    ]
   },
   {
-   "id": "gdelt-conflict-MEX-20261229",
+   "id": "gdelt-conflict-YEM-20261229",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-29",
-   "iso": "MEX",
+   "iso": "YEM",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/29/784336/saudi-airstrike-on-yemeni-market-kills-at-least-15-injures-dozens"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-SAU-20261229",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-29",
+   "iso": "SAU",
    "other": "",
    "lat": null,
    "lon": null,
@@ -263,8 +263,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "indiatimes.com",
-     "url": "https://www.indiatimes.com/trending/did-unicornio-negro-and-wife-die-after-exposing-alleged-scammer-fatal-attack-on-brujo-mayor-de-catemaco-tied-to-recent-ritual-on-impersonator/articleshow/137135253.html"
+     "name": "eurasiareview.com",
+     "url": "https://www.eurasiareview.com/29122026-yemeni-military-announces-death-of-senior-commander-during-anti-houthi-operation/"
     },
     {
      "name": "GDELT",
@@ -295,20 +295,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-YEM-20261229",
+   "id": "gdelt-conflict-MEX-20261229",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-29",
-   "iso": "YEM",
+   "iso": "MEX",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 6,
    "status": "reported",
    "sources": [
     {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/yemeni-army-says-it-captured-strategic-heights-from-houthis-in-lahj-province/4174038"
+     "name": "indiatimes.com",
+     "url": "https://www.indiatimes.com/trending/did-unicornio-negro-and-wife-die-after-exposing-alleged-scammer-fatal-attack-on-brujo-mayor-de-catemaco-tied-to-recent-ritual-on-impersonator/articleshow/137135253.html"
     },
     {
      "name": "GDELT",
@@ -317,20 +317,20 @@
    ]
   },
   {
-   "id": "gdelt-agreement-BGDTUR-20261229",
-   "kind": "agreement",
+   "id": "gdelt-tension-RUSUKR-20261229",
+   "kind": "tension",
    "level": 1,
    "day": "2026-12-29",
-   "iso": "BGD",
-   "other": "TUR",
+   "iso": "RUS",
+   "other": "UKR",
    "lat": null,
    "lon": null,
    "value": 4,
    "status": "reported",
    "sources": [
     {
-     "name": "thedailystar.net",
-     "url": "https://www.thedailystar.net/news/bangladesh/armed-forces/news/bangladesh-eyes-turkish-attack-helicopters-air-force-prepares-sign-defence-deal-4372056"
+     "name": "georgiatoday.ge",
+     "url": "https://georgiatoday.ge/zelensky-warns-russia-is-preparing-new-large-scale-missile-attack-on-ukraine/"
     },
     {
      "name": "GDELT",
@@ -659,12 +659,12 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 90,
+    "value": 91,
     "status": "reported",
     "sources": [
      {
-      "name": "wlos.com",
-      "url": "https://wlos.com/news/local/strikes-protest-cuba-us-asheville-peace-jamie-ager-community-north-carolina-westernlibre-viva-holiday-season"
+      "name": "irishnews.com",
+      "url": "https://www.irishnews.com/news/northern-ireland/bloody-sunday-victims-son-calls-on-irish-america-to-stand-up-to-trump-over-cuba-at-derry-rally-SK7YK5VFJ5CELDIXJTZLMDSG4A/"
      },
      {
       "name": "GDELT",
