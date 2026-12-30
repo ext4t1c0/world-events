@@ -232,6 +232,33 @@ def load(name):
     return get("https://ucdp.uu.se/downloads/candidateged/" + name, 80_000_000).decode("utf-8", "replace")
 
 
+# Names shown in the game for the sides that UCDP writes with initials. Any other keeps the name UCDP gives it.
+SIDES = {
+    "Forces of the Presidential Leadership Council": "Ansar Allah",  # UCDP calls "Government of Yemen" whoever holds the capital; the game follows the government recognised by the UN
+    "TTP": "Tehrik-i-Taliban Pakistan", "BRAS": "Baloch Raji Aajoi Sangar", "IMP": "Ittihad-ul-Mujahideen Pakistan", "IS": "@pc_is", "SFA": "Sudan Founding Alliance (RSF)",
+    "EPFAS": "Ethiopian Peoples' Forces Alliance for Survival", "OLA": "Oromo Liberation Army", "TPLF": "Tigray People's Liberation Front",
+    "SCEF": "Steering Council for the Emergence of a Federal Democratic Union", "ULA": "United League of Arakan", "PIJ": "Palestinian Islamic Jihad",
+    "FRN": "Front for the Refoundation of the Nation", "AFC": "Alliance Fleuve Congo", "CRP": "Convention pour la Révolution Populaire",
+    "JNIM": "Jama'at Nusrat al-Islam wal-Muslimin", "FLA": "Front de libération de l'Azawad", "AFF": "Afghanistan Freedom Front", "NRF": "National Resistance Front",
+}
+# First day of each war between two states, start_date2 of the UCDP/PRIO Armed Conflict Dataset 26.1. Not used for groups: there it is the day an episode or an alliance began.
+STARTED = {("RUS", "UKR"): "2022-02-24"}
+# Agreements to stop fighting that were signed before the game and still stand on paper, by hand: day, the group it was signed with, page that says so.
+PACTS = {"ISR": ["2025-10-09", "Hamas", "https://www.un.org/unispal/document/report-gaza-strip-rapid-damage-20apr26/"]}
+
+
+def states(side, lost):
+    """The countries whose governments are on a side, or None when it is a group."""
+    if not side.startswith("Government of "):
+        return None
+    out = []
+    for name in side.split(", Government of "):
+        iso = iso_of(name)
+        if iso: out.append(iso)
+        else: lost.add(name)
+    return out
+
+
 def wars():
     page = get("https://ucdp.uu.se/downloads/index.html").decode("utf-8", "replace")
     # Single months are called v26_0_11; January to September of 2026 together is v26_01_26_09.
@@ -241,23 +268,37 @@ def wars():
         raise RuntimeError("UCDP files not found")
     last = max(f[1] for f in files)
     month = lambda n: "20%02d-%02d" % ((n - 1) // 12, (n - 1) % 12 + 1)
-    dead, lost = defaultdict(int), set()
+    dead, foes, lost = defaultdict(int), defaultdict(lambda: defaultdict(int)), set()
     for n in range(last - 2, last + 1):
         use = min((f for f in files if f[0] <= n <= f[1]), key=lambda f: f[1] - f[0])[2]
         for r in csv.DictReader(io.StringIO(load(use))):
-            if r["type_of_violence"] != "1" or r["date_end"][:7] != month(n):  # 1: at least one side is a government
+            # 1: at least one side is a government. XXX: UCDP does not yet know who fought, or whether it belongs here.
+            if r["type_of_violence"] != "1" or r["date_end"][:7] != month(n) or "XXX" in r["side_a"] + r["side_b"]:
                 continue
-            iso = iso_of(r["country"])
-            if not iso:
-                lost.add(r["country"]); continue
-            sides = [iso_of(s) for s in (r["side_a"], r["side_b"]) if s.startswith("Government of ")]
-            other = next((s for s in sides if s and s != iso), "") if len(sides) == 2 else ""
-            if other and (other, iso) in dead:
-                iso, other = other, iso
-            dead[iso, other] += int(float(r["best"] or 0))
+            n_dead = int(float(r["best"] or 0))
+            a, b = states(r["side_a"], lost), states(r["side_b"], lost)
+            # A war belongs to whoever fights it, not to the country where the shots fell.
+            for x in a:
+                if b is None:
+                    dead[x, ""] += n_dead
+                    foes[x][r["side_b"]] += n_dead
+                for y in b or []:
+                    dead[(y, x) if (y, x) in dead else (x, y)] += n_dead
     if lost:
         print("UCDP countries without a code: %s" % ", ".join(sorted(lost)), file=sys.stderr)
-    out = [{"iso": i, "other": o, "deaths": n, "level": 3 if n >= 1000 else 2, "from": month(last - 2), "to": month(last)} for (i, o), n in dead.items() if n >= MIN_DEATHS]
+    out = []
+    for (i, o), n in dead.items():
+        if n < MIN_DEATHS:
+            continue
+        w = {"iso": i, "other": o, "deaths": n, "level": 3 if n >= 1000 else 2, "from": month(last - 2), "to": month(last), "sides": []}
+        if not o:
+            named = sorted(foes[i].items(), key=lambda f: -f[1])
+            w["sides"] = [SIDES.get(f, f) for f, d in named if d * 10 >= n][:3]
+            if i in PACTS:
+                w["pact"] = PACTS[i]
+        elif (i, o) in STARTED or (o, i) in STARTED:
+            w["start"] = STARTED.get((i, o)) or STARTED[o, i]
+        out.append(w)
     return sorted(out, key=lambda w: -w["deaths"])
 
 
