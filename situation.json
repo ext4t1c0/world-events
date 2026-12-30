@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-30T12:03Z",
+ "updated": "2026-12-30T22:15Z",
  "sources": {
-  "Wikidata": "2026-12-30T12:03Z",
-  "Eurostat, OECD": "2026-12-30T12:03Z",
-  "UCDP": "2026-12-30T12:03Z"
+  "Wikidata": "2026-12-30T22:15Z",
+  "Eurostat, OECD": "2026-12-30T22:15Z",
+  "UCDP": "2026-12-30T22:15Z"
  },
  "countries": {
   "PRT": {
@@ -1337,58 +1337,97 @@
   {
    "iso": "RUS",
    "other": "UKR",
-   "deaths": 17216,
+   "deaths": 17219,
    "level": 3,
    "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [],
+   "start": "2022-02-24"
   },
   {
    "iso": "YEM",
    "other": "",
-   "deaths": 6257,
+   "deaths": 6378,
    "level": 3,
    "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Ansar Allah"
+   ]
   },
   {
    "iso": "PAK",
    "other": "",
-   "deaths": 1789,
+   "deaths": 1813,
    "level": 3,
    "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Tehrik-i-Taliban Pakistan",
+    "Baloch Raji Aajoi Sangar"
+   ]
   },
   {
    "iso": "ETH",
    "other": "",
-   "deaths": 1239,
+   "deaths": 1225,
    "level": 3,
    "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Ethiopian Peoples' Forces Alliance for Survival"
+   ]
   },
   {
    "iso": "SDN",
    "other": "",
-   "deaths": 1137,
+   "deaths": 1142,
    "level": 3,
    "from": "2026-09",
-   "to": "2026-11"
-  },
-  {
-   "iso": "NGA",
-   "other": "",
-   "deaths": 1012,
-   "level": 3,
-   "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Sudan Founding Alliance (RSF)"
+   ]
   },
   {
    "iso": "SOM",
    "other": "",
-   "deaths": 713,
+   "deaths": 707,
    "level": 2,
    "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Al-Shabaab",
+    "Forces of Laftagareen"
+   ]
+  },
+  {
+   "iso": "NGA",
+   "other": "",
+   "deaths": 591,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11",
+   "sides": [
+    "@pc_is"
+   ]
+  },
+  {
+   "iso": "ISR",
+   "other": "",
+   "deaths": 483,
+   "level": 2,
+   "from": "2026-09",
+   "to": "2026-11",
+   "sides": [
+    "Hamas",
+    "Hezbollah"
+   ],
+   "pact": [
+    "2025-10-09",
+    "Hamas",
+    "https://www.un.org/unispal/document/report-gaza-strip-rapid-damage-20apr26/"
+   ]
   },
   {
    "iso": "MMR",
@@ -1396,23 +1435,24 @@
    "deaths": 467,
    "level": 2,
    "from": "2026-09",
-   "to": "2026-11"
-  },
-  {
-   "iso": "ISR",
-   "other": "",
-   "deaths": 433,
-   "level": 2,
-   "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Steering Council for the Emergence of a Federal Democratic Union",
+    "United League of Arakan"
+   ]
   },
   {
    "iso": "COD",
    "other": "",
-   "deaths": 366,
+   "deaths": 362,
    "level": 2,
    "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Front for the Refoundation of the Nation",
+    "Alliance Fleuve Congo",
+    "Convention pour la Révolution Populaire"
+   ]
   },
   {
    "iso": "MLI",
@@ -1420,7 +1460,11 @@
    "deaths": 357,
    "level": 2,
    "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Jama'at Nusrat al-Islam wal-Muslimin",
+    "Front de libération de l'Azawad"
+   ]
   },
   {
    "iso": "HTI",
@@ -1428,7 +1472,10 @@
    "deaths": 205,
    "level": 2,
    "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Viv Ansanm"
+   ]
   },
   {
    "iso": "BFA",
@@ -1436,47 +1483,21 @@
    "deaths": 178,
    "level": 2,
    "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Jama'at Nusrat al-Islam wal-Muslimin"
+   ]
   },
   {
    "iso": "AFG",
    "other": "",
-   "deaths": 133,
+   "deaths": 82,
    "level": 2,
    "from": "2026-09",
-   "to": "2026-11"
-  },
-  {
-   "iso": "SAU",
-   "other": "",
-   "deaths": 121,
-   "level": 2,
-   "from": "2026-09",
-   "to": "2026-11"
-  },
-  {
-   "iso": "NER",
-   "other": "",
-   "deaths": 106,
-   "level": 2,
-   "from": "2026-09",
-   "to": "2026-11"
-  },
-  {
-   "iso": "SYR",
-   "other": "",
-   "deaths": 94,
-   "level": 2,
-   "from": "2026-09",
-   "to": "2026-11"
-  },
-  {
-   "iso": "IRN",
-   "other": "",
-   "deaths": 84,
-   "level": 2,
-   "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "Afghanistan Freedom Front"
+   ]
   },
   {
    "iso": "MOZ",
@@ -1484,7 +1505,10 @@
    "deaths": 78,
    "level": 2,
    "from": "2026-09",
-   "to": "2026-11"
+   "to": "2026-11",
+   "sides": [
+    "@pc_is"
+   ]
   }
  ],
  "watch": {}
