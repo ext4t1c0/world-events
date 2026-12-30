@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-30T03:42Z",
+ "updated": "2026-12-30T11:45Z",
  "sources": {
-  "USGS": "2026-12-30T03:42Z",
-  "GDACS": "2026-12-30T03:42Z",
-  "WHO": "2026-12-30T03:42Z",
-  "GDELT": "2026-12-30T03:42Z"
+  "USGS": "2026-12-30T11:45Z",
+  "GDACS": "2026-12-30T11:45Z",
+  "WHO": "2026-12-30T11:45Z",
+  "GDELT": "2026-12-30T11:45Z"
  },
  "events": [
   {
@@ -17,7 +17,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 87,
+   "value": 73,
    "status": "reported",
    "sources": [
     {
@@ -33,13 +33,13 @@
   {
    "id": "gdelt-protest-CUB-20261230",
    "kind": "protest",
-   "level": 3,
+   "level": 2,
    "day": "2026-12-30",
    "iso": "CUB",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 83,
+   "value": 45,
    "status": "reported",
    "sources": [
     {
@@ -65,30 +65,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "irishtimes.com",
-     "url": "https://www.irishtimes.com/world/europe/2026/12/29/finland-strengthens-defences-after-drone-incursions/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-IRN-20261230",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-30",
-   "iso": "IRN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 21,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "presstv.co.uk",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/29/784364/iranian-border-guards-discover-advanced-us-drone-on-qeshm-island-coast"
+     "name": "rightspeak.net",
+     "url": "http://www.rightspeak.net/2026/12/104-combat-clashes-12-kostiantynivka-9.html"
     },
     {
      "name": "GDELT",
@@ -99,18 +77,40 @@
   {
    "id": "gdelt-conflict-UKR-20261230",
    "kind": "conflict",
-   "level": 1,
+   "level": 2,
    "day": "2026-12-30",
    "iso": "UKR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 16,
+   "value": 25,
    "status": "reported",
    "sources": [
     {
      "name": "bignewsnetwork.com",
      "url": "http://www.bignewsnetwork.com/news/279532082/1-killed-3-injured-in-ukrainian-drone-attack-in-russia-belgorod-region"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-IRN-20261230",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 19,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/29/784364/iranian-border-guards-discover-advanced-us-drone-on-qeshm-island-coast"
     },
     {
      "name": "GDELT",
@@ -149,34 +149,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 10,
+   "value": 12,
    "status": "reported",
    "sources": [
     {
-     "name": "eurasiareview.com",
-     "url": "https://www.eurasiareview.com/29122026-yemeni-military-announces-death-of-senior-commander-during-anti-houthi-operation/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-tension-CUBUSA-20261230",
-   "kind": "tension",
-   "level": 1,
-   "day": "2026-12-30",
-   "iso": "CUB",
-   "other": "USA",
-   "lat": null,
-   "lon": null,
-   "value": 10,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "riotimesonline.com",
-     "url": "https://www.riotimesonline.com/us-sanctions-cuban-firms-london-bank-havin-2026-12-18/"
+     "name": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/yemeni-army-claims-at-least-160-houthis-killed-over-370-injured-in-taiz/4175037"
     },
     {
      "name": "GDELT",
@@ -193,7 +171,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 10,
+   "value": 11,
    "status": "reported",
    "sources": [
     {
@@ -207,20 +185,42 @@
    ]
   },
   {
-   "id": "gdelt-conflict-FIN-20261230",
-   "kind": "conflict",
+   "id": "gdelt-protest-IND-20261230",
+   "kind": "protest",
    "level": 1,
    "day": "2026-12-30",
-   "iso": "FIN",
+   "iso": "IND",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 10,
+   "value": 9,
    "status": "reported",
    "sources": [
     {
-     "name": "independent.co.uk",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-threatened-europe-finland-missile-ukraine-war-ceasefire-b3109662.html"
+     "name": "thehindu.com",
+     "url": "https://www.thehindu.com/news/national/karnataka/hassan-cpm-workers-stage-protest-condemning-us-attack-on-cuba/article71868464.ece"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-GBR-20261230",
+   "kind": "protest",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "GBR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "london-now.co.uk",
+     "url": "https://www.london-now.co.uk/news/26850811.london-protesters-gather-outside-us-embassy-cuba-strikes/"
     },
     {
      "name": "GDELT",
@@ -237,12 +237,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 8,
    "status": "reported",
    "sources": [
     {
-     "name": "arabnews.com",
-     "url": "https://www.arabnews.com/world/explosions-heard-near-ethiopian-military-camp-close-to-sudanese-border-witnesses-say-3018164"
+     "name": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/30/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support/"
     },
     {
      "name": "GDELT",
@@ -251,20 +251,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-VEN-20261230",
+   "id": "gdelt-conflict-FIN-20261230",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-30",
-   "iso": "VEN",
+   "iso": "FIN",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 6,
    "status": "reported",
    "sources": [
     {
-     "name": "defensenews.com",
-     "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/"
+     "name": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-threatened-europe-finland-missile-ukraine-war-ceasefire-b3109662.html"
     },
     {
      "name": "GDELT",
@@ -281,34 +281,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 6,
    "status": "reported",
    "sources": [
     {
      "name": "independent.co.uk",
      "url": "https://www.independent.co.uk/news/world/africa/mozambique-niassa-church-attack-gunmen-b3109569.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-protest-IRN-20261230",
-   "kind": "protest",
-   "level": 1,
-   "day": "2026-12-30",
-   "iso": "IRN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "article.wn.com",
-     "url": "https://article.wn.com/view/2026/12/29/Antiwar_protests_sweep_US_cities_over_attack_on_Cuba/"
     },
     {
      "name": "GDELT",
@@ -331,6 +309,28 @@
     {
      "name": "georgiatoday.ge",
      "url": "https://georgiatoday.ge/zelensky-warns-russia-is-preparing-new-large-scale-missile-attack-on-ukraine/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-tension-CUBUSA-20261230",
+   "kind": "tension",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "CUB",
+   "other": "USA",
+   "lat": null,
+   "lon": null,
+   "value": 5,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "jewishworldreview.com",
+     "url": "https://jewishworldreview.com/1226/trump-cuba-warning.php"
     },
     {
      "name": "GDELT",
@@ -1153,10 +1153,10 @@
     ]
    },
    {
-    "id": "gdelt-protest-IND-20261229",
+    "id": "gdelt-protest-IND-20261230",
     "kind": "protest",
     "level": 1,
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "iso": "IND",
     "other": "",
     "lat": null,
@@ -1165,8 +1165,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "freepressjournal.in",
-      "url": "https://www.freepressjournal.in/mumbai/bjp-burns-sanjay-rauts-effigies-in-protest-against-his-gaddar-remark-on-chhatrapati-sambhaji-maharaj"
+      "name": "thehindu.com",
+      "url": "https://www.thehindu.com/news/national/karnataka/hassan-cpm-workers-stage-protest-condemning-us-attack-on-cuba/article71868464.ece"
      },
      {
       "name": "GDELT",
