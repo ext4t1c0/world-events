@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-30T11:45Z",
+ "updated": "2026-12-30T19:24Z",
  "sources": {
-  "USGS": "2026-12-30T11:45Z",
-  "GDACS": "2026-12-30T11:45Z",
-  "WHO": "2026-12-30T11:45Z",
-  "GDELT": "2026-12-30T11:45Z"
+  "USGS": "2026-12-30T19:24Z",
+  "GDACS": "2026-12-30T19:24Z",
+  "WHO": "2026-12-30T19:24Z",
+  "GDELT": "2026-12-30T19:24Z"
  },
  "events": [
   {
@@ -17,12 +17,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 73,
+   "value": 65,
    "status": "reported",
    "sources": [
     {
-     "name": "southcarolinapublicradio.org",
-     "url": "https://www.southcarolinapublicradio.org/news/2026-12-29/u-s-defends-cuba-strikes-during-u-n-security-council-emergency-meeting"
+     "name": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/30/air-europa-halts-madridhavana-flights-until-4-january-after-us-airstrikes-on-cuba"
     },
     {
      "name": "GDELT",
@@ -39,7 +39,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 45,
+   "value": 44,
    "status": "reported",
    "sources": [
     {
@@ -61,12 +61,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 27,
+   "value": 31,
    "status": "reported",
    "sources": [
     {
-     "name": "rightspeak.net",
-     "url": "http://www.rightspeak.net/2026/12/104-combat-clashes-12-kostiantynivka-9.html"
+     "name": "cphpost.dk",
+     "url": "https://cphpost.dk/2026-12-30/global/russian-and-ukrainian-attacks-leave-four-dead-ahead-of-new-years-ceasefire/"
     },
     {
      "name": "GDELT",
@@ -83,12 +83,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 25,
+   "value": 31,
    "status": "reported",
    "sources": [
     {
-     "name": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279532082/1-killed-3-injured-in-ukrainian-drone-attack-in-russia-belgorod-region"
+     "name": "news.az",
+     "url": "https://news.az/news/ukraine-war-latest-casualties-reported-as-russia-strikes-kyiv-ahead-of-new-year-ceasefire"
     },
     {
      "name": "GDELT",
@@ -99,18 +99,18 @@
   {
    "id": "gdelt-conflict-IRN-20261230",
    "kind": "conflict",
-   "level": 1,
+   "level": 2,
    "day": "2026-12-30",
    "iso": "IRN",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 19,
+   "value": 20,
    "status": "reported",
    "sources": [
     {
-     "name": "presstv.co.uk",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/29/784364/iranian-border-guards-discover-advanced-us-drone-on-qeshm-island-coast"
+     "name": "ibtimes.co.uk",
+     "url": "https://www.ibtimes.co.uk/trump-briefings-downplayed-iran-war-intelligence-1841955"
     },
     {
      "name": "GDELT",
@@ -127,12 +127,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 16,
+   "value": 19,
    "status": "reported",
    "sources": [
     {
-     "name": "illawarramercury.com.au",
-     "url": "https://www.illawarramercury.com.au/story/9415109/israels-legal-chief-decries-attacks-on-arabs/"
+     "name": "ijpr.org",
+     "url": "https://www.ijpr.org/npr-news/2026-12-28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000"
     },
     {
      "name": "GDELT",
@@ -149,12 +149,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 12,
+   "value": 17,
    "status": "reported",
    "sources": [
     {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/yemeni-army-claims-at-least-160-houthis-killed-over-370-injured-in-taiz/4175037"
+     "name": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/30/784451/dozen-civilians-killed-as-new-saudi-strikes-target-various-areas-across-yemen"
     },
     {
      "name": "GDELT",
@@ -171,12 +171,78 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 11,
+   "value": 13,
    "status": "reported",
    "sources": [
     {
      "name": "aa.com.tr",
      "url": "https://aa.com.tr/en/middle-east/houthi-attacks-kill-2-civilians-injure-7-in-southwestern-yemen/4175146"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-GBR-20261230",
+   "kind": "protest",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "GBR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 11,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/uk/home-news/us-cuba-strikes-protests-glasgow-edinburgh-b3109838.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-SDN-20261230",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "SDN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 10,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/30/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-PAK-20261230",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "PAK",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 9,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "tribune.com.pk",
+     "url": "https://tribune.com.pk/story/2648138/five-policemen-martyred-in-attack-on-police-vehicle-in-dera-ismail-khan"
     },
     {
      "name": "GDELT",
@@ -197,8 +263,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "thehindu.com",
-     "url": "https://www.thehindu.com/news/national/karnataka/hassan-cpm-workers-stage-protest-condemning-us-attack-on-cuba/article71868464.ece"
+     "name": "avenuemail.in",
+     "url": "https://avenuemail.in/mp-tribal-hostel-girls-protest-poor-food-warden-misconduct/"
     },
     {
      "name": "GDELT",
@@ -207,20 +273,20 @@
    ]
   },
   {
-   "id": "gdelt-protest-GBR-20261230",
-   "kind": "protest",
+   "id": "gdelt-tension-CUBUSA-20261230",
+   "kind": "tension",
    "level": 1,
    "day": "2026-12-30",
-   "iso": "GBR",
-   "other": "",
+   "iso": "CUB",
+   "other": "USA",
    "lat": null,
    "lon": null,
    "value": 8,
    "status": "reported",
    "sources": [
     {
-     "name": "london-now.co.uk",
-     "url": "https://www.london-now.co.uk/news/26850811.london-protesters-gather-outside-us-embassy-cuba-strikes/"
+     "name": "townhall.com",
+     "url": "https://townhall.com/news/jeff-charles/2026/12/30/cuba-just-made-a-huge-threat-against-the-united-states-n2688937"
     },
     {
      "name": "GDELT",
@@ -229,20 +295,64 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SDN-20261230",
+   "id": "gdelt-conflict-SYR-20261230",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-30",
-   "iso": "SDN",
+   "iso": "SYR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 8,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
-     "name": "ghanamma.com",
-     "url": "https://www.ghanamma.com/2026/12/30/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support/"
+     "name": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/israeli-forces-advance-into-syria-s-quneitra-with-15-military-vehicles/4175531"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-LBN-20261230",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "LBN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "i24news.tv",
+     "url": "https://www.i24news.tv/en/news/middle-east/artc-beirut-blasts-linked-to-hezbollah-drone-facility-as-lebanese-army-investigates"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-ETH-20261230",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "ETH",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "winnipegfreepress.com",
+     "url": "https://www.winnipegfreepress.com/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting"
     },
     {
      "name": "GDELT",
@@ -273,28 +383,6 @@
    ]
   },
   {
-   "id": "gdelt-conflict-MOZ-20261230",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-30",
-   "iso": "MOZ",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "independent.co.uk",
-     "url": "https://www.independent.co.uk/news/world/africa/mozambique-niassa-church-attack-gunmen-b3109569.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
    "id": "gdelt-tension-RUSUKR-20261230",
    "kind": "tension",
    "level": 1,
@@ -303,12 +391,12 @@
    "other": "UKR",
    "lat": null,
    "lon": null,
-   "value": 6,
+   "value": 4,
    "status": "reported",
    "sources": [
     {
-     "name": "georgiatoday.ge",
-     "url": "https://georgiatoday.ge/zelensky-warns-russia-is-preparing-new-large-scale-missile-attack-on-ukraine/"
+     "name": "justiceinfo.net",
+     "url": "https://www.justiceinfo.net/en/170737-zelensky-warns-russia-planning-massive-pre-ceasefire-attack.html"
     },
     {
      "name": "GDELT",
@@ -317,20 +405,20 @@
    ]
   },
   {
-   "id": "gdelt-tension-CUBUSA-20261230",
-   "kind": "tension",
+   "id": "gdelt-agreement-PAKSAU-20261230",
+   "kind": "agreement",
    "level": 1,
    "day": "2026-12-30",
-   "iso": "CUB",
-   "other": "USA",
+   "iso": "PAK",
+   "other": "SAU",
    "lat": null,
    "lon": null,
-   "value": 5,
+   "value": 4,
    "status": "reported",
    "sources": [
     {
-     "name": "jewishworldreview.com",
-     "url": "https://jewishworldreview.com/1226/trump-cuba-warning.php"
+     "name": "moneycontrol.com",
+     "url": "https://www.moneycontrol.com/world/saudi-arabia-approves-pakistan-gcc-fta-what-shehbaz-sharif-hopes-to-gain-from-the-gulf-trade-deal-article-14113794.html"
     },
     {
      "name": "GDELT",
@@ -1165,8 +1253,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "thehindu.com",
-      "url": "https://www.thehindu.com/news/national/karnataka/hassan-cpm-workers-stage-protest-condemning-us-attack-on-cuba/article71868464.ece"
+      "name": "avenuemail.in",
+      "url": "https://avenuemail.in/mp-tribal-hostel-girls-protest-poor-food-warden-misconduct/"
      },
      {
       "name": "GDELT",
@@ -1409,6 +1497,28 @@
      {
       "name": "thedailystar.net",
       "url": "https://www.thedailystar.net/news/bangladesh/armed-forces/news/bangladesh-eyes-turkish-attack-helicopters-air-force-prepares-sign-defence-deal-4372056"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-agreement-PAKSAU-20261230",
+    "kind": "agreement",
+    "level": 1,
+    "day": "2026-12-30",
+    "iso": "PAK",
+    "other": "SAU",
+    "lat": null,
+    "lon": null,
+    "value": 4,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/world/saudi-arabia-approves-pakistan-gcc-fta-what-shehbaz-sharif-hopes-to-gain-from-the-gulf-trade-deal-article-14113794.html"
      },
      {
       "name": "GDELT",
