@@ -1,28 +1,28 @@
 {
  "version": 1,
- "updated": "2026-12-29T23:27Z",
+ "updated": "2026-12-30T03:42Z",
  "sources": {
-  "USGS": "2026-12-29T23:27Z",
-  "GDACS": "2026-12-29T23:27Z",
-  "WHO": "2026-12-29T23:27Z",
-  "GDELT": "2026-12-29T23:27Z"
+  "USGS": "2026-12-30T03:42Z",
+  "GDACS": "2026-12-30T03:42Z",
+  "WHO": "2026-12-30T03:42Z",
+  "GDELT": "2026-12-30T03:42Z"
  },
  "events": [
   {
-   "id": "gdelt-conflict-CUB-20261229",
+   "id": "gdelt-conflict-CUB-20261230",
    "kind": "conflict",
    "level": 3,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "iso": "CUB",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 115,
+   "value": 87,
    "status": "reported",
    "sources": [
     {
-     "name": "theepochtimes.com",
-     "url": "https://www.theepochtimes.com/world/us-military-strikes-on-cuba-what-to-know-6142120"
+     "name": "southcarolinapublicradio.org",
+     "url": "https://www.southcarolinapublicradio.org/news/2026-12-29/u-s-defends-cuba-strikes-during-u-n-security-council-emergency-meeting"
     },
     {
      "name": "GDELT",
@@ -31,15 +31,15 @@
    ]
   },
   {
-   "id": "gdelt-protest-CUB-20261229",
+   "id": "gdelt-protest-CUB-20261230",
    "kind": "protest",
    "level": 3,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "iso": "CUB",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 91,
+   "value": 83,
    "status": "reported",
    "sources": [
     {
@@ -53,15 +53,15 @@
    ]
   },
   {
-   "id": "gdelt-conflict-RUS-20261229",
+   "id": "gdelt-conflict-RUS-20261230",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "iso": "RUS",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 29,
+   "value": 27,
    "status": "reported",
    "sources": [
     {
@@ -75,15 +75,15 @@
    ]
   },
   {
-   "id": "gdelt-conflict-IRN-20261229",
+   "id": "gdelt-conflict-IRN-20261230",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "iso": "IRN",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 28,
+   "value": 21,
    "status": "reported",
    "sources": [
     {
@@ -97,59 +97,15 @@
    ]
   },
   {
-   "id": "gdelt-conflict-ISR-20261229",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-29",
-   "iso": "ISR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 21,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "illawarramercury.com.au",
-     "url": "https://www.illawarramercury.com.au/story/9415109/israels-legal-chief-decries-attacks-on-arabs/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-FIN-20261229",
+   "id": "gdelt-conflict-UKR-20261230",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-29",
-   "iso": "FIN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 13,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "theage.com.au",
-     "url": "https://www.theage.com.au/world/europe/putin-admits-russian-missile-crossed-into-finland-says-it-was-unintentional-20261229-p61p5c.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-UKR-20261229",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "iso": "UKR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 13,
+   "value": 16,
    "status": "reported",
    "sources": [
     {
@@ -163,20 +119,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-VEN-20261229",
+   "id": "gdelt-conflict-ISR-20261230",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-29",
-   "iso": "VEN",
+   "day": "2026-12-30",
+   "iso": "ISR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 11,
+   "value": 16,
    "status": "reported",
    "sources": [
     {
-     "name": "defensenews.com",
-     "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/"
+     "name": "illawarramercury.com.au",
+     "url": "https://www.illawarramercury.com.au/story/9415109/israels-legal-chief-decries-attacks-on-arabs/"
     },
     {
      "name": "GDELT",
@@ -185,10 +141,32 @@
    ]
   },
   {
-   "id": "gdelt-tension-CUBUSA-20261229",
+   "id": "gdelt-conflict-SAU-20261230",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "SAU",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 10,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "eurasiareview.com",
+     "url": "https://www.eurasiareview.com/29122026-yemeni-military-announces-death-of-senior-commander-during-anti-houthi-operation/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-tension-CUBUSA-20261230",
    "kind": "tension",
    "level": 1,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "iso": "CUB",
    "other": "USA",
    "lat": null,
@@ -207,42 +185,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-MOZ-20261229",
+   "id": "gdelt-conflict-YEM-20261230",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-29",
-   "iso": "MOZ",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 9,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "diplomat.so",
-     "url": "https://diplomat.so/articles/1713/Deadly-Attacks-Kill-42-in-Northern-Mozambique"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-YEM-20261229",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "iso": "YEM",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 8,
+   "value": 10,
    "status": "reported",
    "sources": [
     {
-     "name": "presstv.co.uk",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/29/784336/saudi-airstrike-on-yemeni-market-kills-at-least-15-injures-dozens"
+     "name": "aa.com.tr",
+     "url": "https://aa.com.tr/en/middle-east/houthi-attacks-kill-2-civilians-injure-7-in-southwestern-yemen/4175146"
     },
     {
      "name": "GDELT",
@@ -251,20 +207,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SAU-20261229",
+   "id": "gdelt-conflict-FIN-20261230",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-29",
-   "iso": "SAU",
+   "day": "2026-12-30",
+   "iso": "FIN",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 10,
    "status": "reported",
    "sources": [
     {
-     "name": "eurasiareview.com",
-     "url": "https://www.eurasiareview.com/29122026-yemeni-military-announces-death-of-senior-commander-during-anti-houthi-operation/"
+     "name": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-threatened-europe-finland-missile-ukraine-war-ceasefire-b3109662.html"
     },
     {
      "name": "GDELT",
@@ -273,10 +229,10 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SDN-20261229",
+   "id": "gdelt-conflict-SDN-20261230",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "iso": "SDN",
    "other": "",
    "lat": null,
@@ -295,20 +251,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-MEX-20261229",
+   "id": "gdelt-conflict-VEN-20261230",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-29",
-   "iso": "MEX",
+   "day": "2026-12-30",
+   "iso": "VEN",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 6,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
-     "name": "indiatimes.com",
-     "url": "https://www.indiatimes.com/trending/did-unicornio-negro-and-wife-die-after-exposing-alleged-scammer-fatal-attack-on-brujo-mayor-de-catemaco-tied-to-recent-ritual-on-impersonator/articleshow/137135253.html"
+     "name": "defensenews.com",
+     "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/"
     },
     {
      "name": "GDELT",
@@ -317,15 +273,59 @@
    ]
   },
   {
-   "id": "gdelt-tension-RUSUKR-20261229",
+   "id": "gdelt-conflict-MOZ-20261230",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "MOZ",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 7,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/world/africa/mozambique-niassa-church-attack-gunmen-b3109569.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-IRN-20261230",
+   "kind": "protest",
+   "level": 1,
+   "day": "2026-12-30",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "article.wn.com",
+     "url": "https://article.wn.com/view/2026/12/29/Antiwar_protests_sweep_US_cities_over_attack_on_Cuba/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-tension-RUSUKR-20261230",
    "kind": "tension",
    "level": 1,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "iso": "RUS",
    "other": "UKR",
    "lat": null,
    "lon": null,
-   "value": 4,
+   "value": 6,
    "status": "reported",
    "sources": [
     {
@@ -625,7 +625,8 @@
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "events": [
    {
@@ -1342,6 +1343,28 @@
      {
       "name": "nypost.com",
       "url": "https://nypost.com/2026/12/27/world-news/china-warns-us-against-attacking-cuba-despite-balking-at-backward-struggling-island/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
+    "id": "gdelt-protest-IRN-20261230",
+    "kind": "protest",
+    "level": 1,
+    "day": "2026-12-30",
+    "iso": "IRN",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 6,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "article.wn.com",
+      "url": "https://article.wn.com/view/2026/12/29/Antiwar_protests_sweep_US_cities_over_attack_on_Cuba/"
      },
      {
       "name": "GDELT",
