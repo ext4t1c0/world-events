@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-31T00:38Z",
+ "updated": "2026-12-31T07:53Z",
  "sources": {
-  "USGS": "2026-12-31T00:38Z",
-  "GDACS": "2026-12-31T00:38Z",
-  "WHO": "2026-12-31T00:38Z",
-  "GDELT": "2026-12-31T00:38Z"
+  "USGS": "2026-12-31T07:53Z",
+  "GDACS": "2026-12-31T07:53Z",
+  "WHO": "2026-12-31T07:53Z",
+  "GDELT": "2026-12-31T07:53Z"
  },
  "events": [
   {
@@ -17,12 +17,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 55,
+   "value": 49,
    "status": "reported",
    "sources": [
     {
      "name": "euronews.com",
      "url": "https://www.euronews.com/2026/12/30/air-europa-halts-madridhavana-flights-until-4-january-after-us-airstrikes-on-cuba"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-protest-CUB-20261231",
+   "kind": "protest",
+   "level": 2,
+   "day": "2026-12-31",
+   "iso": "CUB",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 36,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "enca.com",
+     "url": "https://www.enca.com/news/hands-cuba-anc-protests-against-trump-outside-us-consulate"
     },
     {
      "name": "GDELT",
@@ -53,28 +75,6 @@
    ]
   },
   {
-   "id": "gdelt-protest-CUB-20261231",
-   "kind": "protest",
-   "level": 2,
-   "day": "2026-12-31",
-   "iso": "CUB",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 33,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "enca.com",
-     "url": "https://www.enca.com/news/hands-cuba-anc-protests-against-trump-outside-us-consulate"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
    "id": "gdelt-conflict-RUS-20261231",
    "kind": "conflict",
    "level": 2,
@@ -83,7 +83,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 33,
+   "value": 30,
    "status": "reported",
    "sources": [
     {
@@ -105,12 +105,34 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 20,
+   "value": 23,
    "status": "reported",
    "sources": [
     {
      "name": "theyeshivaworld.com",
      "url": "https://www.theyeshivaworld.com/news/israel-news/2643073/prior-warnings-hezbollah-military-chief-was-named-in-israeli-leaflets-before-his-killing.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-SDN-20261231",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-31",
+   "iso": "SDN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 18,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "pajhwok.com",
+     "url": "https://pajhwok.com/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-sudan-hotel/"
     },
     {
      "name": "GDELT",
@@ -149,7 +171,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 13,
+   "value": 15,
    "status": "reported",
    "sources": [
     {
@@ -175,8 +197,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/houthi-attacks-kill-2-civilians-injure-7-in-southwestern-yemen/4175146"
+     "name": "middle-east-online.com",
+     "url": "https://middle-east-online.com/en/houthi-health-ministry-says-saudi-airstrike-kills-12-southern-yemen"
     },
     {
      "name": "GDELT",
@@ -185,42 +207,42 @@
    ]
   },
   {
-   "id": "gdelt-tension-CUBUSA-20261231",
-   "kind": "tension",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "CUB",
-   "other": "USA",
-   "lat": null,
-   "lon": null,
-   "value": 10,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "odt.co.nz",
-     "url": "https://www.odt.co.nz/news/dunedin/dunedin-rally-to-condemn-us-airstrikes-on-cuba-hiz8b5bk"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-SDN-20261231",
+   "id": "gdelt-conflict-ETH-20261231",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-31",
-   "iso": "SDN",
+   "iso": "ETH",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 10,
+   "value": 11,
    "status": "reported",
    "sources": [
     {
-     "name": "ghanamma.com",
-     "url": "https://www.ghanamma.com/2026/12/30/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-59/"
+     "name": "winnipegfreepress.com",
+     "url": "https://www.winnipegfreepress.com/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-NGA-20261231",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-31",
+   "iso": "NGA",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 11,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "pmnewsnigeria.com",
+     "url": "https://pmnewsnigeria.com/2026/12/30/borno-troops-repel-terrorist-attacks-kill-six-recover-drone/"
     },
     {
      "name": "GDELT",
@@ -237,7 +259,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 9,
+   "value": 10,
    "status": "reported",
    "sources": [
     {
@@ -263,8 +285,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "avenuemail.in",
-     "url": "https://avenuemail.in/mp-tribal-hostel-girls-protest-poor-food-warden-misconduct/"
+     "name": "educationtimes.com",
+     "url": "https://www.educationtimes.com/news/who-are-assams-chutia-community-why-are-students-protesting-against-the-youth-congress-post/articleshow/137189403.cms"
     },
     {
      "name": "GDELT",
@@ -273,20 +295,20 @@
    ]
   },
   {
-   "id": "gdelt-conflict-PAK-20261231",
-   "kind": "conflict",
+   "id": "gdelt-tension-CUBUSA-20261231",
+   "kind": "tension",
    "level": 1,
    "day": "2026-12-31",
-   "iso": "PAK",
-   "other": "",
+   "iso": "CUB",
+   "other": "USA",
    "lat": null,
    "lon": null,
    "value": 9,
    "status": "reported",
    "sources": [
     {
-     "name": "tribune.com.pk",
-     "url": "https://tribune.com.pk/story/2648138/five-policemen-martyred-in-attack-on-police-vehicle-in-dera-ismail-khan"
+     "name": "odt.co.nz",
+     "url": "https://www.odt.co.nz/news/dunedin/dunedin-rally-to-condemn-us-airstrikes-on-cuba-hiz8b5bk"
     },
     {
      "name": "GDELT",
@@ -303,7 +325,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 8,
    "status": "reported",
    "sources": [
     {
@@ -325,78 +347,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 6,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
-     "name": "cyprus-mail.com",
-     "url": "https://cyprus-mail.com/2026/12/30/cyprus-condemns-terrorist-attack-in-mozambique"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-ETH-20261231",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "ETH",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "winnipegfreepress.com",
-     "url": "https://www.winnipegfreepress.com/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-FIN-20261231",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "FIN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "independent.co.uk",
-     "url": "https://www.independent.co.uk/news/world/europe/russia-threatened-europe-finland-missile-ukraine-war-ceasefire-b3109662.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-protest-GBR-20261231",
-   "kind": "protest",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "GBR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "independent.co.uk",
-     "url": "https://www.independent.co.uk/news/uk/home-news/us-cuba-strikes-protests-glasgow-edinburgh-b3109838.html"
+     "name": "illawarramercury.com.au",
+     "url": "https://www.illawarramercury.com.au/story/9415727/gunmen-kill-at-least-34-in-mozambique-church-attack/"
     },
     {
      "name": "GDELT",
@@ -983,10 +939,10 @@
     ]
    },
    {
-    "id": "gdelt-conflict-SDN-20261226",
+    "id": "gdelt-conflict-SDN-20261231",
     "kind": "conflict",
     "level": 1,
-    "day": "2026-12-26",
+    "day": "2026-12-31",
     "iso": "SDN",
     "other": "",
     "lat": null,
@@ -995,8 +951,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "al-monitor.com",
-      "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
+      "name": "pajhwok.com",
+      "url": "https://pajhwok.com/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-sudan-hotel/"
      },
      {
       "name": "GDELT",
@@ -1181,20 +1137,20 @@
     ]
    },
    {
-    "id": "gdelt-conflict-ETH-20261226",
+    "id": "gdelt-conflict-ETH-20261231",
     "kind": "conflict",
     "level": 1,
-    "day": "2026-12-26",
+    "day": "2026-12-31",
     "iso": "ETH",
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 10,
+    "value": 11,
     "status": "reported",
     "sources": [
      {
-      "name": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+      "name": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting"
      },
      {
       "name": "GDELT",
@@ -1215,8 +1171,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "avenuemail.in",
-      "url": "https://avenuemail.in/mp-tribal-hostel-girls-protest-poor-food-warden-misconduct/"
+      "name": "educationtimes.com",
+      "url": "https://www.educationtimes.com/news/who-are-assams-chutia-community-why-are-students-protesting-against-the-youth-congress-post/articleshow/137189403.cms"
      },
      {
       "name": "GDELT",
