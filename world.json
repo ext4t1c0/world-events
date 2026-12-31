@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-31T16:17Z",
+ "updated": "2026-12-31T22:07Z",
  "sources": {
-  "USGS": "2026-12-31T16:17Z",
-  "GDACS": "2026-12-31T16:17Z",
-  "WHO": "2026-12-31T16:17Z",
-  "GDELT": "2026-12-31T16:17Z"
+  "USGS": "2026-12-31T22:07Z",
+  "GDACS": "2026-12-31T22:07Z",
+  "WHO": "2026-12-31T22:07Z",
+  "GDELT": "2026-12-31T22:07Z"
  },
  "events": [
   {
@@ -17,19 +17,42 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 37,
+   "value": 31,
    "status": "reported",
    "sources": [
     {
-     "name": "timeslive.co.za",
-     "url": "https://www.timeslive.co.za/news/world/2026-12-30-flights-resume-to-havana-after-us-military-strikes/"
+     "name": "abc11.com",
+     "url": "https://abc11.com/post/cuban-american-veterans-north-carolina-react-havana-airstrikes/20209624/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Flights resume to Havana after US military strikes"
+   "title": "Cuban American veterans in North Carolina react to Havana airstrikes"
+  },
+  {
+   "id": "gdelt-conflict-IRN-20261231",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-31",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 27,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "wfmz.com",
+     "url": "https://www.wfmz.com/news/ap/ap-national/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_435bdc92-f1e0-54cf-a76b-51983934cc3d.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Iran's foreign minister says his country is ready for war, and other Mideast news"
   },
   {
    "id": "gdelt-protest-CUB-20261231",
@@ -40,19 +63,19 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 31,
+   "value": 24,
    "status": "reported",
    "sources": [
     {
-     "name": "enca.com",
-     "url": "https://www.enca.com/news/hands-cuba-anc-protests-against-trump-outside-us-consulate"
+     "name": "wfsb.com",
+     "url": "https://www.wfsb.com/2026/12/30/new-haven-protesters-rally-against-us-strikes-cuba/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Hands off Cuba : ANC protests against Trump outside US Consulate"
+   "title": "New Haven protesters rally against U.S. strikes in Cuba"
   },
   {
    "id": "gdelt-conflict-UKR-20261231",
@@ -63,19 +86,19 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 25,
+   "value": 22,
    "status": "reported",
    "sources": [
     {
-     "name": "kesq.com",
-     "url": "https://kesq.com/news/national-world/cnn-world/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/"
+     "name": "thehindu.com",
+     "url": "https://www.thehindu.com/news/international/russian-governor-says-ukrainian-attacks-killed-five-in-border-region/article71876010.ece"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Russia and Ukraine trade deadly strikes ahead of New Year ceasefire"
+   "title": "Russian governor says Ukrainian attacks killed five in border region"
   },
   {
    "id": "gdelt-conflict-SDN-20261231",
@@ -86,7 +109,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 23,
+   "value": 22,
    "status": "reported",
    "sources": [
     {
@@ -103,13 +126,13 @@
   {
    "id": "gdelt-conflict-ISR-20261231",
    "kind": "conflict",
-   "level": 2,
+   "level": 1,
    "day": "2026-12-31",
    "iso": "ISR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 22,
+   "value": 18,
    "status": "reported",
    "sources": [
     {
@@ -124,50 +147,27 @@
    "title": "PRIOR WARNINGS: Hezbollah Military Chief Was Named In Israeli Leaflets Before His Killing"
   },
   {
-   "id": "gdelt-conflict-IRN-20261231",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-31",
-   "iso": "IRN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 22,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "wfmz.com",
-     "url": "https://www.wfmz.com/news/ap/ap-national/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_435bdc92-f1e0-54cf-a76b-51983934cc3d.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Iran's foreign minister says his country is ready for war, and other Mideast news"
-  },
-  {
-   "id": "gdelt-conflict-SAU-20261231",
+   "id": "gdelt-conflict-PAK-20261231",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-31",
-   "iso": "SAU",
+   "iso": "PAK",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 18,
+   "value": 16,
    "status": "reported",
    "sources": [
     {
-     "name": "hellenicshippingnews.com",
-     "url": "https://www.hellenicshippingnews.com/yemens-houthis-say-saudi-airstrikes-kill-26-in-red-sea-port-city/"
+     "name": "pakobserver.net",
+     "url": "https://pakobserver.net/18-brave-sons-of-pak-army-embrace-martyrdom-in-balochistans-noshki-operation/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Yemen's Houthis say Saudi airstrikes kill 26 in Red Sea port city"
+   "title": "18 Brave Sons of Pak Army embrace Martyrdom in Balochistan's Noshki Operation"
   },
   {
    "id": "gdelt-conflict-RUS-20261231",
@@ -178,42 +178,19 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 18,
+   "value": 15,
    "status": "reported",
    "sources": [
     {
-     "name": "bgnes.com",
-     "url": "http://www.bgnes.com/conflicts/russia-and-ukraine-exchange-deadly-strikes-ahead-of-new-year-ceasefire"
+     "name": "opinionnigeria.com",
+     "url": "https://www.opinionnigeria.com/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes-kill-over-20/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Russia and Ukraine exchange deadly strikes ahead of New Year ceasefire"
-  },
-  {
-   "id": "gdelt-conflict-YEM-20261231",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "YEM",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 16,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "arynews.tv",
-     "url": "https://arynews.tv/taiz-authorities-condemn-houthi-missile-attack-that-injured-over-40-civilians"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Taiz authorities condemn Houthi missile attack that injured over 40 civilians"
+   "title": "Russia-Ukraine New Year Ceasefire Begins After Deadly Strikes"
   },
   {
    "id": "gdelt-conflict-ETH-20261231",
@@ -224,7 +201,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 15,
+   "value": 12,
    "status": "reported",
    "sources": [
     {
@@ -239,6 +216,52 @@
    "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan"
   },
   {
+   "id": "gdelt-conflict-YEM-20261231",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-31",
+   "iso": "YEM",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 12,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "arynews.tv",
+     "url": "https://arynews.tv/taiz-authorities-condemn-houthi-missile-attack-that-injured-over-40-civilians"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Taiz authorities condemn Houthi missile attack that injured over 40 civilians"
+  },
+  {
+   "id": "gdelt-conflict-SAU-20261231",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-31",
+   "iso": "SAU",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 12,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "kosovarja-ks.com",
+     "url": "https://www.kosovarja-ks.com/en/2026/12/yemens-houthis-claim-attacks-saudi-ports-airport-power-station/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Yemen's Houthis claim attacks on Saudi ports, airport and power station"
+  },
+  {
    "id": "gdelt-protest-IND-20261231",
    "kind": "protest",
    "level": 1,
@@ -247,7 +270,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 10,
+   "value": 9,
    "status": "reported",
    "sources": [
     {
@@ -262,29 +285,6 @@
    "title": "BJP, ABVP protest across Karnataka over minister's remarks on Vande Mataram"
   },
   {
-   "id": "gdelt-conflict-LBN-20261231",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "LBN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 9,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "thenationalnews.com",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Israel strikes 'Hezbollah weapons shipment' in rare attack on north Lebanon"
-  },
-  {
    "id": "gdelt-tension-CUBUSA-20261231",
    "kind": "tension",
    "level": 1,
@@ -293,65 +293,42 @@
    "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 8,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
-     "name": "odt.co.nz",
-     "url": "https://www.odt.co.nz/news/dunedin/dunedin-rally-to-condemn-us-airstrikes-on-cuba-hiz8b5bk"
+     "name": "41nbc.com",
+     "url": "https://www.41nbc.com/us-prepares-cuba-retaliation-stranded-americans/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Dunedin rally to condemn US airstrikes on Cuba"
+   "title": "U.S. prepares for possible Cuban retaliation as stranded Americans seek answers"
   },
   {
-   "id": "gdelt-conflict-MOZ-20261231",
-   "kind": "conflict",
+   "id": "gdelt-tension-IRNUSA-20261231",
+   "kind": "tension",
    "level": 1,
    "day": "2026-12-31",
-   "iso": "MOZ",
-   "other": "",
+   "iso": "IRN",
+   "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 8,
+   "value": 5,
    "status": "reported",
    "sources": [
     {
-     "name": "illawarramercury.com.au",
-     "url": "https://www.illawarramercury.com.au/story/9415727/gunmen-kill-at-least-34-in-mozambique-church-attack/"
+     "name": "econotimes.com",
+     "url": "https://econotimes.com/Iran-s-Araghchi-Warns-U-S-Against-Threats-Says-Tehran-Is-Ready-for-War-1791082"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Gunmen kill at least 34 in Mozambique church attack"
-  },
-  {
-   "id": "gdelt-conflict-SYR-20261231",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "SYR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 8,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "arabnews.com",
-     "url": "https://www.arabnews.com/middle-east/israeli-troops-set-up-temporary-checkpoint-in-syrias-quneitra-syrian-media-3018331"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Israeli troops set up temporary checkpoint in Syria's Quneitra: Syrian media"
+   "title": "Iran's Araghchi Warns U.S. Against Threats, Says Tehran Is Ready for War"
   },
   {
    "id": "gdelt-tension-CANUSA-20261231",
@@ -375,29 +352,6 @@
     }
    ],
    "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
-  },
-  {
-   "id": "gdelt-tension-IRNUSA-20261231",
-   "kind": "tension",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "IRN",
-   "other": "USA",
-   "lat": null,
-   "lon": null,
-   "value": 4,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "econotimes.com",
-     "url": "https://econotimes.com/Iran-s-Araghchi-Warns-U-S-Against-Threats-Says-Tehran-Is-Ready-for-War-1791082"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Iran's Araghchi Warns U.S. Against Threats, Says Tehran Is Ready for War"
   },
   {
    "id": "who-2026-DON638-CHN",
@@ -1068,6 +1022,29 @@
     ]
    },
    {
+    "id": "gdelt-conflict-PAK-20261231",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-31",
+    "iso": "PAK",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 16,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "pakobserver.net",
+      "url": "https://pakobserver.net/18-brave-sons-of-pak-army-embrace-martyrdom-in-balochistans-noshki-operation/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "18 Brave Sons of Pak Army embrace Martyrdom in Balochistan's Noshki Operation"
+   },
+   {
     "id": "gdelt-conflict-ETH-20261231",
     "kind": "conflict",
     "level": 1,
@@ -1171,28 +1148,6 @@
      {
       "name": "lynnnews.co.uk",
       "url": "https://www.lynnnews.co.uk/national/crowds-gather-in-london-to-protest-against-us-attack-on-cuba-175966/"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
-    "id": "gdelt-conflict-PAK-20261226",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2026-12-26",
-    "iso": "PAK",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 11,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "en.dailypakistan.com.pk",
-      "url": "https://en.dailypakistan.com.pk/26-Dec-2026/terrorists-are-not-freedom-fighters-pak-info-minister-slams-al-jazeera-over-reko-diq-coverage"
      },
      {
       "name": "GDELT",
@@ -1422,10 +1377,10 @@
     ]
    },
    {
-    "id": "gdelt-tension-IRNUSA-20261226",
+    "id": "gdelt-tension-IRNUSA-20261231",
     "kind": "tension",
     "level": 1,
-    "day": "2026-12-26",
+    "day": "2026-12-31",
     "iso": "IRN",
     "other": "USA",
     "lat": null,
@@ -1434,14 +1389,15 @@
     "status": "reported",
     "sources": [
      {
-      "name": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+      "name": "econotimes.com",
+      "url": "https://econotimes.com/Iran-s-Araghchi-Warns-U-S-Against-Threats-Says-Tehran-Is-Ready-for-War-1791082"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
-    ]
+    ],
+    "title": "Iran's Araghchi Warns U.S. Against Threats, Says Tehran Is Ready for War"
    },
    {
     "id": "gdelt-agreement-BGDTUR-20261229",
