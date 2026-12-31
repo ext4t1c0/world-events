@@ -2,8 +2,8 @@
 
     python collect.py world.json
 
-Only facts are kept (what, where, when, how strong) with a link to the source. The game writes its own
-sentences, so no article text is copied. Sources:
+Only facts are kept (what, where, when, how strong) with a link to the source and, for news sites, the headline
+exactly as GDELT lists it. No article text is copied. Sources:
   USGS   earthquakes, public domain
   GDACS  disaster alerts (orange and red only)
   WHO    disease outbreak notices: disease, country and link
@@ -11,7 +11,7 @@ sentences, so no article text is copied. Sources:
 
 `status` is "confirmed" when an official body reports the event, and "reported" when it comes from news sites only.
 """
-import csv, datetime as dt, io, json, math, os, re, sys, time, urllib.request, zipfile
+import csv, datetime as dt, html, io, json, math, os, re, sys, time, urllib.request, zipfile
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -23,6 +23,7 @@ NOW = dt.datetime.now(UTC)
 MIN_SITES = 6          # a news event needs this many different sites
 MIN_SITES_PAIR = 4      # and this many when it is about relations between two countries
 MAX_NEWS = 30
+MAX_LISTS = 20          # lists of articles read in one run to find headlines, about 5 MB each
 MAP = next(p for p in (os.path.join(HERE, "world_map.json"), os.path.join(HERE, "../../data/world_map.json")) if os.path.exists(p))
 WORLD = json.load(open(MAP, encoding="utf-8"))
 FIPS = json.load(open(os.path.join(HERE, "fips.json")))
@@ -142,6 +143,56 @@ WORDS = {
 }
 
 
+OPINION = r"opinion|editorial|commentary|column|op-ed|letters-to|analysis|/blog"   # these are what somebody thinks, not a report
+# Sites that belong to a government, of any country, or to a campaign. They count as sites, but another article stands for the event when there is one.
+OWNED = ("presstv.", ".rt.com", "sputnik", "tass.", "xinhuanet.", "news.cn", "cgtn.", "globaltimes.", "chinadaily.", "aa.com.tr", "trtworld.", "irna.", "mehrnews.",
+    "tasnimnews.", "sana.sy", "kcna.", "voanews.", "rferl.", "antiwar.")
+
+
+def clean_title(text, site):
+    """The headline as published, without the name of the site at its end. "" when it was cut short."""
+    t = re.sub(r"\s+", " ", html.unescape(text)).strip()
+    letters = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    home = letters(site.rsplit(".", 1)[0])
+    while True:
+        m = re.match(r"(.{12,}\S)\s+(\||[-–—])\s+([^|]{2,60})$", t)
+        if not m or not (m[2] == "|" or letters(m[3]) and (letters(m[3]) in letters(site) or home in letters(m[3]))):
+            break
+        t = m[1]
+    m = re.match(r"([^|]{2,40}?)\s+\|\s+(.{12,})$", t)   # some sites put their name first
+    if m and letters(m[1]) in letters(site):
+        t = m[2]
+    return "" if len(t) < 12 or len(t) > 180 or t.endswith(("...", "…")) else t
+
+
+def add_titles(events, lists, old):
+    """Headlines come from GDELT's list of articles of the same quarter of an hour. Those already known are not asked for again."""
+    known = {e["sources"][0]["url"]: e["title"] for e in old.get("events", []) + old.get("week", {}).get("events", []) if e.get("title")}
+    want = defaultdict(dict)
+    for e in events:
+        url = e["sources"][0]["url"]
+        if url in known:
+            e["title"] = known[url]
+        elif url in lists:
+            want[lists[url]][url] = e
+    for stamp in sorted(want, key=lambda s: -max(e["value"] for e in want[s].values()))[:MAX_LISTS]:
+        try:
+            z = zipfile.ZipFile(io.BytesIO(get("http://data.gdeltproject.org/gdeltv2/%s.gkg.csv.zip" % stamp, 40_000_000)))
+            i = z.infolist()[0]
+            if i.file_size > 300_000_000:
+                continue
+            for line in io.TextIOWrapper(z.open(i), "utf-8", "replace"):
+                r = line.split("\t", 5)
+                m = len(r) > 5 and r[4] in want[stamp] and re.search(r"<PAGE_TITLE>(.*?)</PAGE_TITLE>", r[5])
+                if m:
+                    e = want[stamp][r[4]]
+                    t = clean_title(m[1], e["sources"][0]["name"])
+                    if t:
+                        e["title"] = t
+        except Exception as err:  # the event stays, without its headline
+            print(f"headlines of {stamp} failed: {err}", file=sys.stderr)
+
+
 def news_kind(code, root, a, b):
     """Our category for a GDELT (CAMEO) event code. Relations need two different countries."""
     between = a and b and a != b
@@ -152,7 +203,7 @@ def news_kind(code, root, a, b):
     return ""
 
 
-def gdelt():
+def gdelt(old):
     last = get("http://data.gdeltproject.org/gdeltv2/lastupdate.txt").decode()
     stamp = dt.datetime.strptime(re.search(r"(\d{14})\.export", last)[1], "%Y%m%d%H%M%S")
     urls = ["http://data.gdeltproject.org/gdeltv2/%s.export.CSV.zip" % (stamp - dt.timedelta(minutes=15 * i)).strftime("%Y%m%d%H%M%S") for i in range(96)]
@@ -170,8 +221,9 @@ def gdelt():
         raise RuntimeError("too few GDELT files")
     recent = (stamp - dt.timedelta(days=2)).strftime("%Y%m%d")
     sites, links, total = defaultdict(set), defaultdict(lambda: defaultdict(int)), defaultdict(set)
-    world_kind, world_all = defaultdict(set), set()
-    for f in files:
+    world_kind, world_all, lists = defaultdict(set), set(), {}
+    for u, f in zip(urls, files):
+        stamp15 = re.search(r"(\d{14})\.export", u)[1]
         for r in csv.reader(io.StringIO(f), delimiter="\t", quoting=csv.QUOTE_NONE):
             if len(r) < 61 or r[25] != "1" or r[1] < recent:
                 continue
@@ -192,6 +244,7 @@ def gdelt():
                     continue
                 iso, other = pair
             key = (kind, iso, other)
+            lists[r[60]] = stamp15   # the files go back in time, so the first list with the article stays last
             sites[key].add(site); links[key][r[60]] += 1000 + int(r[33] or 0)  # articles with several matching events first
     out = []
     for key, s in sites.items():
@@ -202,12 +255,17 @@ def gdelt():
         lift = 9.0 if other else (len(links[key]) / max(len(total[iso]), 1)) / (len(world_kind[kind]) / max(len(world_all), 1))
         if lift < 1.2:
             continue
-        top = max(links[key], key=links[key].get)
+        reports = [u for u in links[key] if not re.search(OPINION, urlparse(u).path.lower())]
+        if not reports:
+            continue
+        free = [u for u in reports if not any(o in "." + urlparse(u).netloc.lower() for o in OWNED)]
+        top = max(free or reports, key=links[key].get)
         out.append({"id": "gdelt-%s-%s%s-%s" % (kind, iso, other, stamp.strftime("%Y%m%d")), "kind": kind, "level": 3 if len(s) >= 60 else (2 if len(s) >= 20 else 1),
             "day": day(stamp.replace(tzinfo=UTC)), "iso": iso, "other": other, "lat": None, "lon": None, "value": len(s), "status": "reported",
             "sources": [{"name": urlparse(top).netloc.removeprefix("www."), "url": top}, {"name": "GDELT", "url": "https://www.gdeltproject.org/"}]})
-    out.sort(key=lambda e: -e["value"])
-    return out[:MAX_NEWS]
+    out = sorted(out, key=lambda e: -e["value"])[:MAX_NEWS]
+    add_titles(out, lists, old)
+    return out
 
 
 def merge(events):
@@ -252,7 +310,7 @@ def main(path):
     if os.path.exists(path):
         old = json.load(open(path, encoding="utf-8"))
     events, state = [], {}
-    for name, fn in (("USGS", usgs), ("GDACS", gdacs), ("WHO", who), ("GDELT", gdelt)):
+    for name, fn in (("USGS", usgs), ("GDACS", gdacs), ("WHO", who), ("GDELT", lambda: gdelt(old))):
         try:
             got = fn()
             state[name] = NOW.strftime("%Y-%m-%dT%H:%MZ")

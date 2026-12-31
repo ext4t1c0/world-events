@@ -4,7 +4,7 @@ A small file of real events, updated every hour: [`world.json`](world.json).
 
 Address: `https://raw.githubusercontent.com/ext4t1c0/world-events/main/world.json`
 
-It holds facts only (what, where, when, how strong) and a link to each source. No article text or title is copied.
+It holds facts only (what, where, when, how strong) and a link to each source. For news sites it also keeps the headline, exactly as GDELT lists it. No article text is copied.
 
 `status` is `confirmed` when an official body reports the event and `reported` when it comes from news sites only. Reported events are coded by machine and **some of them are wrong**: open the link before relying on one.
 
