@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-31T07:53Z",
+ "updated": "2026-12-31T16:17Z",
  "sources": {
-  "USGS": "2026-12-31T07:53Z",
-  "GDACS": "2026-12-31T07:53Z",
-  "WHO": "2026-12-31T07:53Z",
-  "GDELT": "2026-12-31T07:53Z"
+  "USGS": "2026-12-31T16:17Z",
+  "GDACS": "2026-12-31T16:17Z",
+  "WHO": "2026-12-31T16:17Z",
+  "GDELT": "2026-12-31T16:17Z"
  },
  "events": [
   {
@@ -17,18 +17,19 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 49,
+   "value": 37,
    "status": "reported",
    "sources": [
     {
-     "name": "euronews.com",
-     "url": "https://www.euronews.com/2026/12/30/air-europa-halts-madridhavana-flights-until-4-january-after-us-airstrikes-on-cuba"
+     "name": "timeslive.co.za",
+     "url": "https://www.timeslive.co.za/news/world/2026-12-30-flights-resume-to-havana-after-us-military-strikes/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
+   ],
+   "title": "Flights resume to Havana after US military strikes"
   },
   {
    "id": "gdelt-protest-CUB-20261231",
@@ -39,7 +40,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 36,
+   "value": 31,
    "status": "reported",
    "sources": [
     {
@@ -50,7 +51,8 @@
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
+   ],
+   "title": "Hands off Cuba : ANC protests against Trump outside US Consulate"
   },
   {
    "id": "gdelt-conflict-UKR-20261231",
@@ -61,73 +63,30 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 36,
+   "value": 25,
    "status": "reported",
    "sources": [
     {
-     "name": "news.az",
-     "url": "https://news.az/news/ukraine-war-latest-casualties-reported-as-russia-strikes-kyiv-ahead-of-new-year-ceasefire"
+     "name": "kesq.com",
+     "url": "https://kesq.com/news/national-world/cnn-world/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-RUS-20261231",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-31",
-   "iso": "RUS",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 30,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "cphpost.dk",
-     "url": "https://cphpost.dk/2026-12-30/global/russian-and-ukrainian-attacks-leave-four-dead-ahead-of-new-years-ceasefire/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-ISR-20261231",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-31",
-   "iso": "ISR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 23,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "theyeshivaworld.com",
-     "url": "https://www.theyeshivaworld.com/news/israel-news/2643073/prior-warnings-hezbollah-military-chief-was-named-in-israeli-leaflets-before-his-killing.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
+   ],
+   "title": "Russia and Ukraine trade deadly strikes ahead of New Year ceasefire"
   },
   {
    "id": "gdelt-conflict-SDN-20261231",
    "kind": "conflict",
-   "level": 1,
+   "level": 2,
    "day": "2026-12-31",
    "iso": "SDN",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 18,
+   "value": 23,
    "status": "reported",
    "sources": [
     {
@@ -138,7 +97,54 @@
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
+   ],
+   "title": "Al Jazeera cameraman killed in drone attack on Sudan hotel"
+  },
+  {
+   "id": "gdelt-conflict-ISR-20261231",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-31",
+   "iso": "ISR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 22,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "theyeshivaworld.com",
+     "url": "https://www.theyeshivaworld.com/news/israel-news/2643073/prior-warnings-hezbollah-military-chief-was-named-in-israeli-leaflets-before-his-killing.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "PRIOR WARNINGS: Hezbollah Military Chief Was Named In Israeli Leaflets Before His Killing"
+  },
+  {
+   "id": "gdelt-conflict-IRN-20261231",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-31",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 22,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "wfmz.com",
+     "url": "https://www.wfmz.com/news/ap/ap-national/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_435bdc92-f1e0-54cf-a76b-51983934cc3d.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Iran's foreign minister says his country is ready for war, and other Mideast news"
   },
   {
    "id": "gdelt-conflict-SAU-20261231",
@@ -153,36 +159,38 @@
    "status": "reported",
    "sources": [
     {
-     "name": "presstv.co.uk",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/30/784451/dozen-civilians-killed-as-new-saudi-strikes-target-various-areas-across-yemen"
+     "name": "hellenicshippingnews.com",
+     "url": "https://www.hellenicshippingnews.com/yemens-houthis-say-saudi-airstrikes-kill-26-in-red-sea-port-city/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
+   ],
+   "title": "Yemen's Houthis say Saudi airstrikes kill 26 in Red Sea port city"
   },
   {
-   "id": "gdelt-conflict-IRN-20261231",
+   "id": "gdelt-conflict-RUS-20261231",
    "kind": "conflict",
    "level": 1,
    "day": "2026-12-31",
-   "iso": "IRN",
+   "iso": "RUS",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 15,
+   "value": 18,
    "status": "reported",
    "sources": [
     {
-     "name": "ibtimes.co.uk",
-     "url": "https://www.ibtimes.co.uk/trump-briefings-downplayed-iran-war-intelligence-1841955"
+     "name": "bgnes.com",
+     "url": "http://www.bgnes.com/conflicts/russia-and-ukraine-exchange-deadly-strikes-ahead-of-new-year-ceasefire"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
+   ],
+   "title": "Russia and Ukraine exchange deadly strikes ahead of New Year ceasefire"
   },
   {
    "id": "gdelt-conflict-YEM-20261231",
@@ -193,18 +201,19 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 13,
+   "value": 16,
    "status": "reported",
    "sources": [
     {
-     "name": "middle-east-online.com",
-     "url": "https://middle-east-online.com/en/houthi-health-ministry-says-saudi-airstrike-kills-12-southern-yemen"
+     "name": "arynews.tv",
+     "url": "https://arynews.tv/taiz-authorities-condemn-houthi-missile-attack-that-injured-over-40-civilians"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
+   ],
+   "title": "Taiz authorities condemn Houthi missile attack that injured over 40 civilians"
   },
   {
    "id": "gdelt-conflict-ETH-20261231",
@@ -215,62 +224,19 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 11,
+   "value": 15,
    "status": "reported",
    "sources": [
     {
-     "name": "winnipegfreepress.com",
-     "url": "https://www.winnipegfreepress.com/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting"
+     "name": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-NGA-20261231",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "NGA",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 11,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "pmnewsnigeria.com",
-     "url": "https://pmnewsnigeria.com/2026/12/30/borno-troops-repel-terrorist-attacks-kill-six-recover-drone/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-LBN-20261231",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "LBN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 10,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "presstv.co.uk",
-     "url": "https://www.presstv.co.uk/Detail/2026/12/30/784470/israel-strikes-passenger-bus-in-northern-lebanon"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
+   ],
+   "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan"
   },
   {
    "id": "gdelt-protest-IND-20261231",
@@ -281,18 +247,42 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 9,
+   "value": 10,
    "status": "reported",
    "sources": [
     {
-     "name": "educationtimes.com",
-     "url": "https://www.educationtimes.com/news/who-are-assams-chutia-community-why-are-students-protesting-against-the-youth-congress-post/articleshow/137189403.cms"
+     "name": "siasat.com",
+     "url": "https://www.siasat.com/bjp-abvp-protest-across-karnataka-over-ministers-remarks-on-vande-mataram-3611161/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
+   ],
+   "title": "BJP, ABVP protest across Karnataka over minister's remarks on Vande Mataram"
+  },
+  {
+   "id": "gdelt-conflict-LBN-20261231",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-31",
+   "iso": "LBN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 9,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "thenationalnews.com",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Israel strikes 'Hezbollah weapons shipment' in rare attack on north Lebanon"
   },
   {
    "id": "gdelt-tension-CUBUSA-20261231",
@@ -303,7 +293,7 @@
    "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 9,
+   "value": 8,
    "status": "reported",
    "sources": [
     {
@@ -314,7 +304,31 @@
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
+   ],
+   "title": "Dunedin rally to condemn US airstrikes on Cuba"
+  },
+  {
+   "id": "gdelt-conflict-MOZ-20261231",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-31",
+   "iso": "MOZ",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "illawarramercury.com.au",
+     "url": "https://www.illawarramercury.com.au/story/9415727/gunmen-kill-at-least-34-in-mozambique-church-attack/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Gunmen kill at least 34 in Mozambique church attack"
   },
   {
    "id": "gdelt-conflict-SYR-20261231",
@@ -329,36 +343,61 @@
    "status": "reported",
    "sources": [
     {
-     "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/1-syrian-killed-several-wounded-by-israeli-army-fire-in-southern-syria/4176325"
+     "name": "arabnews.com",
+     "url": "https://www.arabnews.com/middle-east/israeli-troops-set-up-temporary-checkpoint-in-syrias-quneitra-syrian-media-3018331"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
+   ],
+   "title": "Israeli troops set up temporary checkpoint in Syria's Quneitra: Syrian media"
   },
   {
-   "id": "gdelt-conflict-MOZ-20261231",
-   "kind": "conflict",
+   "id": "gdelt-tension-CANUSA-20261231",
+   "kind": "tension",
    "level": 1,
    "day": "2026-12-31",
-   "iso": "MOZ",
-   "other": "",
+   "iso": "CAN",
+   "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 4,
    "status": "reported",
    "sources": [
     {
-     "name": "illawarramercury.com.au",
-     "url": "https://www.illawarramercury.com.au/story/9415727/gunmen-kill-at-least-34-in-mozambique-church-attack/"
+     "name": "winnipegfreepress.com",
+     "url": "https://www.winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
-   ]
+   ],
+   "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
+  },
+  {
+   "id": "gdelt-tension-IRNUSA-20261231",
+   "kind": "tension",
+   "level": 1,
+   "day": "2026-12-31",
+   "iso": "IRN",
+   "other": "USA",
+   "lat": null,
+   "lon": null,
+   "value": 4,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "econotimes.com",
+     "url": "https://econotimes.com/Iran-s-Araghchi-Warns-U-S-Against-Threats-Says-Tehran-Is-Ready-for-War-1791082"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Iran's Araghchi Warns U.S. Against Threats, Says Tehran Is Ready for War"
   },
   {
    "id": "who-2026-DON638-CHN",
@@ -878,6 +917,29 @@
     ]
    },
    {
+    "id": "gdelt-conflict-SDN-20261231",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2026-12-31",
+    "iso": "SDN",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 23,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "pajhwok.com",
+      "url": "https://pajhwok.com/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-sudan-hotel/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Al Jazeera cameraman killed in drone attack on Sudan hotel"
+   },
+   {
     "id": "gdelt-conflict-IRQ-20261226",
     "kind": "conflict",
     "level": 2,
@@ -939,28 +1001,6 @@
     ]
    },
    {
-    "id": "gdelt-conflict-SDN-20261231",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2026-12-31",
-    "iso": "SDN",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 18,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "pajhwok.com",
-      "url": "https://pajhwok.com/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-sudan-hotel/"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
     "id": "gdelt-conflict-NGA-20261226",
     "kind": "conflict",
     "level": 1,
@@ -983,10 +1023,10 @@
     ]
    },
    {
-    "id": "gdelt-conflict-YEM-20261227",
+    "id": "gdelt-conflict-YEM-20261231",
     "kind": "conflict",
     "level": 1,
-    "day": "2026-12-27",
+    "day": "2026-12-31",
     "iso": "YEM",
     "other": "",
     "lat": null,
@@ -995,14 +1035,15 @@
     "status": "reported",
     "sources": [
      {
-      "name": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/26/784103/saudi-airstrikes-kill-2-injure-14-across-yemen"
+      "name": "arynews.tv",
+      "url": "https://arynews.tv/taiz-authorities-condemn-houthi-missile-attack-that-injured-over-40-civilians"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
-    ]
+    ],
+    "title": "Taiz authorities condemn Houthi missile attack that injured over 40 civilians"
    },
    {
     "id": "gdelt-conflict-VEN-20261229",
@@ -1025,6 +1066,29 @@
       "url": "https://www.gdeltproject.org/"
      }
     ]
+   },
+   {
+    "id": "gdelt-conflict-ETH-20261231",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2026-12-31",
+    "iso": "ETH",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 15,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan"
    },
    {
     "id": "gdelt-conflict-KWT-20261226",
@@ -1137,28 +1201,6 @@
     ]
    },
    {
-    "id": "gdelt-conflict-ETH-20261231",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2026-12-31",
-    "iso": "ETH",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 11,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "winnipegfreepress.com",
-      "url": "https://www.winnipegfreepress.com/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
     "id": "gdelt-protest-IND-20261231",
     "kind": "protest",
     "level": 1,
@@ -1167,18 +1209,19 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 9,
+    "value": 10,
     "status": "reported",
     "sources": [
      {
-      "name": "educationtimes.com",
-      "url": "https://www.educationtimes.com/news/who-are-assams-chutia-community-why-are-students-protesting-against-the-youth-congress-post/articleshow/137189403.cms"
+      "name": "siasat.com",
+      "url": "https://www.siasat.com/bjp-abvp-protest-across-karnataka-over-ministers-remarks-on-vande-mataram-3611161/"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
-    ]
+    ],
+    "title": "BJP, ABVP protest across Karnataka over minister's remarks on Vande Mataram"
    },
    {
     "id": "gdelt-conflict-MOZ-20261229",
@@ -1443,6 +1486,29 @@
       "url": "https://www.gdeltproject.org/"
      }
     ]
+   },
+   {
+    "id": "gdelt-tension-CANUSA-20261231",
+    "kind": "tension",
+    "level": 1,
+    "day": "2026-12-31",
+    "iso": "CAN",
+    "other": "USA",
+    "lat": null,
+    "lon": null,
+    "value": 4,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
    }
   ]
  }
