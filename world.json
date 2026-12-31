@@ -1,23 +1,23 @@
 {
  "version": 1,
- "updated": "2026-12-30T19:24Z",
+ "updated": "2026-12-31T00:38Z",
  "sources": {
-  "USGS": "2026-12-30T19:24Z",
-  "GDACS": "2026-12-30T19:24Z",
-  "WHO": "2026-12-30T19:24Z",
-  "GDELT": "2026-12-30T19:24Z"
+  "USGS": "2026-12-31T00:38Z",
+  "GDACS": "2026-12-31T00:38Z",
+  "WHO": "2026-12-31T00:38Z",
+  "GDELT": "2026-12-31T00:38Z"
  },
  "events": [
   {
-   "id": "gdelt-conflict-CUB-20261230",
+   "id": "gdelt-conflict-CUB-20261231",
    "kind": "conflict",
-   "level": 3,
-   "day": "2026-12-30",
+   "level": 2,
+   "day": "2026-12-31",
    "iso": "CUB",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 65,
+   "value": 55,
    "status": "reported",
    "sources": [
     {
@@ -31,59 +31,15 @@
    ]
   },
   {
-   "id": "gdelt-protest-CUB-20261230",
-   "kind": "protest",
-   "level": 2,
-   "day": "2026-12-30",
-   "iso": "CUB",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 44,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "irishnews.com",
-     "url": "https://www.irishnews.com/news/northern-ireland/bloody-sunday-victims-son-calls-on-irish-america-to-stand-up-to-trump-over-cuba-at-derry-rally-SK7YK5VFJ5CELDIXJTZLMDSG4A/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-RUS-20261230",
+   "id": "gdelt-conflict-UKR-20261231",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-30",
-   "iso": "RUS",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 31,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "cphpost.dk",
-     "url": "https://cphpost.dk/2026-12-30/global/russian-and-ukrainian-attacks-leave-four-dead-ahead-of-new-years-ceasefire/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-UKR-20261230",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "iso": "UKR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 31,
+   "value": 36,
    "status": "reported",
    "sources": [
     {
@@ -97,11 +53,55 @@
    ]
   },
   {
-   "id": "gdelt-conflict-IRN-20261230",
+   "id": "gdelt-protest-CUB-20261231",
+   "kind": "protest",
+   "level": 2,
+   "day": "2026-12-31",
+   "iso": "CUB",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 33,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "enca.com",
+     "url": "https://www.enca.com/news/hands-cuba-anc-protests-against-trump-outside-us-consulate"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-RUS-20261231",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-30",
-   "iso": "IRN",
+   "day": "2026-12-31",
+   "iso": "RUS",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 33,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "cphpost.dk",
+     "url": "https://cphpost.dk/2026-12-30/global/russian-and-ukrainian-attacks-leave-four-dead-ahead-of-new-years-ceasefire/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-ISR-20261231",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2026-12-31",
+   "iso": "ISR",
    "other": "",
    "lat": null,
    "lon": null,
@@ -109,8 +109,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "ibtimes.co.uk",
-     "url": "https://www.ibtimes.co.uk/trump-briefings-downplayed-iran-war-intelligence-1841955"
+     "name": "theyeshivaworld.com",
+     "url": "https://www.theyeshivaworld.com/news/israel-news/2643073/prior-warnings-hezbollah-military-chief-was-named-in-israeli-leaflets-before-his-killing.html"
     },
     {
      "name": "GDELT",
@@ -119,37 +119,15 @@
    ]
   },
   {
-   "id": "gdelt-conflict-ISR-20261230",
+   "id": "gdelt-conflict-SAU-20261231",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-30",
-   "iso": "ISR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 19,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "ijpr.org",
-     "url": "https://www.ijpr.org/npr-news/2026-12-28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-conflict-SAU-20261230",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "iso": "SAU",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 17,
+   "value": 18,
    "status": "reported",
    "sources": [
     {
@@ -163,10 +141,32 @@
    ]
   },
   {
-   "id": "gdelt-conflict-YEM-20261230",
+   "id": "gdelt-conflict-IRN-20261231",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 13,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "ibtimes.co.uk",
+     "url": "https://www.ibtimes.co.uk/trump-briefings-downplayed-iran-war-intelligence-1841955"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-YEM-20261231",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2026-12-31",
    "iso": "YEM",
    "other": "",
    "lat": null,
@@ -185,20 +185,20 @@
    ]
   },
   {
-   "id": "gdelt-protest-GBR-20261230",
-   "kind": "protest",
+   "id": "gdelt-tension-CUBUSA-20261231",
+   "kind": "tension",
    "level": 1,
-   "day": "2026-12-30",
-   "iso": "GBR",
-   "other": "",
+   "day": "2026-12-31",
+   "iso": "CUB",
+   "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 11,
+   "value": 10,
    "status": "reported",
    "sources": [
     {
-     "name": "independent.co.uk",
-     "url": "https://www.independent.co.uk/news/uk/home-news/us-cuba-strikes-protests-glasgow-edinburgh-b3109838.html"
+     "name": "odt.co.nz",
+     "url": "https://www.odt.co.nz/news/dunedin/dunedin-rally-to-condemn-us-airstrikes-on-cuba-hiz8b5bk"
     },
     {
      "name": "GDELT",
@@ -207,10 +207,10 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SDN-20261230",
+   "id": "gdelt-conflict-SDN-20261231",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "iso": "SDN",
    "other": "",
    "lat": null,
@@ -220,7 +220,7 @@
    "sources": [
     {
      "name": "ghanamma.com",
-     "url": "https://www.ghanamma.com/2026/12/30/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support/"
+     "url": "https://www.ghanamma.com/2026/12/30/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-59/"
     },
     {
      "name": "GDELT",
@@ -229,11 +229,11 @@
    ]
   },
   {
-   "id": "gdelt-conflict-PAK-20261230",
+   "id": "gdelt-conflict-LBN-20261231",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-30",
-   "iso": "PAK",
+   "day": "2026-12-31",
+   "iso": "LBN",
    "other": "",
    "lat": null,
    "lon": null,
@@ -241,8 +241,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "tribune.com.pk",
-     "url": "https://tribune.com.pk/story/2648138/five-policemen-martyred-in-attack-on-police-vehicle-in-dera-ismail-khan"
+     "name": "presstv.co.uk",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/30/784470/israel-strikes-passenger-bus-in-northern-lebanon"
     },
     {
      "name": "GDELT",
@@ -251,10 +251,10 @@
    ]
   },
   {
-   "id": "gdelt-protest-IND-20261230",
+   "id": "gdelt-protest-IND-20261231",
    "kind": "protest",
    "level": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "iso": "IND",
    "other": "",
    "lat": null,
@@ -273,20 +273,20 @@
    ]
   },
   {
-   "id": "gdelt-tension-CUBUSA-20261230",
-   "kind": "tension",
+   "id": "gdelt-conflict-PAK-20261231",
+   "kind": "conflict",
    "level": 1,
-   "day": "2026-12-30",
-   "iso": "CUB",
-   "other": "USA",
+   "day": "2026-12-31",
+   "iso": "PAK",
+   "other": "",
    "lat": null,
    "lon": null,
-   "value": 8,
+   "value": 9,
    "status": "reported",
    "sources": [
     {
-     "name": "townhall.com",
-     "url": "https://townhall.com/news/jeff-charles/2026/12/30/cuba-just-made-a-huge-threat-against-the-united-states-n2688937"
+     "name": "tribune.com.pk",
+     "url": "https://tribune.com.pk/story/2648138/five-policemen-martyred-in-attack-on-police-vehicle-in-dera-ismail-khan"
     },
     {
      "name": "GDELT",
@@ -295,10 +295,10 @@
    ]
   },
   {
-   "id": "gdelt-conflict-SYR-20261230",
+   "id": "gdelt-conflict-SYR-20261231",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "iso": "SYR",
    "other": "",
    "lat": null,
@@ -308,7 +308,7 @@
    "sources": [
     {
      "name": "aa.com.tr",
-     "url": "https://aa.com.tr/en/middle-east/israeli-forces-advance-into-syria-s-quneitra-with-15-military-vehicles/4175531"
+     "url": "https://aa.com.tr/en/middle-east/1-syrian-killed-several-wounded-by-israeli-army-fire-in-southern-syria/4176325"
     },
     {
      "name": "GDELT",
@@ -317,11 +317,11 @@
    ]
   },
   {
-   "id": "gdelt-conflict-LBN-20261230",
+   "id": "gdelt-conflict-MOZ-20261231",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-30",
-   "iso": "LBN",
+   "day": "2026-12-31",
+   "iso": "MOZ",
    "other": "",
    "lat": null,
    "lon": null,
@@ -329,8 +329,8 @@
    "status": "reported",
    "sources": [
     {
-     "name": "i24news.tv",
-     "url": "https://www.i24news.tv/en/news/middle-east/artc-beirut-blasts-linked-to-hezbollah-drone-facility-as-lebanese-army-investigates"
+     "name": "cyprus-mail.com",
+     "url": "https://cyprus-mail.com/2026/12/30/cyprus-condemns-terrorist-attack-in-mozambique"
     },
     {
      "name": "GDELT",
@@ -339,10 +339,10 @@
    ]
   },
   {
-   "id": "gdelt-conflict-ETH-20261230",
+   "id": "gdelt-conflict-ETH-20261231",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "iso": "ETH",
    "other": "",
    "lat": null,
@@ -361,10 +361,10 @@
    ]
   },
   {
-   "id": "gdelt-conflict-FIN-20261230",
+   "id": "gdelt-conflict-FIN-20261231",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "iso": "FIN",
    "other": "",
    "lat": null,
@@ -383,63 +383,24 @@
    ]
   },
   {
-   "id": "gdelt-tension-RUSUKR-20261230",
-   "kind": "tension",
+   "id": "gdelt-protest-GBR-20261231",
+   "kind": "protest",
    "level": 1,
-   "day": "2026-12-30",
-   "iso": "RUS",
-   "other": "UKR",
+   "day": "2026-12-31",
+   "iso": "GBR",
+   "other": "",
    "lat": null,
    "lon": null,
-   "value": 4,
+   "value": 6,
    "status": "reported",
    "sources": [
     {
-     "name": "justiceinfo.net",
-     "url": "https://www.justiceinfo.net/en/170737-zelensky-warns-russia-planning-massive-pre-ceasefire-attack.html"
+     "name": "independent.co.uk",
+     "url": "https://www.independent.co.uk/news/uk/home-news/us-cuba-strikes-protests-glasgow-edinburgh-b3109838.html"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdelt-agreement-PAKSAU-20261230",
-   "kind": "agreement",
-   "level": 1,
-   "day": "2026-12-30",
-   "iso": "PAK",
-   "other": "SAU",
-   "lat": null,
-   "lon": null,
-   "value": 4,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "moneycontrol.com",
-     "url": "https://www.moneycontrol.com/world/saudi-arabia-approves-pakistan-gcc-fta-what-shehbaz-sharif-hopes-to-gain-from-the-gulf-trade-deal-article-14113794.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ]
-  },
-  {
-   "id": "gdacs-EQ1584449",
-   "kind": "quake",
-   "level": 2,
-   "day": "2026-12-26",
-   "iso": "CHN",
-   "lat": 29.08,
-   "lon": 105.64,
-   "value": 5.1,
-   "status": "confirmed",
-   "sources": [
-    {
-     "name": "GDACS",
-     "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449"
     }
    ]
   },
@@ -714,7 +675,8 @@
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "events": [
    {
@@ -1241,10 +1203,10 @@
     ]
    },
    {
-    "id": "gdelt-protest-IND-20261230",
+    "id": "gdelt-protest-IND-20261231",
     "kind": "protest",
     "level": 1,
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "iso": "IND",
     "other": "",
     "lat": null,
