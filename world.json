@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2027-01-01T11:45Z",
+ "updated": "2027-01-01T19:44Z",
  "sources": {
-  "USGS": "2027-01-01T11:45Z",
-  "GDACS": "2027-01-01T11:45Z",
-  "WHO": "2027-01-01T11:45Z",
-  "GDELT": "2027-01-01T11:45Z"
+  "USGS": "2027-01-01T19:44Z",
+  "GDACS": "2027-01-01T19:44Z",
+  "WHO": "2027-01-01T19:44Z",
+  "GDELT": "2027-01-01T19:44Z"
  },
  "events": [
   {
@@ -17,19 +17,42 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 30,
+   "value": 37,
    "status": "reported",
    "sources": [
     {
-     "name": "ksevradio.com",
-     "url": "https://ksevradio.com/israeli-strikes-kill-nine-in-gaza-palestinian-health-officials-say/"
+     "name": "siasat.com",
+     "url": "https://www.siasat.com/as-new-year-came-israeli-attacks-killed-7-members-of-gaza-family-3611766/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Israeli strikes kill nine in Gaza, Palestinian health officials say"
+   "title": "As new year came, Israeli attacks killed 7 members of Gaza family"
+  },
+  {
+   "id": "gdelt-conflict-UKR-20270101",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2027-01-01",
+   "iso": "UKR",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 23,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "bankingnews.gr",
+     "url": "https://www.bankingnews.gr/diethni/articles/920338/act-of-defiance-fierce-clash-over-ukraines-leadership-they-ask-for-100-f-16s-europe-completely-cuts-off-russian-lng%20title="
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Act of defiance, fierce clash over Ukraine's leadership - They ask for 100 F-16s, Europe completely cuts off Russian LNG"
   },
   {
    "id": "gdelt-conflict-IRN-20270101",
@@ -40,7 +63,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 30,
+   "value": 21,
    "status": "reported",
    "sources": [
     {
@@ -55,29 +78,6 @@
    "title": "US Seizes $475M in Iran-Linked Cryptocurrency to Compensate Attack Victims"
   },
   {
-   "id": "gdelt-conflict-CUB-20270101",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2027-01-01",
-   "iso": "CUB",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 24,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "wnd.com",
-     "url": "https://www.wnd.com/2026/12/trumps-cuba-strikes-well-within-his-constitutional-authority/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Trump's Cuba strikes: Well within his constitutional authority * WorldNetDaily * by Josh Hammer"
-  },
-  {
    "id": "gdelt-conflict-RUS-20270101",
    "kind": "conflict",
    "level": 2,
@@ -86,7 +86,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 20,
+   "value": 21,
    "status": "reported",
    "sources": [
     {
@@ -101,15 +101,38 @@
    "title": "Emotional World War Two film on BBC hailed 'truly superior' by viewers"
   },
   {
-   "id": "gdelt-conflict-PAK-20270101",
+   "id": "gdelt-conflict-CUB-20270101",
    "kind": "conflict",
    "level": 2,
+   "day": "2027-01-01",
+   "iso": "CUB",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 20,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "cbs4local.com",
+     "url": "https://cbs4local.com/news/nation-world/miamis-first-cuban-born-mayor-sees-hope-in-us-strikes-against-cuba"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Miami's first Cuban-born mayor sees hope in US strikes against Cuba"
+  },
+  {
+   "id": "gdelt-conflict-PAK-20270101",
+   "kind": "conflict",
+   "level": 1,
    "day": "2027-01-01",
    "iso": "PAK",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 20,
+   "value": 14,
    "status": "reported",
    "sources": [
     {
@@ -124,27 +147,27 @@
    "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
   },
   {
-   "id": "gdelt-conflict-UKR-20270101",
-   "kind": "conflict",
+   "id": "gdelt-tension-CANUSA-20270101",
+   "kind": "tension",
    "level": 1,
    "day": "2027-01-01",
-   "iso": "UKR",
-   "other": "",
+   "iso": "CAN",
+   "other": "USA",
    "lat": null,
    "lon": null,
-   "value": 17,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
-     "name": "latintimes.com",
-     "url": "https://www.latintimes.com/zelensky-north-korean-missiles-russia-ukraine-attack-603746"
+     "name": "wellandtribune.ca",
+     "url": "https://www.wellandtribune.ca/business/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_3ff9820d-7538-5b2a-8c99-940febbeaf64.html"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Zelensky Says Russia Fired North Korean Missiles Hours Before Truce"
+   "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
   },
   {
    "id": "gdelt-conflict-SDN-20270101",
@@ -155,7 +178,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 13,
+   "value": 7,
    "status": "reported",
    "sources": [
     {
@@ -168,121 +191,6 @@
     }
    ],
    "title": "Sudan Raises Alarm Over Ethiopia Border Attacks, Seeks Ghana's Support"
-  },
-  {
-   "id": "gdelt-conflict-YEM-20270101",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2027-01-01",
-   "iso": "YEM",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 9,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "arynews.tv",
-     "url": "https://arynews.tv/taiz-authorities-condemn-houthi-missile-attack-that-injured-over-40-civilians"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Taiz authorities condemn Houthi missile attack that injured over 40 civilians"
-  },
-  {
-   "id": "gdelt-conflict-ETH-20270101",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2027-01-01",
-   "iso": "ETH",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 8,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "aljazeera.com",
-     "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount"
-  },
-  {
-   "id": "gdelt-protest-CUB-20270101",
-   "kind": "protest",
-   "level": 1,
-   "day": "2027-01-01",
-   "iso": "CUB",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 8,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "wlos.com",
-     "url": "https://wlos.com/news/local/protest-trump-administrations-military-strikes-brevard-north-carolina-western"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Demonstrators gather in Brevard to protest Trump administration's military strikes"
-  },
-  {
-   "id": "gdelt-conflict-SAU-20270101",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2027-01-01",
-   "iso": "SAU",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 7,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "news.az",
-     "url": "https://news.az/news/new-year-begins-with-deadly-strikes-in-gaza-and-yemen"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "New Year begins with deadly strikes in Gaza and Yemen"
-  },
-  {
-   "id": "gdelt-tension-CUBUSA-20270101",
-   "kind": "tension",
-   "level": 1,
-   "day": "2027-01-01",
-   "iso": "CUB",
-   "other": "USA",
-   "lat": null,
-   "lon": null,
-   "value": 7,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "41nbc.com",
-     "url": "https://www.41nbc.com/us-prepares-cuba-retaliation-stranded-americans/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "U.S. prepares for possible Cuban retaliation as stranded Americans seek answers"
   },
   {
    "id": "gdelt-conflict-AFG-20270101",
@@ -308,11 +216,11 @@
    "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
   },
   {
-   "id": "gdelt-protest-IND-20270101",
-   "kind": "protest",
+   "id": "gdelt-conflict-LBN-20270101",
+   "kind": "conflict",
    "level": 1,
    "day": "2027-01-01",
-   "iso": "IND",
+   "iso": "LBN",
    "other": "",
    "lat": null,
    "lon": null,
@@ -320,38 +228,107 @@
    "status": "reported",
    "sources": [
     {
-     "name": "thehindu.com",
-     "url": "https://www.thehindu.com/news/national/karnataka/bjp-stages-protest-in-belagavi-against-minister-tangadagi-over-vande-mataram/article71877061.ece"
+     "name": "yeniasya.com",
+     "url": "https://www.yeniasya.com/en/world/despite-ceasefire-israel-detonates-five-uavs-in-lebanon_730880"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "BJP stages protest in Belagavi against Minister Tangadagi over Vande Mataram"
+   "title": "Despite ceasefire, Israel detonates five UAVs in Lebanon"
   },
   {
-   "id": "gdelt-tension-CANUSA-20270101",
-   "kind": "tension",
+   "id": "gdelt-conflict-PSX-20270101",
+   "kind": "conflict",
    "level": 1,
    "day": "2027-01-01",
-   "iso": "CAN",
-   "other": "USA",
+   "iso": "PSX",
+   "other": "",
    "lat": null,
    "lon": null,
-   "value": 5,
+   "value": 6,
    "status": "reported",
    "sources": [
     {
-     "name": "wellandtribune.ca",
-     "url": "https://www.wellandtribune.ca/business/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_3ff9820d-7538-5b2a-8c99-940febbeaf64.html"
+     "name": "english.aawsat.com",
+     "url": "https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-13-including-two-children"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
+   "title": "Israeli Strikes in Gaza Kill 13 Including Two Children"
+  },
+  {
+   "id": "gdelt-conflict-YEM-20270101",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-01",
+   "iso": "YEM",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "tribune.com.pk",
+     "url": "https://tribune.com.pk/story/2648409/houthi-rebels-attacks-kill-or-injure-over-1000-civilians-in-yemens-taiz-over-nearly-5-months"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Houthi rebels' attacks kill or injure over 1,000 civilians in Yemen's Taiz over nearly 5 months"
+  },
+  {
+   "id": "gdelt-tension-CUBUSA-20270101",
+   "kind": "tension",
+   "level": 1,
+   "day": "2027-01-01",
+   "iso": "CUB",
+   "other": "USA",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "41nbc.com",
+     "url": "https://www.41nbc.com/us-prepares-cuba-retaliation-stranded-americans/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "U.S. prepares for possible Cuban retaliation as stranded Americans seek answers"
+  },
+  {
+   "id": "gdelt-protest-CUB-20270101",
+   "kind": "protest",
+   "level": 1,
+   "day": "2027-01-01",
+   "iso": "CUB",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "wlos.com",
+     "url": "https://wlos.com/news/local/protest-trump-administrations-military-strikes-brevard-north-carolina-western"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Demonstrators gather in Brevard to protest Trump administration's military strikes"
   },
   {
    "id": "who-2026-DON638-CHN",
@@ -1303,8 +1280,8 @@
     "status": "reported",
     "sources": [
      {
-      "name": "winnipegfreepress.com",
-      "url": "https://www.winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026"
+      "name": "wellandtribune.ca",
+      "url": "https://www.wellandtribune.ca/business/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_3ff9820d-7538-5b2a-8c99-940febbeaf64.html"
      },
      {
       "name": "GDELT",
@@ -1423,6 +1400,29 @@
       "url": "https://www.gdeltproject.org/"
      }
     ]
+   },
+   {
+    "id": "gdelt-conflict-PSX-20270101",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2027-01-01",
+    "iso": "PSX",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 6,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "english.aawsat.com",
+      "url": "https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-13-including-two-children"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Israeli Strikes in Gaza Kill 13 Including Two Children"
    },
    {
     "id": "gdelt-tension-IRNUSA-20270101",
