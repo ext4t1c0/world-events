@@ -1,15 +1,15 @@
 {
  "version": 1,
- "updated": "2026-12-31T21:59Z",
+ "updated": "2027-01-01T13:00Z",
  "sources": {
-  "Wikidata": "2026-12-31T21:59Z",
-  "Eurostat, OECD": "2026-12-31T21:59Z",
-  "UCDP": "2026-12-31T21:59Z"
+  "Wikidata": "2027-01-01T13:00Z",
+  "Eurostat, OECD": "2027-01-01T13:00Z",
+  "UCDP": "2027-01-01T13:00Z"
  },
  "countries": {
   "PRT": {
    "last_election": "2025-05-18",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.4,
@@ -35,7 +35,7 @@
   },
   "ESP": {
    "last_election": "2026-11-29",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      4.1,
@@ -61,7 +61,7 @@
   },
   "DEU": {
    "last_election": "2025-02-23",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      2.7,
@@ -87,7 +87,7 @@
   },
   "NLD": {
    "last_election": "2025-10-29",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      2.9,
@@ -113,7 +113,7 @@
   },
   "FRA": {
    "last_election": "2024-07-07",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.1,
@@ -139,7 +139,7 @@
   },
   "GBR": {
    "last_election": "2024-07-04",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.6,
@@ -160,7 +160,7 @@
   },
   "USA": {
    "last_election": "2026-11-03",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.7,
@@ -224,7 +224,7 @@
   },
   "AUT": {
    "last_election": "2024-09-29",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.0,
@@ -250,7 +250,7 @@
   },
   "SWE": {
    "last_election": "2026-09-13",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      1.6,
@@ -276,7 +276,7 @@
   },
   "POL": {
    "last_election": "2023-10-15",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.7,
@@ -302,7 +302,7 @@
   },
   "BEL": {
    "last_election": "2024-06-09",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      5.1,
@@ -328,7 +328,7 @@
   },
   "DNK": {
    "last_election": "2026-03-24",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      2.3,
@@ -354,7 +354,7 @@
   },
   "NOR": {
    "last_election": "2025-09-08",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.3,
@@ -375,7 +375,7 @@
   },
   "FIN": {
    "last_election": "2023-04-02",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.1,
@@ -401,7 +401,7 @@
   },
   "ITA": {
    "last_election": "2022-09-25",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -428,7 +428,7 @@
   },
   "IRL": {
    "last_election": "2024-11-29",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      4.1,
@@ -454,7 +454,7 @@
   },
   "CZE": {
    "last_election": "2025-10-04",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      2.0,
@@ -480,7 +480,7 @@
   },
   "HUN": {
    "last_election": "2026-04-12",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      2.6,
@@ -506,7 +506,7 @@
   },
   "GRC": {
    "last_election": "2023-06-25",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -533,7 +533,7 @@
   },
   "CAN": {
    "last_election": "2025-04-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      2.4,
@@ -554,7 +554,7 @@
   },
   "AUS": {
    "last_election": "2025-05-03",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -576,7 +576,7 @@
   },
   "JPN": {
    "last_election": "2026-02-08",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "growth": [
@@ -593,13 +593,13 @@
   },
   "IND": {
    "last_election": "2024-06-01",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {}
   },
   "BRA": {
    "last_election": "2026-10-04",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      4.8,
@@ -739,7 +739,7 @@
   },
   "SVK": {
    "last_election": "2023-09-30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -766,7 +766,7 @@
   },
   "SVN": {
    "last_election": "2026-03-22",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -793,7 +793,7 @@
   },
   "LVA": {
    "last_election": "2026-10-03",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.5,
@@ -819,7 +819,7 @@
   },
   "EST": {
    "last_election": "2023-03-05",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      4.3,
@@ -845,7 +845,7 @@
   },
   "HRV": {
    "last_election": "2024-04-17",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -872,7 +872,7 @@
   },
   "LTU": {
    "last_election": "2024-10-31",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      6.0,
@@ -898,7 +898,7 @@
   },
   "ISL": {
    "last_election": "2024-11-30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -920,7 +920,7 @@
   },
   "LUX": {
    "last_election": "2023-10-08",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.7,
@@ -946,7 +946,7 @@
   },
   "BGR": {
    "last_election": "2026-04-19",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -973,7 +973,7 @@
   },
   "MLT": {
    "last_election": "2026-05-30",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -1000,7 +1000,7 @@
   },
   "CYP": {
    "last_election": "2026-05-24",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -1027,7 +1027,7 @@
   },
   "CHE": {
    "last_election": "2023-10-22",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      1.5,
@@ -1048,7 +1048,7 @@
   },
   "NZL": {
    "last_election": "2026-11-07",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -1070,7 +1070,7 @@
   },
   "KOR": {
    "last_election": "2024-04-10",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      2.7,
@@ -1091,7 +1091,7 @@
   },
   "CHL": {
    "last_election": "2025-11-16",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      4.8,
@@ -1112,7 +1112,7 @@
   },
   "ARG": {
    "last_election": "2025-10-26",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      31.9,
@@ -1128,12 +1128,12 @@
   },
   "URY": {
    "last_election": "2024-10-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {}
   },
   "COL": {
    "last_election": "2026-03-08",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      6.6,
@@ -1149,7 +1149,7 @@
   },
   "MEX": {
    "last_election": "2024-06-02",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      3.9,
@@ -1165,7 +1165,7 @@
   },
   "PER": {
    "last_election": "2026-04-12",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      6.3,
@@ -1181,7 +1181,7 @@
   },
   "SRB": {
    "last_election": "2026-10-25",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -1193,7 +1193,7 @@
   },
   "ALB": {
    "last_election": "2025-05-11",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -1210,7 +1210,7 @@
   },
   "MKD": {
    "last_election": "2024-05-08",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -1227,7 +1227,7 @@
   },
   "MNE": {
    "last_election": "2023-06-11",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -1244,7 +1244,7 @@
   },
   "MDA": {
    "last_election": "2025-09-28",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {
     "inflation": [
@@ -1261,7 +1261,7 @@
   },
   "ISR": {
    "last_election": "2026-10-27",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "inflation": [
      1.4,
@@ -1282,13 +1282,13 @@
   },
   "XKX": {
    "last_election": "2026-06-07",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {}
   },
   "BIH": {
    "last_election": "2026-10-04",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "economy": {
     "unemployment": [
      11.4,
@@ -1304,31 +1304,31 @@
   },
   "AND": {
    "last_election": "2023-04-02",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {}
   },
   "LIE": {
    "last_election": "2025-02-09",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {}
   },
   "SMR": {
    "last_election": "2024-06-09",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {}
   },
   "BLR": {
    "last_election": "2024-02-25",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {}
   },
   "RUS": {
    "last_election": "2026-09-20",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "estimate": true,
    "economy": {}
   }
