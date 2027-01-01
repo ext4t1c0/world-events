@@ -1,41 +1,41 @@
 {
  "version": 1,
- "updated": "2026-12-31T22:07Z",
+ "updated": "2027-01-01T03:09Z",
  "sources": {
-  "USGS": "2026-12-31T22:07Z",
-  "GDACS": "2026-12-31T22:07Z",
-  "WHO": "2026-12-31T22:07Z",
-  "GDELT": "2026-12-31T22:07Z"
+  "USGS": "2027-01-01T03:09Z",
+  "GDACS": "2027-01-01T03:09Z",
+  "WHO": "2027-01-01T03:09Z",
+  "GDELT": "2027-01-01T03:09Z"
  },
  "events": [
   {
-   "id": "gdelt-conflict-CUB-20261231",
+   "id": "gdelt-conflict-CUB-20270101",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "iso": "CUB",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 31,
+   "value": 32,
    "status": "reported",
    "sources": [
     {
-     "name": "abc11.com",
-     "url": "https://abc11.com/post/cuban-american-veterans-north-carolina-react-havana-airstrikes/20209624/"
+     "name": "wnd.com",
+     "url": "https://www.wnd.com/2026/12/trumps-cuba-strikes-well-within-his-constitutional-authority/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Cuban American veterans in North Carolina react to Havana airstrikes"
+   "title": "Trump's Cuba strikes: Well within his constitutional authority * WorldNetDaily * by Josh Hammer"
   },
   {
-   "id": "gdelt-conflict-IRN-20261231",
+   "id": "gdelt-conflict-IRN-20270101",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "iso": "IRN",
    "other": "",
    "lat": null,
@@ -44,49 +44,72 @@
    "status": "reported",
    "sources": [
     {
-     "name": "wfmz.com",
-     "url": "https://www.wfmz.com/news/ap/ap-national/iran-s-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/article_435bdc92-f1e0-54cf-a76b-51983934cc3d.html"
+     "name": "radaronline.com",
+     "url": "https://radaronline.com/p/iran-warns-trump-its-military-is-locked-and-loaded-and-vows-to-unleash-capabilities-that-will-surprise-him-as-prez-weighs-fresh-attacks/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Iran's foreign minister says his country is ready for war, and other Mideast news"
+   "title": "Iran Warns It Is Locked and Loaded as Trump Weighs Possible Strikes"
   },
   {
-   "id": "gdelt-protest-CUB-20261231",
+   "id": "gdelt-protest-CUB-20270101",
    "kind": "protest",
    "level": 2,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "iso": "CUB",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 24,
+   "value": 21,
    "status": "reported",
    "sources": [
     {
-     "name": "wfsb.com",
-     "url": "https://www.wfsb.com/2026/12/30/new-haven-protesters-rally-against-us-strikes-cuba/"
+     "name": "mcall.com",
+     "url": "https://www.mcall.com/2026/12/30/hands-off-cuba-protest-at-payrow-plaza-photos/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "New Haven protesters rally against U.S. strikes in Cuba"
+   "title": "\"Hands Off Cuba\" protest at Payrow Plaza | PHOTOS – The Morning Call"
   },
   {
-   "id": "gdelt-conflict-UKR-20261231",
+   "id": "gdelt-conflict-SDN-20270101",
    "kind": "conflict",
    "level": 2,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
+   "iso": "SDN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 21,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/31/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-154/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Sudan Raises Alarm Over Ethiopia Border Attacks, Seeks Ghana's Support"
+  },
+  {
+   "id": "gdelt-conflict-UKR-20270101",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-01",
    "iso": "UKR",
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 22,
+   "value": 17,
    "status": "reported",
    "sources": [
     {
@@ -101,57 +124,33 @@
    "title": "Russian governor says Ukrainian attacks killed five in border region"
   },
   {
-   "id": "gdelt-conflict-SDN-20261231",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2026-12-31",
-   "iso": "SDN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 22,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "pajhwok.com",
-     "url": "https://pajhwok.com/2026/12/31/al-jazeera-cameraman-killed-in-drone-attack-on-sudan-hotel/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Al Jazeera cameraman killed in drone attack on Sudan hotel"
-  },
-  {
-   "id": "gdelt-conflict-ISR-20261231",
+   "id": "gdelt-conflict-PAK-20270101",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-31",
-   "iso": "ISR",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 18,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "theyeshivaworld.com",
-     "url": "https://www.theyeshivaworld.com/news/israel-news/2643073/prior-warnings-hezbollah-military-chief-was-named-in-israeli-leaflets-before-his-killing.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "PRIOR WARNINGS: Hezbollah Military Chief Was Named In Israeli Leaflets Before His Killing"
-  },
-  {
-   "id": "gdelt-conflict-PAK-20261231",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "iso": "PAK",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 17,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ]
+  },
+  {
+   "id": "gdelt-conflict-RUS-20270101",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-01",
+   "iso": "RUS",
    "other": "",
    "lat": null,
    "lon": null,
@@ -159,22 +158,22 @@
    "status": "reported",
    "sources": [
     {
-     "name": "pakobserver.net",
-     "url": "https://pakobserver.net/18-brave-sons-of-pak-army-embrace-martyrdom-in-balochistans-noshki-operation/"
+     "name": "mirror.co.uk",
+     "url": "https://www.mirror.co.uk/film/emotional-world-war-two-film-38028629"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "18 Brave Sons of Pak Army embrace Martyrdom in Balochistan's Noshki Operation"
+   "title": "Emotional World War Two film on BBC hailed 'truly superior' by viewers"
   },
   {
-   "id": "gdelt-conflict-RUS-20261231",
+   "id": "gdelt-conflict-ISR-20270101",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-31",
-   "iso": "RUS",
+   "day": "2027-01-01",
+   "iso": "ISR",
    "other": "",
    "lat": null,
    "lon": null,
@@ -182,21 +181,21 @@
    "status": "reported",
    "sources": [
     {
-     "name": "opinionnigeria.com",
-     "url": "https://www.opinionnigeria.com/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes-kill-over-20/"
+     "name": "channelnewsasia.com",
+     "url": "https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Russia-Ukraine New Year Ceasefire Begins After Deadly Strikes"
+   "title": "World bids farewell to year of war, AI fears and climate devastation"
   },
   {
-   "id": "gdelt-conflict-ETH-20261231",
+   "id": "gdelt-conflict-ETH-20270101",
    "kind": "conflict",
    "level": 1,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "iso": "ETH",
    "other": "",
    "lat": null,
@@ -216,56 +215,10 @@
    "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan"
   },
   {
-   "id": "gdelt-conflict-YEM-20261231",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "YEM",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 12,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "arynews.tv",
-     "url": "https://arynews.tv/taiz-authorities-condemn-houthi-missile-attack-that-injured-over-40-civilians"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Taiz authorities condemn Houthi missile attack that injured over 40 civilians"
-  },
-  {
-   "id": "gdelt-conflict-SAU-20261231",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "SAU",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 12,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "kosovarja-ks.com",
-     "url": "https://www.kosovarja-ks.com/en/2026/12/yemens-houthis-claim-attacks-saudi-ports-airport-power-station/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Yemen's Houthis claim attacks on Saudi ports, airport and power station"
-  },
-  {
-   "id": "gdelt-protest-IND-20261231",
+   "id": "gdelt-protest-IND-20270101",
    "kind": "protest",
    "level": 1,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "iso": "IND",
    "other": "",
    "lat": null,
@@ -285,10 +238,79 @@
    "title": "BJP, ABVP protest across Karnataka over minister's remarks on Vande Mataram"
   },
   {
-   "id": "gdelt-tension-CUBUSA-20261231",
+   "id": "gdelt-conflict-SAU-20270101",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-01",
+   "iso": "SAU",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "news.az",
+     "url": "https://news.az/news/yemen-army-says-at-least-142-houthi-militants-killed-in-taiz-airstrikes"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Yemen army says at least 142 Houthi militants killed in Taiz airstrikes"
+  },
+  {
+   "id": "gdelt-conflict-YEM-20270101",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-01",
+   "iso": "YEM",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "arynews.tv",
+     "url": "https://arynews.tv/taiz-authorities-condemn-houthi-missile-attack-that-injured-over-40-civilians"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Taiz authorities condemn Houthi missile attack that injured over 40 civilians"
+  },
+  {
+   "id": "gdelt-tension-CANUSA-20270101",
    "kind": "tension",
    "level": 1,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
+   "iso": "CAN",
+   "other": "USA",
+   "lat": null,
+   "lon": null,
+   "value": 7,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "winnipegfreepress.com",
+     "url": "https://www.winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
+  },
+  {
+   "id": "gdelt-tension-CUBUSA-20270101",
+   "kind": "tension",
+   "level": 1,
+   "day": "2027-01-01",
    "iso": "CUB",
    "other": "USA",
    "lat": null,
@@ -308,10 +330,33 @@
    "title": "U.S. prepares for possible Cuban retaliation as stranded Americans seek answers"
   },
   {
-   "id": "gdelt-tension-IRNUSA-20261231",
+   "id": "gdelt-conflict-AFG-20270101",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-01",
+   "iso": "AFG",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 7,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
+  },
+  {
+   "id": "gdelt-tension-IRNUSA-20270101",
    "kind": "tension",
    "level": 1,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "iso": "IRN",
    "other": "USA",
    "lat": null,
@@ -329,29 +374,6 @@
     }
    ],
    "title": "Iran's Araghchi Warns U.S. Against Threats, Says Tehran Is Ready for War"
-  },
-  {
-   "id": "gdelt-tension-CANUSA-20261231",
-   "kind": "tension",
-   "level": 1,
-   "day": "2026-12-31",
-   "iso": "CAN",
-   "other": "USA",
-   "lat": null,
-   "lon": null,
-   "value": 4,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "winnipegfreepress.com",
-     "url": "https://www.winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
   },
   {
    "id": "who-2026-DON638-CHN",
@@ -625,7 +647,8 @@
    "2026-12-28",
    "2026-12-29",
    "2026-12-30",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "events": [
    {
@@ -955,6 +978,28 @@
     ]
    },
    {
+    "id": "gdelt-conflict-PAK-20270101",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2027-01-01",
+    "iso": "PAK",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 17,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ]
+   },
+   {
     "id": "gdelt-conflict-NGA-20261226",
     "kind": "conflict",
     "level": 1,
@@ -1020,29 +1065,6 @@
       "url": "https://www.gdeltproject.org/"
      }
     ]
-   },
-   {
-    "id": "gdelt-conflict-PAK-20261231",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2026-12-31",
-    "iso": "PAK",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 16,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "pakobserver.net",
-      "url": "https://pakobserver.net/18-brave-sons-of-pak-army-embrace-martyrdom-in-balochistans-noshki-operation/"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "18 Brave Sons of Pak Army embrace Martyrdom in Balochistan's Noshki Operation"
    },
    {
     "id": "gdelt-conflict-ETH-20261231",
@@ -1289,6 +1311,52 @@
     ]
    },
    {
+    "id": "gdelt-tension-CANUSA-20270101",
+    "kind": "tension",
+    "level": 1,
+    "day": "2027-01-01",
+    "iso": "CAN",
+    "other": "USA",
+    "lat": null,
+    "lon": null,
+    "value": 7,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "winnipegfreepress.com",
+      "url": "https://www.winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
+   },
+   {
+    "id": "gdelt-conflict-AFG-20270101",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2027-01-01",
+    "iso": "AFG",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 7,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
+   },
+   {
     "id": "gdelt-protest-BGD-20261227",
     "kind": "protest",
     "level": 1,
@@ -1377,10 +1445,10 @@
     ]
    },
    {
-    "id": "gdelt-tension-IRNUSA-20261231",
+    "id": "gdelt-tension-IRNUSA-20270101",
     "kind": "tension",
     "level": 1,
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "iso": "IRN",
     "other": "USA",
     "lat": null,
@@ -1442,29 +1510,6 @@
       "url": "https://www.gdeltproject.org/"
      }
     ]
-   },
-   {
-    "id": "gdelt-tension-CANUSA-20261231",
-    "kind": "tension",
-    "level": 1,
-    "day": "2026-12-31",
-    "iso": "CAN",
-    "other": "USA",
-    "lat": null,
-    "lon": null,
-    "value": 4,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "winnipegfreepress.com",
-      "url": "https://www.winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
    }
   ]
  }
