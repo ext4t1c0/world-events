@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2027-01-02T15:45Z",
+ "updated": "2027-01-02T20:40Z",
  "sources": {
-  "USGS": "2027-01-02T15:45Z",
-  "GDACS": "2027-01-02T15:45Z",
-  "WHO": "2027-01-02T15:45Z",
-  "GDELT": "2027-01-02T15:45Z"
+  "USGS": "2027-01-02T20:40Z",
+  "GDACS": "2027-01-02T20:40Z",
+  "WHO": "2027-01-02T20:40Z",
+  "GDELT": "2027-01-02T20:40Z"
  },
  "events": [
   {
@@ -17,7 +17,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 217,
+   "value": 269,
    "status": "reported",
    "sources": [
     {
@@ -40,7 +40,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 151,
+   "value": 166,
    "status": "reported",
    "sources": [
     {
@@ -78,29 +78,6 @@
    "title": "Miami's first Cuban-born mayor sees hope in US strikes against Cuba"
   },
   {
-   "id": "gdelt-conflict-SAU-20270102",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2027-01-02",
-   "iso": "SAU",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 31,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "moneycontrol.com",
-     "url": "https://www.moneycontrol.com/world/saudi-arabia-reserves-right-to-respond-after-shooting-down-5-iranian-ballistic-missiles-article-14115230.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Saudi Arabia reserves right to respond after shooting down 5 Iranian ballistic missiles"
-  },
-  {
    "id": "gdelt-conflict-IRQ-20270102",
    "kind": "conflict",
    "level": 2,
@@ -109,7 +86,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 26,
+   "value": 37,
    "status": "reported",
    "sources": [
     {
@@ -124,6 +101,29 @@
    "title": "Donald Trump's Iranian fentanyl bomb claims debunked by experts"
   },
   {
+   "id": "gdelt-conflict-SAU-20270102",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2027-01-02",
+   "iso": "SAU",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 36,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "moneycontrol.com",
+     "url": "https://www.moneycontrol.com/world/saudi-arabia-reserves-right-to-respond-after-shooting-down-5-iranian-ballistic-missiles-article-14115230.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Saudi Arabia reserves right to respond after shooting down 5 Iranian ballistic missiles"
+  },
+  {
    "id": "gdelt-conflict-ARE-20270102",
    "kind": "conflict",
    "level": 2,
@@ -132,19 +132,19 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 21,
+   "value": 22,
    "status": "reported",
    "sources": [
     {
-     "name": "legalinsurrection.com",
-     "url": "https://legalinsurrection.com/2027/01/iran-u-s-resume-strikes-on-iran/"
+     "name": "channel4.com",
+     "url": "https://www.channel4.com/news/us-israeli-strikes-hit-iran-as-conflict-escalates"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Iran, U.S. Resume Strikes on Iran"
+   "title": "US-Israeli strikes hit Iran as conflict escalates"
   },
   {
    "id": "gdelt-conflict-UKR-20270102",
@@ -155,7 +155,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 19,
+   "value": 17,
    "status": "reported",
    "sources": [
     {
@@ -178,7 +178,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 15,
+   "value": 17,
    "status": "reported",
    "sources": [
     {
@@ -201,88 +201,19 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 15,
+   "value": 16,
    "status": "reported",
    "sources": [
     {
-     "name": "yeniasya.com",
-     "url": "https://www.yeniasya.com/en/world/despite-ceasefire-israel-detonates-five-uavs-in-lebanon_730880"
+     "name": "yalibnan.com",
+     "url": "https://yalibnan.com/2027/01/02/hezbollah-injures-24-security-forces-in-its-attacks-in-lebanons-capital-beirut/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Despite ceasefire, Israel detonates five UAVs in Lebanon"
-  },
-  {
-   "id": "gdelt-conflict-RUS-20270102",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2027-01-02",
-   "iso": "RUS",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 14,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "theage.com.au",
-     "url": "https://www.theage.com.au/world/central-america/cuba-expanded-drone-program-after-venezuela-raid-us-congress-told-20270102-p61pqe.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Cuba expanded drone program after Venezuela raid, US Congress told"
-  },
-  {
-   "id": "gdelt-conflict-COL-20270102",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2027-01-02",
-   "iso": "COL",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 14,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "moneycontrol.com",
-     "url": "https://www.moneycontrol.com/world/31-killed-in-colombia-military-airstrike-on-drug-trafficking-group-two-die-in-eln-attack-article-14115301.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "31 killed in Colombia military airstrike on drug trafficking group, two die in ELN attack"
-  },
-  {
-   "id": "gdelt-conflict-YEM-20270102",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2027-01-02",
-   "iso": "YEM",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 13,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "islamicinvitationturkey.com",
-     "url": "https://www.islamicinvitationturkey.com/yemeni-armed-forces-down-turkish-made-saudi-drone-over/"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Yemeni Armed Forces Down Turkish-Made Saudi Drone Over Hajjah Province"
+   "title": "Hezbollah injures 24 security forces in its attacks in Lebanon's capital, Beirut"
   },
   {
    "id": "gdelt-conflict-KWT-20270102",
@@ -293,19 +224,19 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 12,
+   "value": 15,
    "status": "reported",
    "sources": [
     {
-     "name": "bignewsnetwork.com",
-     "url": "http://www.bignewsnetwork.com/news/279538256/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report"
+     "name": "lex18.com",
+     "url": "https://www.lex18.com/us-news/iran-war/white-house-says-us-has-not-yet-confirmed-fate-of-iranian-supreme-leader"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "US drops 'Mother of all Bombs' amid fresh strikes over Iran: Report"
+   "title": "White House says Iranian Supreme Leader Ayatollah Mojtaba Khamenei is dead"
   },
   {
    "id": "gdelt-tension-IRNISR-20270102",
@@ -316,7 +247,7 @@
    "other": "ISR",
    "lat": null,
    "lon": null,
-   "value": 9,
+   "value": 14,
    "status": "reported",
    "sources": [
     {
@@ -331,6 +262,29 @@
    "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation - Middle East and Africa"
   },
   {
+   "id": "gdelt-conflict-COL-20270102",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "COL",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 12,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "moneycontrol.com",
+     "url": "https://www.moneycontrol.com/world/31-killed-in-colombia-military-airstrike-on-drug-trafficking-group-two-die-in-eln-attack-article-14115301.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "31 killed in Colombia military airstrike on drug trafficking group, two die in ELN attack"
+  },
+  {
    "id": "gdelt-conflict-EGY-20270102",
    "kind": "conflict",
    "level": 1,
@@ -339,7 +293,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 7,
+   "value": 9,
    "status": "reported",
    "sources": [
     {
@@ -354,29 +308,6 @@
    "title": "The Latest: Iran war reignited with new strikes from US and Israel"
   },
   {
-   "id": "gdelt-tension-IRNUSA-20270102",
-   "kind": "tension",
-   "level": 1,
-   "day": "2027-01-02",
-   "iso": "IRN",
-   "other": "USA",
-   "lat": null,
-   "lon": null,
-   "value": 7,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "theyeshivaworld.com",
-     "url": "https://www.theyeshivaworld.com/news/israel-news/2644108/iran-tensions-israel-on-high-alert-as-president-trump-signals-decision-on-military-action.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "IRAN TENSIONS: Israel On High Alert As President Trump Signals Decision On Military Action"
-  },
-  {
    "id": "gdelt-protest-IRN-20270102",
    "kind": "protest",
    "level": 1,
@@ -385,19 +316,65 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 6,
+   "value": 9,
    "status": "reported",
    "sources": [
     {
-     "name": "en.shafaqna.com",
-     "url": "https://en.shafaqna.com/504557/kashmir-shia-community-stages-protest-against-us-israeli-attacks-on-iran/"
+     "name": "fenlandcitizen.co.uk",
+     "url": "https://www.fenlandcitizen.co.uk/national/protesters-against-us-strikes-on-cuba-demand-imperialism-out-176139/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Kashmir: Shia community stages protest against US-Israeli attacks on Iran - Shafaqna English"
+   "title": "Protesters against US strikes on Cuba demand 'imperialism out'"
+  },
+  {
+   "id": "gdelt-conflict-YEM-20270102",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "YEM",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 9,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "islamicinvitationturkey.com",
+     "url": "https://www.islamicinvitationturkey.com/yemeni-armed-forces-down-turkish-made-saudi-drone-over/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Yemeni Armed Forces Down Turkish-Made Saudi Drone Over Hajjah Province"
+  },
+  {
+   "id": "gdelt-tension-IRNUSA-20270102",
+   "kind": "tension",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "IRN",
+   "other": "USA",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "blueprint.ng",
+     "url": "https://blueprint.ng/iran-vows-retaliation-as-us-israeli-strikes-reopen-middle-east-war/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Iran vows retaliation as US, Israeli strikes reopen Middle East War"
   },
   {
    "id": "gdelt-conflict-JOR-20270102",
@@ -408,19 +385,65 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 6,
+   "value": 8,
    "status": "reported",
    "sources": [
     {
-     "name": "arabnews.com",
-     "url": "https://www.arabnews.com/middle-east/jordans-army-intercept-iranian-ballistic-missiles-3018549"
+     "name": "en.apa.az",
+     "url": "https://en.apa.az/america/trump-iran-has-been-involved-in-attacks-against-us-troops-and-other-countries-for-decades-545893"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Jordan's army intercept Iranian ballistic missiles"
+   "title": "Trump: Iran has been involved in attacks against US troops and other countries for decades"
+  },
+  {
+   "id": "gdelt-conflict-OMN-20270102",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "OMN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 7,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "sundayworld.co.za",
+     "url": "https://sundayworld.co.za/news/watch-irans-response-to-us-israeli-attacks-kill-42-injure-165-in-iraq-irgc-says-khameini-is-alive/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "WATCH | Iran's response to US-Israeli attacks kill 42, injure 165 in Iraq - IRGC says Khameini is alive"
+  },
+  {
+   "id": "gdelt-protest-CUB-20270102",
+   "kind": "protest",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "CUB",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 6,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "abc7ny.com",
+     "url": "https://abc7ny.com/post/nyc-protesters-plan-march-iran-cuba-strikes/20223038/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "NYC protesters plan march against Iran, Cuba strikes"
   },
   {
    "id": "who-2026-DON638-CHN",
@@ -672,7 +695,7 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 217,
+    "value": 269,
     "status": "reported",
     "sources": [
      {
@@ -717,7 +740,7 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 151,
+    "value": 166,
     "status": "reported",
     "sources": [
      {
@@ -776,6 +799,52 @@
     ]
    },
    {
+    "id": "gdelt-conflict-IRQ-20270102",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2027-01-02",
+    "iso": "IRQ",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 37,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "thenational.scot",
+      "url": "https://www.thenational.scot/news/26860286.donald-trumps-iranian-fentanyl-bomb-claims-debunked-experts/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Donald Trump's Iranian fentanyl bomb claims debunked by experts"
+   },
+   {
+    "id": "gdelt-conflict-SAU-20270102",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2027-01-02",
+    "iso": "SAU",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 36,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/world/saudi-arabia-reserves-right-to-respond-after-shooting-down-5-iranian-ballistic-missiles-article-14115230.html"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Saudi Arabia reserves right to respond after shooting down 5 Iranian ballistic missiles"
+   },
+   {
     "id": "gdelt-protest-ISR-20261227",
     "kind": "protest",
     "level": 2,
@@ -796,29 +865,6 @@
       "url": "https://www.gdeltproject.org/"
      }
     ]
-   },
-   {
-    "id": "gdelt-conflict-SAU-20270102",
-    "kind": "conflict",
-    "level": 2,
-    "day": "2027-01-02",
-    "iso": "SAU",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 31,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "moneycontrol.com",
-      "url": "https://www.moneycontrol.com/world/saudi-arabia-reserves-right-to-respond-after-shooting-down-5-iranian-ballistic-missiles-article-14115230.html"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "Saudi Arabia reserves right to respond after shooting down 5 Iranian ballistic missiles"
    },
    {
     "id": "gdelt-conflict-UKR-20270102",
@@ -842,29 +888,6 @@
      }
     ],
     "title": "Authorities declare missile alerts across Ukraine, minutes after New Year ceasefire expires"
-   },
-   {
-    "id": "gdelt-conflict-IRQ-20270102",
-    "kind": "conflict",
-    "level": 2,
-    "day": "2027-01-02",
-    "iso": "IRQ",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 26,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "thenational.scot",
-      "url": "https://www.thenational.scot/news/26860286.donald-trumps-iranian-fentanyl-bomb-claims-debunked-experts/"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "Donald Trump's Iranian fentanyl bomb claims debunked by experts"
    },
    {
     "id": "gdelt-conflict-TCD-20261227",
@@ -965,19 +988,19 @@
     "other": "",
     "lat": null,
     "lon": null,
-    "value": 21,
+    "value": 22,
     "status": "reported",
     "sources": [
      {
-      "name": "legalinsurrection.com",
-      "url": "https://legalinsurrection.com/2027/01/iran-u-s-resume-strikes-on-iran/"
+      "name": "channel4.com",
+      "url": "https://www.channel4.com/news/us-israeli-strikes-hit-iran-as-conflict-escalates"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
     ],
-    "title": "Iran, U.S. Resume Strikes on Iran"
+    "title": "US-Israeli strikes hit Iran as conflict escalates"
    },
    {
     "id": "gdelt-conflict-PAK-20270101",
@@ -1001,6 +1024,29 @@
      }
     ],
     "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
+   },
+   {
+    "id": "gdelt-conflict-AFG-20270102",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "AFG",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 17,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "dailyexcelsior.com",
+      "url": "https://www.dailyexcelsior.com/pakistan-at-war-with-afghanistan/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Pakistan at war with Afghanistan"
    },
    {
     "id": "gdelt-conflict-YEM-20270102",
@@ -1071,11 +1117,11 @@
     "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan"
    },
    {
-    "id": "gdelt-conflict-AFG-20270102",
+    "id": "gdelt-conflict-KWT-20270102",
     "kind": "conflict",
     "level": 1,
     "day": "2027-01-02",
-    "iso": "AFG",
+    "iso": "KWT",
     "other": "",
     "lat": null,
     "lon": null,
@@ -1083,15 +1129,15 @@
     "status": "reported",
     "sources": [
      {
-      "name": "dailyexcelsior.com",
-      "url": "https://www.dailyexcelsior.com/pakistan-at-war-with-afghanistan/"
+      "name": "lex18.com",
+      "url": "https://www.lex18.com/us-news/iran-war/white-house-says-us-has-not-yet-confirmed-fate-of-iranian-supreme-leader"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
     ],
-    "title": "Pakistan at war with Afghanistan"
+    "title": "White House says Iranian Supreme Leader Ayatollah Mojtaba Khamenei is dead"
    },
    {
     "id": "gdelt-conflict-COL-20270102",
@@ -1115,6 +1161,29 @@
      }
     ],
     "title": "31 killed in Colombia military airstrike on drug trafficking group, two die in ELN attack"
+   },
+   {
+    "id": "gdelt-tension-IRNISR-20270102",
+    "kind": "tension",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "IRN",
+    "other": "ISR",
+    "lat": null,
+    "lon": null,
+    "value": 14,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "thejakartapost.com",
+      "url": "http://www.thejakartapost.com/world/2027/01/02/middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation - Middle East and Africa"
    },
    {
     "id": "gdelt-conflict-NER-20261227",
@@ -1183,29 +1252,6 @@
     ]
    },
    {
-    "id": "gdelt-conflict-KWT-20270102",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2027-01-02",
-    "iso": "KWT",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 12,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279538256/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "US drops 'Mother of all Bombs' amid fresh strikes over Iran: Report"
-   },
-   {
     "id": "gdelt-protest-IND-20261231",
     "kind": "protest",
     "level": 1,
@@ -1251,27 +1297,50 @@
     ]
    },
    {
-    "id": "gdelt-tension-IRNISR-20270102",
-    "kind": "tension",
+    "id": "gdelt-conflict-EGY-20270102",
+    "kind": "conflict",
     "level": 1,
     "day": "2027-01-02",
-    "iso": "IRN",
-    "other": "ISR",
+    "iso": "EGY",
+    "other": "",
     "lat": null,
     "lon": null,
     "value": 9,
     "status": "reported",
     "sources": [
      {
-      "name": "thejakartapost.com",
-      "url": "http://www.thejakartapost.com/world/2027/01/02/middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation"
+      "name": "erienewsnow.com",
+      "url": "https://www.erienewsnow.com/news/national/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/article_aa368179-0e50-562f-baac-c6b74c543830.html"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
     ],
-    "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation - Middle East and Africa"
+    "title": "The Latest: Iran war reignited with new strikes from US and Israel"
+   },
+   {
+    "id": "gdelt-protest-IRN-20270102",
+    "kind": "protest",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "IRN",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 9,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "fenlandcitizen.co.uk",
+      "url": "https://www.fenlandcitizen.co.uk/national/protesters-against-us-strikes-on-cuba-demand-imperialism-out-176139/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Protesters against US strikes on Cuba demand 'imperialism out'"
    },
    {
     "id": "gdelt-conflict-FRA-20261227",
@@ -1340,6 +1409,52 @@
      }
     ],
     "title": "Clash between Awami League activists & security forces leaves one dead, many injured in Bangladesh"
+   },
+   {
+    "id": "gdelt-tension-IRNUSA-20270102",
+    "kind": "tension",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "IRN",
+    "other": "USA",
+    "lat": null,
+    "lon": null,
+    "value": 8,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "blueprint.ng",
+      "url": "https://blueprint.ng/iran-vows-retaliation-as-us-israeli-strikes-reopen-middle-east-war/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Iran vows retaliation as US, Israeli strikes reopen Middle East War"
+   },
+   {
+    "id": "gdelt-conflict-JOR-20270102",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "JOR",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 8,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "en.apa.az",
+      "url": "https://en.apa.az/america/trump-iran-has-been-involved-in-attacks-against-us-troops-and-other-countries-for-decades-545893"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Trump: Iran has been involved in attacks against US troops and other countries for decades"
    },
    {
     "id": "gdelt-tension-RUSUKR-20261227",
@@ -1431,34 +1546,11 @@
     "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
    },
    {
-    "id": "gdelt-tension-IRNUSA-20270102",
-    "kind": "tension",
-    "level": 1,
-    "day": "2027-01-02",
-    "iso": "IRN",
-    "other": "USA",
-    "lat": null,
-    "lon": null,
-    "value": 7,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "theyeshivaworld.com",
-      "url": "https://www.theyeshivaworld.com/news/israel-news/2644108/iran-tensions-israel-on-high-alert-as-president-trump-signals-decision-on-military-action.html"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "IRAN TENSIONS: Israel On High Alert As President Trump Signals Decision On Military Action"
-   },
-   {
-    "id": "gdelt-conflict-EGY-20270102",
+    "id": "gdelt-conflict-OMN-20270102",
     "kind": "conflict",
     "level": 1,
     "day": "2027-01-02",
-    "iso": "EGY",
+    "iso": "OMN",
     "other": "",
     "lat": null,
     "lon": null,
@@ -1466,15 +1558,15 @@
     "status": "reported",
     "sources": [
      {
-      "name": "erienewsnow.com",
-      "url": "https://www.erienewsnow.com/news/national/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/article_aa368179-0e50-562f-baac-c6b74c543830.html"
+      "name": "sundayworld.co.za",
+      "url": "https://sundayworld.co.za/news/watch-irans-response-to-us-israeli-attacks-kill-42-injure-165-in-iraq-irgc-says-khameini-is-alive/"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
     ],
-    "title": "The Latest: Iran war reignited with new strikes from US and Israel"
+    "title": "WATCH | Iran's response to US-Israeli attacks kill 42, injure 165 in Iraq - IRGC says Khameini is alive"
    },
    {
     "id": "gdelt-protest-BGD-20261227",
@@ -1543,29 +1635,6 @@
     ]
    },
    {
-    "id": "gdelt-protest-IRN-20270102",
-    "kind": "protest",
-    "level": 1,
-    "day": "2027-01-02",
-    "iso": "IRN",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 6,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "en.shafaqna.com",
-      "url": "https://en.shafaqna.com/504557/kashmir-shia-community-stages-protest-against-us-israeli-attacks-on-iran/"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "Kashmir: Shia community stages protest against US-Israeli attacks on Iran - Shafaqna English"
-   },
-   {
     "id": "gdelt-conflict-NGA-20270102",
     "kind": "conflict",
     "level": 1,
@@ -1587,29 +1656,6 @@
      }
     ],
     "title": "Ten deadly attacks that shook Nigeria in 2026"
-   },
-   {
-    "id": "gdelt-conflict-JOR-20270102",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2027-01-02",
-    "iso": "JOR",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 6,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "arabnews.com",
-      "url": "https://www.arabnews.com/middle-east/jordans-army-intercept-iranian-ballistic-missiles-3018549"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "Jordan's army intercept Iranian ballistic missiles"
    },
    {
     "id": "gdelt-agreement-BGDTUR-20261229",
