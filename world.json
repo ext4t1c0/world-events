@@ -1,13 +1,36 @@
 {
  "version": 1,
- "updated": "2027-01-02T01:10Z",
+ "updated": "2027-01-02T08:24Z",
  "sources": {
-  "USGS": "2027-01-02T01:10Z",
-  "GDACS": "2027-01-02T01:10Z",
-  "WHO": "2027-01-02T01:10Z",
-  "GDELT": "2027-01-02T01:10Z"
+  "USGS": "2027-01-02T08:24Z",
+  "GDACS": "2027-01-02T08:24Z",
+  "WHO": "2027-01-02T08:24Z",
+  "GDELT": "2027-01-02T08:24Z"
  },
  "events": [
+  {
+   "id": "gdelt-conflict-IRN-20270102",
+   "kind": "conflict",
+   "level": 3,
+   "day": "2027-01-02",
+   "iso": "IRN",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 165,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "oann.com",
+     "url": "https://www.oann.com/newsroom/u-s-strikes-iran-in-missile-aerial-and-drone-attack-trump-confirms/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "U.S. strikes Iran in 'missile, aerial, and drone attack,' Trump confirms"
+  },
   {
    "id": "gdelt-conflict-ISR-20270102",
    "kind": "conflict",
@@ -17,7 +40,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 64,
+   "value": 127,
    "status": "reported",
    "sources": [
     {
@@ -32,29 +55,6 @@
    "title": "As new year came, Israeli attacks killed 7 members of Gaza family"
   },
   {
-   "id": "gdelt-conflict-IRN-20270102",
-   "kind": "conflict",
-   "level": 2,
-   "day": "2027-01-02",
-   "iso": "IRN",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 55,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "foxla.com",
-     "url": "https://www.foxla.com/news/trump-us-israel-launch-new-strikes-iran-2027"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Trump: US and Israel launch new strikes on Iran"
-  },
-  {
    "id": "gdelt-conflict-CUB-20270102",
    "kind": "conflict",
    "level": 2,
@@ -63,12 +63,12 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 33,
+   "value": 40,
    "status": "reported",
    "sources": [
     {
-     "name": "cbs4local.com",
-     "url": "https://cbs4local.com/news/nation-world/miamis-first-cuban-born-mayor-sees-hope-in-us-strikes-against-cuba"
+     "name": "ktvl.com",
+     "url": "https://ktvl.com/news/nation-world/miamis-first-cuban-born-mayor-sees-hope-in-us-strikes-against-cuba"
     },
     {
      "name": "GDELT",
@@ -109,7 +109,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 20,
+   "value": 22,
    "status": "reported",
    "sources": [
     {
@@ -124,6 +124,29 @@
    "title": "Ukraine accuses Russia of violating New Year ceasefire as 6 dead and 15 injured in attacks"
   },
   {
+   "id": "gdelt-conflict-SAU-20270102",
+   "kind": "conflict",
+   "level": 2,
+   "day": "2027-01-02",
+   "iso": "SAU",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 20,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "moneycontrol.com",
+     "url": "https://www.moneycontrol.com/world/saudi-arabia-reserves-right-to-respond-after-shooting-down-5-iranian-ballistic-missiles-article-14115230.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Saudi Arabia reserves right to respond after shooting down 5 Iranian ballistic missiles"
+  },
+  {
    "id": "gdelt-conflict-YEM-20270102",
    "kind": "conflict",
    "level": 1,
@@ -132,19 +155,19 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 11,
+   "value": 16,
    "status": "reported",
    "sources": [
     {
-     "name": "tribune.com.pk",
-     "url": "https://tribune.com.pk/story/2648409/houthi-rebels-attacks-kill-or-injure-over-1000-civilians-in-yemens-taiz-over-nearly-5-months"
+     "name": "islamicinvitationturkey.com",
+     "url": "https://www.islamicinvitationturkey.com/yemeni-armed-forces-down-turkish-made-saudi-drone-over/"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Houthi rebels' attacks kill or injure over 1,000 civilians in Yemen's Taiz over nearly 5 months"
+   "title": "Yemeni Armed Forces Down Turkish-Made Saudi Drone Over Hajjah Province"
   },
   {
    "id": "gdelt-conflict-LBN-20270102",
@@ -155,7 +178,7 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 9,
+   "value": 14,
    "status": "reported",
    "sources": [
     {
@@ -170,6 +193,29 @@
    "title": "Despite ceasefire, Israel detonates five UAVs in Lebanon"
   },
   {
+   "id": "gdelt-conflict-AFG-20270102",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "AFG",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 13,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "dailyexcelsior.com",
+     "url": "https://www.dailyexcelsior.com/pakistan-at-war-with-afghanistan/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Pakistan at war with Afghanistan"
+  },
+  {
    "id": "gdelt-conflict-COL-20270102",
    "kind": "conflict",
    "level": 1,
@@ -178,42 +224,111 @@
    "other": "",
    "lat": null,
    "lon": null,
-   "value": 9,
+   "value": 13,
    "status": "reported",
    "sources": [
     {
-     "name": "euronews.com",
-     "url": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army"
+     "name": "express.co.uk",
+     "url": "https://www.express.co.uk/news/world/2278498/colombian-president-29-casualties-bomb"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Two soldiers killed as Colombia ends 2026 with attacks on army"
+   "title": "Colombian president makes 'by reason or by force' vow after government bombing"
   },
   {
-   "id": "gdelt-conflict-SAU-20270102",
+   "id": "gdelt-conflict-ARE-20270102",
    "kind": "conflict",
    "level": 1,
    "day": "2027-01-02",
-   "iso": "SAU",
+   "iso": "ARE",
    "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "legalinsurrection.com",
+     "url": "https://legalinsurrection.com/2027/01/iran-u-s-resume-strikes-on-iran/"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Iran, U.S. Resume Strikes on Iran"
+  },
+  {
+   "id": "gdelt-conflict-BGD-20270102",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "BGD",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "newindianexpress.com",
+     "url": "https://www.newindianexpress.com/world/2027/Jan/01/clash-between-awami-league-activists-security-forces-leaves-one-dead-many-injured-in-bangladesh"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Clash between Awami League activists & security forces leaves one dead, many injured in Bangladesh"
+  },
+  {
+   "id": "gdelt-conflict-PSX-20270102",
+   "kind": "conflict",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "PSX",
+   "other": "",
+   "lat": null,
+   "lon": null,
+   "value": 8,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "english.aawsat.com",
+     "url": "https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-13-including-two-children"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Israeli Strikes in Gaza Kill 13 Including Two Children"
+  },
+  {
+   "id": "gdelt-tension-IRNUSA-20270102",
+   "kind": "tension",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "IRN",
+   "other": "USA",
    "lat": null,
    "lon": null,
    "value": 7,
    "status": "reported",
    "sources": [
     {
-     "name": "news.az",
-     "url": "https://news.az/news/new-year-begins-with-deadly-strikes-in-gaza-and-yemen"
+     "name": "theyeshivaworld.com",
+     "url": "https://www.theyeshivaworld.com/news/israel-news/2644108/iran-tensions-israel-on-high-alert-as-president-trump-signals-decision-on-military-action.html"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "New Year begins with deadly strikes in Gaza and Yemen"
+   "title": "IRAN TENSIONS: Israel On High Alert As President Trump Signals Decision On Military Action"
   },
   {
    "id": "gdelt-conflict-SDN-20270102",
@@ -239,11 +354,11 @@
    "title": "Sudan Raises Alarm Over Ethiopia Border Attacks, Seeks Ghana's Support"
   },
   {
-   "id": "gdelt-conflict-NGA-20270102",
+   "id": "gdelt-conflict-KWT-20270102",
    "kind": "conflict",
    "level": 1,
    "day": "2027-01-02",
-   "iso": "NGA",
+   "iso": "KWT",
    "other": "",
    "lat": null,
    "lon": null,
@@ -251,61 +366,15 @@
    "status": "reported",
    "sources": [
     {
-     "name": "dailypost.ng",
-     "url": "https://dailypost.ng/2027/01/01/ten-deadly-attacks-that-shook-nigeria-in-2026/"
+     "name": "bignewsnetwork.com",
+     "url": "http://www.bignewsnetwork.com/news/279538256/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report"
     },
     {
      "name": "GDELT",
      "url": "https://www.gdeltproject.org/"
     }
    ],
-   "title": "Ten deadly attacks that shook Nigeria in 2026"
-  },
-  {
-   "id": "gdelt-conflict-PSX-20270102",
-   "kind": "conflict",
-   "level": 1,
-   "day": "2027-01-02",
-   "iso": "PSX",
-   "other": "",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "english.aawsat.com",
-     "url": "https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-13-including-two-children"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "Israeli Strikes in Gaza Kill 13 Including Two Children"
-  },
-  {
-   "id": "gdelt-tension-CANUSA-20270102",
-   "kind": "tension",
-   "level": 1,
-   "day": "2027-01-02",
-   "iso": "CAN",
-   "other": "USA",
-   "lat": null,
-   "lon": null,
-   "value": 6,
-   "status": "reported",
-   "sources": [
-    {
-     "name": "wellandtribune.ca",
-     "url": "https://www.wellandtribune.ca/business/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_3ff9820d-7538-5b2a-8c99-940febbeaf64.html"
-    },
-    {
-     "name": "GDELT",
-     "url": "https://www.gdeltproject.org/"
-    }
-   ],
-   "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
+   "title": "US drops 'Mother of all Bombs' amid fresh strikes over Iran: Report"
   },
   {
    "id": "gdelt-tension-CUBUSA-20270102",
@@ -329,6 +398,52 @@
     }
    ],
    "title": "\"We Will Stop You Before You Get Here\": DHS Chief Warns Cubans As Flotilla Sails For US"
+  },
+  {
+   "id": "gdelt-tension-IRNISR-20270102",
+   "kind": "tension",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "IRN",
+   "other": "ISR",
+   "lat": null,
+   "lon": null,
+   "value": 4,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "annapurnapost.com",
+     "url": "https://annapurnapost.com/foreign/2027/01/02/en/iran-s-warning-that-it-will-not-spare-america-and-israel-29-00.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "Iran's warning that it will not spare America and Israel."
+  },
+  {
+   "id": "gdelt-tension-CANUSA-20270102",
+   "kind": "tension",
+   "level": 1,
+   "day": "2027-01-02",
+   "iso": "CAN",
+   "other": "USA",
+   "lat": null,
+   "lon": null,
+   "value": 4,
+   "status": "reported",
+   "sources": [
+    {
+     "name": "wellandtribune.ca",
+     "url": "https://www.wellandtribune.ca/business/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_3ff9820d-7538-5b2a-8c99-940febbeaf64.html"
+    },
+    {
+     "name": "GDELT",
+     "url": "https://www.gdeltproject.org/"
+    }
+   ],
+   "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
   },
   {
    "id": "who-2026-DON638-CHN",
@@ -629,6 +744,52 @@
     ]
    },
    {
+    "id": "gdelt-conflict-IRN-20270102",
+    "kind": "conflict",
+    "level": 3,
+    "day": "2027-01-02",
+    "iso": "IRN",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 165,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "oann.com",
+      "url": "https://www.oann.com/newsroom/u-s-strikes-iran-in-missile-aerial-and-drone-attack-trump-confirms/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "U.S. strikes Iran in 'missile, aerial, and drone attack,' Trump confirms"
+   },
+   {
+    "id": "gdelt-conflict-ISR-20270102",
+    "kind": "conflict",
+    "level": 3,
+    "day": "2027-01-02",
+    "iso": "ISR",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 127,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "siasat.com",
+      "url": "https://www.siasat.com/as-new-year-came-israeli-attacks-killed-7-members-of-gaza-family-3611766/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "As new year came, Israeli attacks killed 7 members of Gaza family"
+   },
+   {
     "id": "gdelt-protest-CUB-20261229",
     "kind": "protest",
     "level": 3,
@@ -649,51 +810,6 @@
       "url": "https://www.gdeltproject.org/"
      }
     ]
-   },
-   {
-    "id": "gdelt-conflict-ISR-20261228",
-    "kind": "conflict",
-    "level": 3,
-    "day": "2026-12-28",
-    "iso": "ISR",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 69,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279527134/israel-says-hamas-judea-and-samaria-chief-shakeeb-owewi-killed-in-gaza-airstrike"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ]
-   },
-   {
-    "id": "gdelt-conflict-IRN-20270102",
-    "kind": "conflict",
-    "level": 2,
-    "day": "2027-01-02",
-    "iso": "IRN",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 55,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "foxla.com",
-      "url": "https://www.foxla.com/news/trump-us-israel-launch-new-strikes-iran-2027"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "Trump: US and Israel launch new strikes on Iran"
    },
    {
     "id": "gdelt-conflict-LBN-20261228",
@@ -830,10 +946,33 @@
     "title": "Al Jazeera cameraman killed in drone attack on Sudan hotel"
    },
    {
-    "id": "gdelt-conflict-SAU-20261227",
+    "id": "gdelt-conflict-RUS-20270102",
     "kind": "conflict",
     "level": 2,
-    "day": "2026-12-27",
+    "day": "2027-01-02",
+    "iso": "RUS",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 22,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "lbc.co.uk",
+      "url": "https://www.lbc.co.uk/article/ukraine-accuses-russia-violating-new-year-ceasefire-5HjdqBN_2/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Ukraine accuses Russia of violating New Year ceasefire as 6 dead and 15 injured in attacks"
+   },
+   {
+    "id": "gdelt-conflict-SAU-20270102",
+    "kind": "conflict",
+    "level": 2,
+    "day": "2027-01-02",
     "iso": "SAU",
     "other": "",
     "lat": null,
@@ -842,14 +981,15 @@
     "status": "reported",
     "sources": [
      {
-      "name": "bignewsnetwork.com",
-      "url": "http://www.bignewsnetwork.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd"
+      "name": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/world/saudi-arabia-reserves-right-to-respond-after-shooting-down-5-iranian-ballistic-missiles-article-14115230.html"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
-    ]
+    ],
+    "title": "Saudi Arabia reserves right to respond after shooting down 5 Iranian ballistic missiles"
    },
    {
     "id": "gdelt-conflict-PAK-20270101",
@@ -875,33 +1015,10 @@
     "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
    },
    {
-    "id": "gdelt-conflict-RUS-20270102",
-    "kind": "conflict",
-    "level": 2,
-    "day": "2027-01-02",
-    "iso": "RUS",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 20,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "lbc.co.uk",
-      "url": "https://www.lbc.co.uk/article/ukraine-accuses-russia-violating-new-year-ceasefire-5HjdqBN_2/"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "Ukraine accuses Russia of violating New Year ceasefire as 6 dead and 15 injured in attacks"
-   },
-   {
-    "id": "gdelt-conflict-YEM-20261231",
+    "id": "gdelt-conflict-YEM-20270102",
     "kind": "conflict",
     "level": 1,
-    "day": "2026-12-31",
+    "day": "2027-01-02",
     "iso": "YEM",
     "other": "",
     "lat": null,
@@ -910,15 +1027,15 @@
     "status": "reported",
     "sources": [
      {
-      "name": "arynews.tv",
-      "url": "https://arynews.tv/taiz-authorities-condemn-houthi-missile-attack-that-injured-over-40-civilians"
+      "name": "islamicinvitationturkey.com",
+      "url": "https://www.islamicinvitationturkey.com/yemeni-armed-forces-down-turkish-made-saudi-drone-over/"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
     ],
-    "title": "Taiz authorities condemn Houthi missile attack that injured over 40 civilians"
+    "title": "Yemeni Armed Forces Down Turkish-Made Saudi Drone Over Hajjah Province"
    },
    {
     "id": "gdelt-conflict-VEN-20261229",
@@ -964,6 +1081,52 @@
      }
     ],
     "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan"
+   },
+   {
+    "id": "gdelt-conflict-COL-20270102",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "COL",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 13,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "express.co.uk",
+      "url": "https://www.express.co.uk/news/world/2278498/colombian-president-29-casualties-bomb"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Colombian president makes 'by reason or by force' vow after government bombing"
+   },
+   {
+    "id": "gdelt-conflict-AFG-20270102",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "AFG",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 13,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "dailyexcelsior.com",
+      "url": "https://www.dailyexcelsior.com/pakistan-at-war-with-afghanistan/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Pakistan at war with Afghanistan"
    },
    {
     "id": "gdelt-conflict-NER-20261227",
@@ -1077,29 +1240,6 @@
     ]
    },
    {
-    "id": "gdelt-conflict-COL-20270102",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2027-01-02",
-    "iso": "COL",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 9,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "euronews.com",
-      "url": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "Two soldiers killed as Colombia ends 2026 with attacks on army"
-   },
-   {
     "id": "gdelt-conflict-FRA-20261227",
     "kind": "conflict",
     "level": 1,
@@ -1120,6 +1260,75 @@
       "url": "https://www.gdeltproject.org/"
      }
     ]
+   },
+   {
+    "id": "gdelt-conflict-PSX-20270102",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "PSX",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 8,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "english.aawsat.com",
+      "url": "https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-13-including-two-children"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Israeli Strikes in Gaza Kill 13 Including Two Children"
+   },
+   {
+    "id": "gdelt-conflict-ARE-20270102",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "ARE",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 8,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "legalinsurrection.com",
+      "url": "https://legalinsurrection.com/2027/01/iran-u-s-resume-strikes-on-iran/"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Iran, U.S. Resume Strikes on Iran"
+   },
+   {
+    "id": "gdelt-conflict-BGD-20270102",
+    "kind": "conflict",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "BGD",
+    "other": "",
+    "lat": null,
+    "lon": null,
+    "value": 8,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/world/2027/Jan/01/clash-between-awami-league-activists-security-forces-leaves-one-dead-many-injured-in-bangladesh"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Clash between Awami League activists & security forces leaves one dead, many injured in Bangladesh"
    },
    {
     "id": "gdelt-tension-RUSUKR-20261227",
@@ -1211,27 +1420,27 @@
     "title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026"
    },
    {
-    "id": "gdelt-conflict-AFG-20270101",
-    "kind": "conflict",
+    "id": "gdelt-tension-IRNUSA-20270102",
+    "kind": "tension",
     "level": 1,
-    "day": "2027-01-01",
-    "iso": "AFG",
-    "other": "",
+    "day": "2027-01-02",
+    "iso": "IRN",
+    "other": "USA",
     "lat": null,
     "lon": null,
     "value": 7,
     "status": "reported",
     "sources": [
      {
-      "name": "aljazeera.com",
-      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+      "name": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2644108/iran-tensions-israel-on-high-alert-as-president-trump-signals-decision-on-military-action.html"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
     ],
-    "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
+    "title": "IRAN TENSIONS: Israel On High Alert As President Trump Signals Decision On Military Action"
    },
    {
     "id": "gdelt-protest-BGD-20261227",
@@ -1322,29 +1531,6 @@
     ]
    },
    {
-    "id": "gdelt-conflict-PSX-20270102",
-    "kind": "conflict",
-    "level": 1,
-    "day": "2027-01-02",
-    "iso": "PSX",
-    "other": "",
-    "lat": null,
-    "lon": null,
-    "value": 6,
-    "status": "reported",
-    "sources": [
-     {
-      "name": "english.aawsat.com",
-      "url": "https://english.aawsat.com/arab-world/5359120-israeli-strikes-gaza-kill-13-including-two-children"
-     },
-     {
-      "name": "GDELT",
-      "url": "https://www.gdeltproject.org/"
-     }
-    ],
-    "title": "Israeli Strikes in Gaza Kill 13 Including Two Children"
-   },
-   {
     "id": "gdelt-conflict-NGA-20270102",
     "kind": "conflict",
     "level": 1,
@@ -1368,27 +1554,27 @@
     "title": "Ten deadly attacks that shook Nigeria in 2026"
    },
    {
-    "id": "gdelt-tension-IRNUSA-20270101",
-    "kind": "tension",
+    "id": "gdelt-conflict-KWT-20270102",
+    "kind": "conflict",
     "level": 1,
-    "day": "2027-01-01",
-    "iso": "IRN",
-    "other": "USA",
+    "day": "2027-01-02",
+    "iso": "KWT",
+    "other": "",
     "lat": null,
     "lon": null,
-    "value": 5,
+    "value": 6,
     "status": "reported",
     "sources": [
      {
-      "name": "econotimes.com",
-      "url": "https://econotimes.com/Iran-s-Araghchi-Warns-U-S-Against-Threats-Says-Tehran-Is-Ready-for-War-1791082"
+      "name": "bignewsnetwork.com",
+      "url": "http://www.bignewsnetwork.com/news/279538256/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report"
      },
      {
       "name": "GDELT",
       "url": "https://www.gdeltproject.org/"
      }
     ],
-    "title": "Iran's Araghchi Warns U.S. Against Threats, Says Tehran Is Ready for War"
+    "title": "US drops 'Mother of all Bombs' amid fresh strikes over Iran: Report"
    },
    {
     "id": "gdelt-agreement-BGDTUR-20261229",
@@ -1433,6 +1619,29 @@
       "url": "https://www.gdeltproject.org/"
      }
     ]
+   },
+   {
+    "id": "gdelt-tension-IRNISR-20270102",
+    "kind": "tension",
+    "level": 1,
+    "day": "2027-01-02",
+    "iso": "IRN",
+    "other": "ISR",
+    "lat": null,
+    "lon": null,
+    "value": 4,
+    "status": "reported",
+    "sources": [
+     {
+      "name": "annapurnapost.com",
+      "url": "https://annapurnapost.com/foreign/2027/01/02/en/iran-s-warning-that-it-will-not-spare-america-and-israel-29-00.html"
+     },
+     {
+      "name": "GDELT",
+      "url": "https://www.gdeltproject.org/"
+     }
+    ],
+    "title": "Iran's warning that it will not spare America and Israel."
    }
   ]
  }
